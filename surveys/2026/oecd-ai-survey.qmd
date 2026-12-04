@@ -1,0 +1,24 @@
+---
+title: "OECD AI Survey"
+link: "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/the-employment-impact-of-ai_9bf41d88/2d7de510-en.pdf"
+link-text: "OECD (2026): The employment impact of AI: Evidence from the 2026 OECD AI Surveys of Employers and Workers"
+who: "OECD"
+when: "2026"
+where: "Austria, Belgium, Germany, Ireland, Italy, Luxembourg, Poland, Spain (plus Australia, Israel, Switzerland, UK, US and Japan)"
+countries: [AT, BE, DE, IE, IT, LU, PL, ES]
+asked: [Workers, Firms]
+n: ["22,000+", "8,000+"]
+sample: "Two separate surveys: workers aged 18 to 65, and employers (not in Belgium and Poland)"
+use: [work, firm]
+question: "Employers: \"What role did AI play in these headcount reductions?\"<br>Workers: \"How worried are you about losing your job as a result of AI in the next year?\""
+demographics:
+  workers: ["age", "sex", "education", "AI use", "country"]
+  firms: ["size", "industry", "AI adoption", "country"]
+adoption-text: "Not reported in the policy brief"
+aim: "To give comparable data across countries on how employers and workers use AI and how it changes work, hiring and skill needs."
+other-topics: "Headcount changes and the role of AI in them, who is most affected, expected headcount effects, worry about job loss, intensity of AI use, skill needs and training."
+---
+
+![](../../figures/oecd-ai-2026-headcount.svg){fig-alt="AI-adopting employers, past year: 39% increased headcount, 11% decreased it, and 1% decreased it with AI playing a major role."}
+
+![](../../figures/oecd-ai-2026-worry.svg){fig-alt="Workers worried about losing their job as a result of AI in the next year: 16% extremely or very worried, 39% moderately or slightly worried, 43% not worried at all."}

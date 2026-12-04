@@ -21,10 +21,11 @@ coverage: eu-subset
 series: ecb-ces
 chart-label: "CES"
 aim: "To monitor euro area households' expectations and economic behaviour for monetary policy. The AI questions ask workers whether they use AI in their job and how much time it saves them."
-other-topics: "Frequency of AI use, tasks, hours saved, barriers and incentives. The survey also covers job training, job satisfaction, job search and reservation wages, and expectations about inflation, income and consumption."
+other-topics: "Frequency of AI use, tasks, hours saved, effects on the amount and quality of work, barriers and incentives, expected AI use in the respondent's sector, expected effects of AI on jobs, household income and prices, and views on AI regulation. The survey also covers job training, job satisfaction, job search and reservation wages, and expectations about inflation, income and consumption."
 ---
 
 ```{=html}
 <!-- <object>, not an image, so that the link in the chart subtitle works -->
 <object class="chart-object" data="../../figures/ecb-ces-2026.svg" type="image/svg+xml" role="img" aria-label="52% of euro area workers used AI in their work in 2026, up from 26% in 2024 and 41% in 2025.">52% of euro area workers used AI in their work in 2026, up from 26% in 2024 and 41% in 2025.</object>
+<object class="chart-object" data="../../figures/ecb-ces-2026-effect.svg" type="image/svg+xml" role="img" aria-label="Among euro area workers who use AI, June 2026: 56% say it increased the amount of work they complete and 47% the quality of their work.">Among euro area workers who use AI, June 2026: 56% say it increased the amount of work they complete and 47% the quality of their work.</object>
 ```

@@ -74,8 +74,8 @@ FIGURES = {
     ),
     # JRC AIM-WORK 2024-25
     "jrc-aim-work": (
-        "Digital tools and algorithmic management at work",
-        "EU workers",
+        "Digital tools and algorithmic management at work (2024-25)",
+        "Workers aged 16-65 (EU)",
         [
             ("Use digital devices", 90),
             ("Working hours digitally monitored", 37),
@@ -99,9 +99,15 @@ FIGURES = {
         ],
     ),
     # Special Eurobarometer 554, 2024
+    # QB5, p. 30 of the report: very + fairly positive
+    "eb554-perception": (
+        "Positive about robots and AI in the workplace (2024)",
+        "People aged 15+ (EU)",
+        [("*", 62)],
+    ),
     "eb554-views": (
-        "Views on robots and AI at work",
-        "People who agree, EU",
+        "Views on robots and AI at work (2024)",
+        "People aged 15+ who agree (EU)",
         [
             ("Speed up how fast tasks get done", 73),
             ("Needed for boring or repetitive jobs", 66),
@@ -111,8 +117,8 @@ FIGURES = {
         ],
     ),
     "eb554-management": (
-        "Activities done by digital technologies, including AI",
-        "People with a current or past job, EU",
+        "Activities done by digital technologies, including AI (2024)",
+        "People with a current or past job (EU)",
         [
             ("Monitoring workers' activities", 24),
             ("Allocating tasks to workers", 22),
@@ -179,6 +185,24 @@ FIGURES = {
         # the last word of the subtitle links to the source; embed this chart with <object> (see bar_chart)
         [("*", 52, {"prev": [(26, "2024"), (41, "2025")]})],
         "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20260826~e1c1a89999.en.html",
+    ),
+    # ECB Blog of 27 Nov 2026, Chart 2a: AI users, June 2026
+    "ecb-ces-2026-effect": (
+        "What AI changed in their work (June 2026)",
+        "Workers who use AI (11 euro area countries). Source: ECB Blog",
+        [("*More work completed", 56), ("Higher-quality work", 47)],
+        "https://www.ecb.europa.eu/press/blog/date/2026/html/ecb.blog20261127~81118f8ec0.en.html",
+    ),
+    # OECD AI Surveys of Employers and Workers 2026 (policy brief, 1 Dec 2026)
+    "oecd-ai-2026-headcount": (
+        "Headcount change at AI-adopting employers (2026)",
+        "Past year, AI-adopting employers in the countries surveyed",
+        [("*Increased", 39), ("Decreased", 11), ("Decreased, with AI playing a major role", 1)],
+    ),
+    "oecd-ai-2026-worry": (
+        "Workers worried about losing their job to AI (2026)",
+        "Next year, workers in the countries surveyed",
+        [("*Extremely or very worried", 16), ("Moderately or slightly worried", 39), ("Not worried at all", 43)],
     ),
     # EIB Investment Survey 2025
     "eibis-genai": (
@@ -381,7 +405,7 @@ FIGURES = {
     ),
     "esener": (
         "Digital technologies used in establishments (2024)",
-        "Establishments with 5+ employees, EU",
+        "Establishments with 5+ employees (EU)",
         [('*Machines, systems or computers that use AI', 7), ('Automatic allocation of tasks or shifts', 9), ("Monitoring of workers' performance", 7)],
     ),
     "fl559": (
@@ -397,7 +421,7 @@ FIGURES = {
     ),
     "oecd-sme": (
         "SMEs where someone uses generative AI for work (late 2024)",
-        "SMEs (1-249 employees)",
+        "SMEs with 1-249 employees",
         [('*All 7 countries', 31), ('Germany', 38.7), ('Austria', 34.1), ('Ireland', 33.0)],
     ),
 }

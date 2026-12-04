@@ -8,17 +8,15 @@ where: "7 OECD countries: Austria, Germany and Ireland in the EU; also Canada, J
 countries: [AT, DE, IE]
 asked: "Firms"
 n: "5,232"
-sample: "SMEs with 1 to 249 employees, about 800 per country (400 in Japan), interviewed by telephone from 14 October to 6 December 2024; weighted by number of firms"
+sample: "SMEs with 1 to 249 employees"
 use: firm
 use-label: "Firm: any staff use"
 question: "\"Does anyone in your company, and please include yourself, ever use generative AI for work?\""
 demographics:
   firms: ["size class (1, 2-9, 10-49, 50-249)", "sector", "firm age", "country", "owner's gender (one-person firms only)"]
-adoption-text: "31% of SMEs across the 7 countries; 38.7% in Germany, 34.1% in Austria, 33.0% in Ireland"
+adoption-text: "31% of SMEs across the 7 countries"
 aim: "To find out how small and medium-sized enterprises use generative AI to deal with skill and labour shortages, and how it changes the skills they need."
 other-topics: "Labour and skill shortages, workload, employment effects and staff needs, which skills AI replaces or complements, productivity, AI training for employees, internal guidelines on use, and barriers to adoption."
 ---
 
 ![](../../figures/oecd-sme.svg){fig-alt="SMEs where someone uses generative AI for work, late 2024: 31% across the 7 countries; Germany 38.7%, Austria 34.1%, Ireland 33.0%."}
-
-The question counts any use by anyone in the firm, including staff using tools on their own initiative, and includes one-person firms, so it is not comparable with Eurostat's enterprise survey of firms with 10+ employees. It is not plotted on the overview: the measure differs from the other firm surveys, and the 31% headline mixes the three EU countries with four non-EU ones.

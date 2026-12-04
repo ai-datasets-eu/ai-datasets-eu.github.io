@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-11-24T11:13:33.409958</dc:date>
+    <dc:date>2026-12-04T17:49:28.829664</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -33,32 +33,32 @@ z
    <g id="line2d_1">
     <path d="M 11.267942 83.336727 
 L 463.932058 83.336727 
-" clip-path="url(#p24f8d6b023)" style="fill: none; stroke: #e9eff5; stroke-width: 9; stroke-linecap: round"/>
+" clip-path="url(#pde90e174b7)" style="fill: none; stroke: #e9eff5; stroke-width: 9; stroke-linecap: round"/>
    </g>
    <g id="line2d_2">
     <path d="M 11.267942 121.082182 
 L 463.932058 121.082182 
-" clip-path="url(#p24f8d6b023)" style="fill: none; stroke: #e9eff5; stroke-width: 9; stroke-linecap: round"/>
+" clip-path="url(#pde90e174b7)" style="fill: none; stroke: #e9eff5; stroke-width: 9; stroke-linecap: round"/>
    </g>
    <g id="line2d_3">
     <path d="M 11.267942 158.827636 
 L 463.932058 158.827636 
-" clip-path="url(#p24f8d6b023)" style="fill: none; stroke: #e9eff5; stroke-width: 9; stroke-linecap: round"/>
+" clip-path="url(#pde90e174b7)" style="fill: none; stroke: #e9eff5; stroke-width: 9; stroke-linecap: round"/>
    </g>
    <g id="line2d_4">
     <path d="M 11.267942 83.336727 
 L 32.602522 83.336727 
-" clip-path="url(#p24f8d6b023)" style="fill: none; stroke: #ffcc00; stroke-width: 9; stroke-linecap: round"/>
+" clip-path="url(#pde90e174b7)" style="fill: none; stroke: #ffcc00; stroke-width: 9; stroke-linecap: round"/>
    </g>
    <g id="line2d_5">
     <path d="M 11.267942 121.082182 
 L 41.878426 121.082182 
-" clip-path="url(#p24f8d6b023)" style="fill: none; stroke: #004494; stroke-width: 9; stroke-linecap: round"/>
+" clip-path="url(#pde90e174b7)" style="fill: none; stroke: #004494; stroke-width: 9; stroke-linecap: round"/>
    </g>
    <g id="line2d_6">
     <path d="M 11.267942 158.827636 
 L 32.602522 158.827636 
-" clip-path="url(#p24f8d6b023)" style="fill: none; stroke: #004494; stroke-width: 9; stroke-linecap: round"/>
+" clip-path="url(#pde90e174b7)" style="fill: none; stroke: #004494; stroke-width: 9; stroke-linecap: round"/>
    </g>
    <g id="text_1">
     <!-- Machines, systems or computers that use AI -->
@@ -1058,8 +1058,8 @@ z
    </g>
   </g>
   <g id="text_8">
-   <!-- Establishments with 5+ employees, EU -->
-   <g style="fill: #6b7785" transform="translate(5.7024 36.533398) scale(0.095 -0.095)">
+   <!-- Establishments with 5+ employees (EU) -->
+   <g style="fill: #6b7785" transform="translate(5.7024 36.842148) scale(0.095 -0.095)">
     <defs>
      <path id="FiraSans-Regular-45" d="M 3027 4410 
 L 640 4410 
@@ -1128,6 +1128,15 @@ L 1862 2362
 L 1862 3322 
 z
 " transform="scale(0.015625)"/>
+     <path id="FiraSans-Regular-28" d="M 1446 5408 
+C 819 4518 256 3757 256 2240 
+C 256 723 819 -38 1446 -928 
+L 1818 -672 
+C 1242 179 870 870 870 2240 
+C 870 3616 1242 4301 1818 5152 
+L 1446 5408 
+z
+" transform="scale(0.015625)"/>
      <path id="FiraSans-Regular-55" d="M 3661 4410 
 L 3046 4410 
 L 3046 1459 
@@ -1139,6 +1148,15 @@ L 576 1414
 C 576 538 1107 -77 2112 -77 
 C 3104 -77 3661 538 3661 1414 
 L 3661 4410 
+z
+" transform="scale(0.015625)"/>
+     <path id="FiraSans-Regular-29" d="M 627 5408 
+L 256 5152 
+C 832 4301 1203 3616 1203 2240 
+C 1203 870 832 179 256 -672 
+L 627 -928 
+C 1254 -38 1818 723 1818 2240 
+C 1818 3757 1254 4518 627 5408 
 z
 " transform="scale(0.015625)"/>
     </defs>
@@ -1174,15 +1192,16 @@ z
     <use xlink:href="#FiraSans-Regular-65" transform="translate(1406.099716 0)"/>
     <use xlink:href="#FiraSans-Regular-65" transform="translate(1461.099701 0)"/>
     <use xlink:href="#FiraSans-Regular-73" transform="translate(1516.099686 0)"/>
-    <use xlink:href="#FiraSans-Regular-2c" transform="translate(1562.799683 0)"/>
-    <use xlink:href="#FiraSans-Regular-20" transform="translate(1586.799667 0)"/>
-    <use xlink:href="#FiraSans-Regular-45" transform="translate(1613.299652 0)"/>
-    <use xlink:href="#FiraSans-Regular-55" transform="translate(1666.799637 0)"/>
+    <use xlink:href="#FiraSans-Regular-20" transform="translate(1562.799683 0)"/>
+    <use xlink:href="#FiraSans-Regular-28" transform="translate(1589.299667 0)"/>
+    <use xlink:href="#FiraSans-Regular-45" transform="translate(1621.699661 0)"/>
+    <use xlink:href="#FiraSans-Regular-55" transform="translate(1675.199646 0)"/>
+    <use xlink:href="#FiraSans-Regular-29" transform="translate(1741.399643 0)"/>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="p24f8d6b023">
+  <clipPath id="pde90e174b7">
    <rect x="5.7024" y="56.16" width="463.7952" height="124.56"/>
   </clipPath>
  </defs>

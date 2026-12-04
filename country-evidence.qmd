@@ -8,5 +8,9 @@ National surveys with their own AI questions, from central banks, statistical of
 Each EU country has its own page with, first, its national surveys: one table per survey (who ran it, when, who was asked, which use of AI the question covers, and the question) and its main result. Below that come the EU-wide surveys that cover the country and, set apart, the [surveys run by private companies](company-surveys.qmd) that include it. The grid shows how many national and EU-wide surveys there are for each country.
 
 ```{=html}
+<p class="disclaimer"><i class="bi bi-info-circle-fill" aria-hidden="true"></i><span>Some national surveys have not yet been validated. Please confirm with the primary sources and <a href="https://github.com/ai-datasets-eu/ai-datasets-eu.github.io" target="_blank" rel="noopener">report any discrepancies</a>.</span></p>
+```
+
+```{=html}
 {{< include figures/country-grid.inline.html >}}
 ```

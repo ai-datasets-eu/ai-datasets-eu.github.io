@@ -43,39 +43,57 @@ local function common_rows(get, row, where)
   row("When", html(get("when")))
   if where then row("Where", html(get("where"))) end
 
+  -- A list value (e.g. `asked: [Workers, Firms]` with `n: ["22,000+", "8,000+"]`) is for a survey
+  -- with separate samples: each group gets its own pair of pills
+  local function items(v)
+    if v == nil then return {} end
+    if pandoc.utils.type(v) == "List" then
+      local out = {}
+      for _, x in ipairs(v) do out[#out + 1] = pandoc.utils.stringify(x) end
+      return out
+    end
+    return { pandoc.utils.stringify(v) }
+  end
+
   local asked = get("asked")
   if asked then
-    local label = pandoc.utils.stringify(asked)
-    local cls = pills[label:lower()] or "pill-both"
-    local sample = '<span class="pill ' .. cls .. '">' .. label .. "</span>"
-    -- Number of respondents as a second pill: `n: "5,067"` gives "N = 5,067"; a value that does
-    -- not start with a digit keeps its own sign, so `n: "≈ 7,500"` gives "N ≈ 7,500"
-    local n = get("n")
-    if n then
-      local v = pandoc.utils.stringify(n)
-      local text = v:match("^%d") and ("N = " .. v) or ("N " .. v)
-      sample = sample .. '<span class="pill pill-n">' .. text .. "</span>"
+    local labels, ns = items(asked), items(get("n"))
+    local sample = ""
+    for i, label in ipairs(labels) do
+      local cls = pills[label:lower()] or "pill-both"
+      sample = sample .. '<span class="pill ' .. cls .. '">' .. label .. "</span>"
+      -- Number of respondents as a second pill: `n: "5,067"` gives "N = 5,067"; a value that does
+      -- not start with a digit keeps its own sign, so `n: "≈ 7,500"` gives "N ≈ 7,500"
+      local v = ns[i]
+      if v then
+        local text = v:match("^%d") and ("N = " .. v) or ("N " .. v)
+        sample = sample .. '<span class="pill pill-n">' .. text .. "</span>"
+      end
     end
     if get("sample") then sample = sample .. html(get("sample")) end
     row("Sample", sample)
   end
 
-  local u = get("use")
-  local key = u and pandoc.utils.stringify(u):lower()
-  local use = key and (key == "both" or uses[key])
-  if u and not use then
-    error("unknown `use` value '" .. pandoc.utils.stringify(u) .. "' in " .. (PANDOC_STATE.input_files[1] or "?"))
+  -- `both` (work and private use asked separately) is shorthand for [work, private]; a list such as
+  -- [work, firm] shows one pill per value, e.g. for separate worker and firm samples
+  local keys = {}
+  for _, k in ipairs(items(get("use"))) do
+    k = k:lower()
+    if k == "both" then
+      keys[#keys + 1] = "work"; keys[#keys + 1] = "private"
+    elseif uses[k] then
+      keys[#keys + 1] = k
+    else
+      error("unknown `use` value '" .. k .. "' in " .. (PANDOC_STATE.input_files[1] or "?"))
+    end
   end
-  if use then
-    -- The pill, then a `use-note` if any. `both` (work and private use asked separately) shows the
-    -- two pills side by side; otherwise `use-label` can replace the pill text,
+  if #keys > 0 then
+    -- The pills, then a `use-note` if any. With a single pill, `use-label` can replace its text,
     -- e.g. "At work: respondent or colleagues"
     local function pill(p, text) return '<span class="pill ' .. p[1] .. '">' .. (text or p[2]) .. "</span>" end
-    local text
-    if key == "both" then
-      text = pill(uses.work) .. pill(uses.private)
-    else
-      text = pill(use, get("use-label") and pandoc.utils.stringify(get("use-label")))
+    local text = ""
+    for _, k in ipairs(keys) do
+      text = text .. pill(uses[k], #keys == 1 and get("use-label") and pandoc.utils.stringify(get("use-label")) or nil)
     end
     if get("use-note") then text = text .. html(get("use-note")) end
     row("AI use", text)

@@ -316,3 +316,8 @@ h1.title a.title-source { color: inherit; font-weight: inherit; text-decoration:
 h1.title a.title-source::after { content: "\2197"; font-size: .55em; font-weight: 500; margin-left: .3em; vertical-align: .45em; color: #8a9099; }
 h1.title a.title-source:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .15em; }
 h1.title a.title-source:hover::after { color: var(--accent); }
+
+/* Warning on the country evidence page: red text with an information icon */
+.disclaimer { display: flex; gap: .5rem; align-items: flex-start; color: #c8102e; font-weight: 500; margin: 1rem 0 1.4rem; }
+.disclaimer .bi { flex: none; font-size: 1.1rem; line-height: 1.4; }
+.disclaimer a { color: inherit; text-decoration: underline; }

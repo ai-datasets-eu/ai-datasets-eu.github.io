@@ -24,5 +24,3 @@ other-topics: "The seven job-quality indices (physical and social environment, w
 ---
 
 ![](../../figures/ewcs.svg){fig-alt="12% of EU workers used generative AI tools at work in 2024."}
-
-12% of EU workers use generative AI tools at work. Among EU countries the share runs from 5% or less in Greece, Italy, Portugal and Romania to at least one in five in Luxembourg, Sweden, Belgium and Denmark (Eurofound overview report, pp. 27-28). Across all 35 countries surveyed, the range is from under 3% (Bosnia-Herzegovina) to about 25% (Luxembourg).

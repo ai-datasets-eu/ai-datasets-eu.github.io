@@ -19,6 +19,8 @@ aim: "To gauge public attitudes towards AI and digital technology in the workpla
 other-topics: "Algorithmic management (hiring, task allocation, monitoring, performance evaluation, dismissal), transparency and access to one's data, employer-provided tools and training for AI, digital skills, job security and work pace."
 ---
 
+![](../../figures/eb554-perception.svg){fig-alt="62% of people in the EU perceive the use of robots and Artificial Intelligence in the workplace positively (2024)."}
+
 ![](../../figures/eb554-views.svg){fig-alt="Share agreeing that robots and AI: speed up tasks 73%, are needed for boring jobs 66%, will destroy more jobs than they create 66%, harm communication between colleagues 61%, can make accurate decisions 53%."}
 
 ![](../../figures/eb554-management.svg){fig-alt="Activities performed by digital technologies in the workplace: monitoring workers 24%, allocating tasks 22%, assessing performance 21%, hiring 18%."}

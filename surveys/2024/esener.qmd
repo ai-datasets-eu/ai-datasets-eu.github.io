@@ -1,7 +1,7 @@
 ---
 title: EU-OSHA ESENER
-link: https://osha.europa.eu/sites/default/files/documents/first-findings-esener-2024_EN.pdf
-link-text: 'EU-OSHA: ESENER 2024 first findings'
+link: https://osha.europa.eu/en/facts-and-figures/esener
+link-text: 'EU-OSHA: European Survey of Enterprises on New and Emerging Risks (ESENER), with the 2024 first findings and data visualisation'
 who: EU-OSHA
 when: '2024'
 where: EU-27 (plus Iceland, Norway, Switzerland)
