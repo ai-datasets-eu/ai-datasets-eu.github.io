@@ -363,7 +363,7 @@ FIGURES = {
     "statbel-ent": (
         "Belgian enterprises using AI",
         "Enterprises with 10+ persons employed",
-        [('2023', 13.8), ('2024', 24.7), ('*2025', 34.5), ('Brussels, 2025', 42.3), ('Flanders, 2025', 34.8), ('Wallonia, 2025', 30.2)],
+        [('2023', 13.8), ('2024', 24.7), ('2025', 34.5), ('*2026', 50.3), ('Brussels, 2026', 59.7), ('Flanders, 2026', 50.5), ('Wallonia, 2026', 45.3)],
     ),
     "statbel-ind": (
         "Generative AI use in Belgium (2025)",
