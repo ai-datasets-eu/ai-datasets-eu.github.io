@@ -7,7 +7,7 @@ when: "2025"
 where: "EU-27 (plus a US sample)"
 countries: eu27
 asked: "Firms"
-n: "12,033"
+n: "11,990"
 use: firm
 question: "Two questions combined: whether the firm has implemented \"Big data analytics and artificial intelligence\", and \"I would like to ask about your company's systematic use of generative AI tools to improve processes. [...] Does your company invest in these kinds of tools in any of the following areas?\""
 demographics:
