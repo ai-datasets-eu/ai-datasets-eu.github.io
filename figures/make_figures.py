@@ -21,18 +21,22 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import yaml
 
-# European Commission palette: blue, EU flag yellow, light grey, dark grey
-EC_BLUE, EC_YELLOW, EC_GREY_LIGHT, EC_GREY_DARK = "#004494", "#FFCC00", "#C5C6C8", "#646567"
+# ECL v5 EC palette: primary-600 blue, secondary-400 yellow, grey-300, grey-600
+EC_BLUE, EC_YELLOW, EC_GREY_LIGHT, EC_GREY_DARK = "#0046ff", "#ffbe5c", "#b9b9c5", "#696984"
 ACCENT = EC_BLUE        # site blue
 HIGHLIGHT = EC_YELLOW   # headline bar
-TRACK = "#e9eff5"
-INK = "#1d2733"
-MUTED = "#6b7785"
-US_RED = "#c8102e"      # United States, where a chart compares Europe with the US
+TRACK = "#eef2ff"
+INK = "#1c1c45"
+MUTED = "#696984"
+US_RED = "#cb2029"      # United States, where a chart compares Europe with the US
 OUT = Path(__file__).parent
 ROOT = OUT.parent
 
-plt.rcParams["font.family"] = ["Fira Sans", "Segoe UI", "DejaVu Sans"]
+# Inter, the Europa Component Library typeface, loaded from figures/fonts so every machine draws the same
+from matplotlib import font_manager
+for font_file in sorted((OUT / "fonts").glob("Inter-*.ttf")):
+    font_manager.fontManager.addfont(str(font_file))
+plt.rcParams["font.family"] = ["Inter", "Arial", "DejaVu Sans"]
 plt.rcParams["svg.fonttype"] = "path"
 
 # name: (title, unit, [(label, value), ...]).  A label starting with "*" is the

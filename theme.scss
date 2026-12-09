@@ -1,0 +1,8 @@
+/*-- scss:defaults --*/
+// Cosmo theme adjusted to the Europa Component Library (ECL v5): Inter (served from assets/fonts, see styles.css),
+// no font download from Google Fonts, and the ECL primary blue for links, buttons and focus states.
+$web-font-path: false;
+$font-family-sans-serif: Inter, Arial, sans-serif;
+$primary: #0046ff;
+$link-color: #0046ff;
+$link-hover-color: #002a99;

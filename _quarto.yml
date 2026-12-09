@@ -5,6 +5,7 @@ project:
     - .nojekyll
     - figures/*.svg
     - assets/*
+    - assets/fonts/*
 
 website:
   title: "GenAI Surveys in Europe"
@@ -16,7 +17,7 @@ website:
   sidebar:
     style: floating
     logo: assets/logo.svg
-    logo-alt: "EC-AI"
+    logo-alt: "EU-AI"
     title: "GenAI Surveys in Europe"
     collapse-level: 2
     contents:
@@ -39,12 +40,12 @@ website:
 
 format:
   html:
-    theme: cosmo
+    theme: [cosmo, theme.scss]
     css: styles.css
     toc: false
     link-external-newwindow: true
-    # Links count as internal on the live site and when the rendered site is opened from disk (file://)
-    link-external-filter: '^(?:https://ai-datasets-eu\.github\.io|file:)'
+    # Links count as internal on the live site, when opened from disk (file://) and on a local server (localhost)
+    link-external-filter: '^(?:https://ai-datasets-eu\.github\.io|file:|http://(?:localhost|127\.0\.0\.1)[:/])'
     include-after-body:
       - includes/sidebar-data.html
       - includes/sidebar.html
