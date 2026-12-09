@@ -327,3 +327,24 @@ h1.title a.title-source:hover::after { color: var(--accent); }
 .disclaimer { display: flex; gap: .5rem; align-items: flex-start; color: #cb2029; font-weight: 500; margin: 1rem 0 1.4rem; }
 .disclaimer .bi { flex: none; font-size: 1.1rem; line-height: 1.4; }
 .disclaimer a { color: inherit; text-decoration: underline; }
+
+/* ---------- Phones (narrower than 576px); wider screens are not affected ---------- */
+/* Overview charts: the phone drawing (narrow, taller, larger text; figures/make_figures.py) replaces the compact one */
+svg.adoption-chart.chart-phone { display: none; }
+@media (max-width: 575.98px) {
+  .chapter svg.chart-compact { display: none; }
+  .chapter svg.chart-phone { display: block; max-width: 100%; }
+  svg.adoption-chart.chart-phone .axis { font-size: 16.25px; }
+  svg.adoption-chart.chart-phone .year { font-size: 17.5px; }
+  svg.adoption-chart.chart-phone .label { font-size: 18.2px; stroke-width: 5px; }
+  svg.adoption-chart.chart-phone .legend { font-size: 16.9px; }
+
+  /* Survey fact table: each label above its value, so the values get the full width */
+  .survey-card { grid-template-columns: 1fr; }
+  .survey-card dt { padding: .45rem .9rem .3rem; }
+  .survey-card dd { border-top: 0; padding-top: .45rem; }
+  .survey-card dt:first-of-type { border-top: 0; }
+
+  /* Phone survey charts (includes/mobile.html) fill the column */
+  main.content img.img-fluid, main.content figure img { max-width: 100%; }
+}

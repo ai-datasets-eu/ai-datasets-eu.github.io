@@ -437,8 +437,30 @@ def lighter(colour, amount=0.55):
     return "#" + "".join(f"{round(c + (255 - c) * amount):02x}" for c in rgb)
 
 
-def bar_chart(name, title, unit, rows, link=None):
+def wrap_text(fig, text, max_px, **kw):
+    """Split text into lines no wider than max_px (pixels at the figure's dpi), breaking between words."""
+    renderer = fig.canvas.get_renderer()
+    def width(t):
+        probe = fig.text(0, 0, t, **kw)
+        w = probe.get_window_extent(renderer=renderer).width
+        probe.remove()
+        return w
+    lines = []
+    for word in text.split():
+        if lines and width(lines[-1] + " " + word) <= max_px:
+            lines[-1] += " " + word
+        else:
+            lines.append(word)
+    return lines
+
+
+PHONE_WIDTH = 4.0   # inches; the phone copy of each survey chart (name.phone.svg), shown on narrow screens
+
+
+def bar_chart(name, title, unit, rows, link=None, phone=False):
     """Label-above-bar chart: rounded bars on a pale 0-100% track.
+    With phone=True, a narrower copy is written as name.phone.svg (titles wrap; includes/mobile.html
+    shows it on phones instead of the normal chart).
     A row is (label, value) or (label, value, options). A label starting with * is the headline bar.
     Options: "color" overrides the bar colour; "prev" draws the part of the bar up to an earlier
     level in a lighter shade; "prev-label" marks that level with a small tick and label (use it on
@@ -446,8 +468,21 @@ def bar_chart(name, title, unit, rows, link=None):
     (level, label or None), drawn progressively lighter the older they are."""
     n = len(rows)
     pitch, head = 0.56, 0.78                      # inches per row, inches for title block
+    width = PHONE_WIDTH if phone else 6.6
+    if phone:
+        # Title and subtitle may wrap; the title block grows by one line height per extra line
+        probe_fig = plt.figure(figsize=(width, 1))
+        max_px = width * probe_fig.dpi * 0.976
+        title_lines = wrap_text(probe_fig, title, max_px, fontsize=13, fontweight="bold")
+        unit_lines = wrap_text(probe_fig, unit, max_px, fontsize=9.5)
+        plt.close(probe_fig)
+    else:
+        title_lines, unit_lines = [title], [unit]
+    title_gap, unit_gap = 0.23, 0.17               # inches between wrapped lines (phone copy only)
+    head += title_gap * (len(title_lines) - 1) + unit_gap * (len(unit_lines) - 1)
+    unit_top = 0.47 + title_gap * (len(title_lines) - 1)
     height = head + pitch * n + 0.05
-    fig = plt.figure(figsize=(6.6, height))
+    fig = plt.figure(figsize=(width, height))
     ax = fig.add_axes([0.012, 0.0, 0.976, (pitch * n + 0.05) / height])
     ax.set_xlim(0, 100)
     ax.set_ylim(n - 0.42, -0.72)
@@ -483,24 +518,31 @@ def bar_chart(name, title, unit, rows, link=None):
         # Yellow is too light for text, so the headline value is printed in ink
         ax.text(100, i - 0.36, f"{value:g}%", ha="right", va="center", fontsize=11.5,
                 fontweight="bold", color=INK if star else colour)
-    fig.text(0.012, 1 - 0.20 / height, title, fontsize=13, fontweight="bold", color=ACCENT, va="center")
+    for k, line in enumerate(title_lines):
+        fig.text(0.012, 1 - (0.20 + title_gap * k) / height, line, fontsize=13, fontweight="bold", color=ACCENT, va="center")
+    for k, line in enumerate(unit_lines[:-1]):
+        fig.text(0.012, 1 - (unit_top + unit_gap * k) / height, line, fontsize=9.5, color=MUTED, va="center")
+    last_y = 1 - (unit_top + unit_gap * (len(unit_lines) - 1)) / height
     if link:
         # The last word of the subtitle links to `link`. A link inside an SVG only works when the
         # page embeds the chart with <object> or inline, not with an <img> (markdown image)
-        head, word = unit.rsplit(" ", 1)
-        first = fig.text(0.012, 1 - 0.47 / height, head + " ", fontsize=9.5, color=MUTED, va="center")
-        box = first.get_window_extent(renderer=fig.canvas.get_renderer())
-        end = fig.transFigure.inverted().transform((box.x1, 0))[0]
-        word_text = fig.text(end, 1 - 0.47 / height, word, fontsize=9.5, color=ACCENT, va="center")
+        head, word = unit_lines[-1].rsplit(" ", 1) if " " in unit_lines[-1] else ("", unit_lines[-1])
+        end = 0.012
+        if head:
+            first = fig.text(0.012, last_y, head + " ", fontsize=9.5, color=MUTED, va="center")
+            box = first.get_window_extent(renderer=fig.canvas.get_renderer())
+            end = fig.transFigure.inverted().transform((box.x1, 0))[0]
+        word_text = fig.text(end, last_y, word, fontsize=9.5, color=ACCENT, va="center")
         word_text.set_url(link)
     else:
-        fig.text(0.012, 1 - 0.47 / height, unit, fontsize=9.5, color=MUTED, va="center")
-    fig.savefig(OUT / f"{name}.svg", transparent=True)
+        fig.text(0.012, last_y, unit_lines[-1], fontsize=9.5, color=MUTED, va="center")
+    out = OUT / f"{name}{'.phone' if phone else ''}.svg"
+    fig.savefig(out, transparent=True)
     plt.close(fig)
     if link:
-        svg = (OUT / f"{name}.svg").read_text(encoding="utf8")
+        svg = out.read_text(encoding="utf8")
         svg = svg.replace(f'<a xlink:href="{link}">', f'<a xlink:href="{link}" target="_blank" style="cursor:pointer;pointer-events:bounding-box">')
-        (OUT / f"{name}.svg").write_text(svg, encoding="utf8")
+        out.write_text(svg, encoding="utf8")
 
 
 def survey_points():
@@ -551,17 +593,21 @@ COVERAGE = {
 
 
 def timeline(kind, points):
-    """Overview time series, drawn twice: a compact version and a wide, flatter one for big
-    screens. styles.css shows one or the other, so labels stay the same size at any width."""
-    svgs = [timeline_svg(kind, points, 900, 380, "compact"), timeline_svg(kind, points, 1300, 430, "wide")]
+    """Overview time series, drawn three times: a compact version, a wide, flatter one for big
+    screens and a narrow, taller one with larger text for phones. styles.css shows one of them,
+    so labels stay readable at any width."""
+    svgs = [timeline_svg(kind, points, 900, 380, "compact"), timeline_svg(kind, points, 1300, 430, "wide"),
+            timeline_svg(kind, points, 520, 700, "phone", fs=1.3)]
     (OUT / f"adoption-{kind}.inline.html").write_text("\n".join(svgs), encoding="utf8")
 
 
-def timeline_svg(kind, points, W, H, variant):
+def timeline_svg(kind, points, W, H, variant, fs=1.0):
     """One overview time series as plain SVG, so that text uses the page font,
-    dots link to the survey pages and show a tooltip, and the chart scales with the page."""
+    dots link to the survey pages and show a tooltip, and the chart scales with the page.
+    fs: text size relative to the other drawings (set in styles.css); spacing around text follows it."""
     colour, title, unit = KINDS[kind]
-    left, right, top, bottom = 40, 110, 40, 32          # plot margins; labels may run into the right margin
+    left, top, bottom = 40 * fs, 40 * fs, 32 * fs          # plot margins; labels may run into the right margin
+    right = 110 if variant != "phone" else 60
     x0, x1 = date(2024, 1, 1).toordinal(), date(2027, 1, 1).toordinal()
     ymax = 10 * (int(max(p["value"] for p in points) * 1.15) // 10 + 1)
     pw, ph = W - left - right, H - top - bottom
@@ -580,7 +626,7 @@ def timeline_svg(kind, points, W, H, variant):
     for v in range(0, ymax + 1, step):
         out.append(f'<line class="grid{" base" if v == 0 else ""}" x1="{left}" x2="{left + pw}" '
                    f'y1="{Y(v):.1f}" y2="{Y(v):.1f}"/>')
-        out.append(f'<text class="axis ytick" x="{left - 8}" y="{Y(v) + 4:.1f}">{v}{"%" if v == ymax - ymax % step else ""}</text>')
+        out.append(f'<text class="axis ytick" x="{left - 8}" y="{Y(v) + 4 * fs:.1f}">{v}{"%" if v == ymax - ymax % step else ""}</text>')
 
     # Linear trend through every dot (each survey wave counted once)
     if len(points) >= 3:
@@ -600,7 +646,7 @@ def timeline_svg(kind, points, W, H, variant):
             out.append(f'<path class="series" d="{path}"/>')
 
     # Dots with labels: survey name in grey, value in bold. Name only on the latest wave of a series.
-    offsets = {"right": (12, 4, "start"), "above": (0, -14, "middle"), "below": (0, 22, "middle")}
+    offsets = {"right": (12 * fs, 4 * fs, "start"), "above": (0, -14 * fs, "middle"), "below": (0, 22 * fs, "middle")}
     for p in sorted(points, key=lambda p: p["when"]):
         x, y = X(p["when"]), Y(p["value"])
         marker, filled, cov = COVERAGE[p["coverage"]]
@@ -627,15 +673,15 @@ def timeline_svg(kind, points, W, H, variant):
         if key not in {p["coverage"] for p in points}:
             continue
         cls = "dot filled" if filled else "dot hollow"
-        cy = 16
+        cy = 16 * fs
         if marker == "o":
             out.append(f'<circle class="{cls} key" cx="{lx + 5}" cy="{cy}" r="5"/>')
         elif marker == "s":
             out.append(f'<rect class="{cls} key" x="{lx}" y="{cy - 5}" width="10" height="10" rx="1"/>')
         else:
             out.append(f'<path class="{cls} key" d="M{lx + 5},{cy - 6} L{lx + 10.5},{cy + 4} L{lx - 0.5},{cy + 4} Z"/>')
-        out.append(f'<text class="legend" x="{lx + 16}" y="{cy + 4}">{text}</text>')
-        lx += 32 + 7.4 * len(text)
+        out.append(f'<text class="legend" x="{lx + 16 * fs}" y="{cy + 4 * fs}">{text}</text>')
+        lx += (32 + 7.4 * len(text)) * fs
     out.append("</svg>")
     return "\n".join(out)
 
@@ -798,6 +844,7 @@ if __name__ == "__main__":
         old.unlink()
     for name, (title, unit, rows, *link) in FIGURES.items():
         bar_chart(name, title, unit, rows, *link)
+        bar_chart(name, title, unit, rows, *link, phone=True)
     points = survey_points()
     for kind in KINDS:
         timeline(kind, [p for p in points if p["kind"] == kind])

@@ -776,6 +776,39 @@ algorithmic management and social dialogue.</p>
 
 </script>
 
+<script>
+// Phones: each survey chart is swapped for its narrower copy (figures/NAME.phone.svg, written by
+// figures/make_figures.py), whose text stays readable on a small screen. Wider screens keep the normal chart.
+(function () {
+  var phone = window.matchMedia("(max-width: 575.98px)");
+  function target(base) { return phone.matches ? base.replace(/\.svg$/, ".phone.svg") : base; }
+  function swap() {
+    document.querySelectorAll('main img[src*="figures/"][src$=".svg"]').forEach(function (img) {
+      var base = img.dataset.desktopSrc || img.getAttribute("src");
+      img.dataset.desktopSrc = base;
+      if (img.getAttribute("src") !== target(base)) img.setAttribute("src", target(base));
+    });
+    // Charts embedded with <object> (for the link in the subtitle): a new element loads the other file,
+    // and its height follows the drawing once loaded
+    document.querySelectorAll("main object.chart-object").forEach(function (obj) {
+      var base = obj.dataset.desktopData || obj.getAttribute("data");
+      if (obj.getAttribute("data") === target(base)) return;
+      var copy = obj.cloneNode(true);
+      copy.dataset.desktopData = base;
+      copy.setAttribute("data", target(base));
+      copy.style.aspectRatio = "";
+      copy.addEventListener("load", function () {
+        var svg = copy.contentDocument && copy.contentDocument.documentElement;
+        var box = svg && svg.viewBox && svg.viewBox.baseVal;
+        if (box && box.width && phone.matches) copy.style.aspectRatio = box.width + " / " + box.height;
+      });
+      obj.replaceWith(copy);
+    });
+  }
+  swap();
+  phone.addEventListener("change", swap);
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

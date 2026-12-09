@@ -479,7 +479,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../surveys/2025/bick-et-al.html">2025</a></li><li class="breadcrumb-item"><a href="../../surveys/2025/osh-pulse.html">EU-OSHA OSH Pulse</a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><a href="https://osha.europa.eu/en/publications/osh-pulse-2025-occupational-safety-and-health-era-climate-and-digital-change" class="title-source" target="_blank" rel="noopener" title="EU-OSHA: OSH Pulse 2025">EU-OSHA OSH Pulse</a></h1>
+<h1 class="title"><a href="https://osha.europa.eu/en/publications/osh-pulse-2025-occupational-safety-and-health-era-climate-and-digital-change" class="title-source" rel="noopener" target="_blank" title="EU-OSHA: OSH Pulse 2025">EU-OSHA OSH Pulse</a></h1>
 </div>
 
 
@@ -774,6 +774,39 @@ outcomes, climate and heat at work, and job insecurity.</p>
 
 </script>
 
+<script>
+// Phones: each survey chart is swapped for its narrower copy (figures/NAME.phone.svg, written by
+// figures/make_figures.py), whose text stays readable on a small screen. Wider screens keep the normal chart.
+(function () {
+  var phone = window.matchMedia("(max-width: 575.98px)");
+  function target(base) { return phone.matches ? base.replace(/\.svg$/, ".phone.svg") : base; }
+  function swap() {
+    document.querySelectorAll('main img[src*="figures/"][src$=".svg"]').forEach(function (img) {
+      var base = img.dataset.desktopSrc || img.getAttribute("src");
+      img.dataset.desktopSrc = base;
+      if (img.getAttribute("src") !== target(base)) img.setAttribute("src", target(base));
+    });
+    // Charts embedded with <object> (for the link in the subtitle): a new element loads the other file,
+    // and its height follows the drawing once loaded
+    document.querySelectorAll("main object.chart-object").forEach(function (obj) {
+      var base = obj.dataset.desktopData || obj.getAttribute("data");
+      if (obj.getAttribute("data") === target(base)) return;
+      var copy = obj.cloneNode(true);
+      copy.dataset.desktopData = base;
+      copy.setAttribute("data", target(base));
+      copy.style.aspectRatio = "";
+      copy.addEventListener("load", function () {
+        var svg = copy.contentDocument && copy.contentDocument.documentElement;
+        var box = svg && svg.viewBox && svg.viewBox.baseVal;
+        if (box && box.width && phone.matches) copy.style.aspectRatio = box.width + " / " + box.height;
+      });
+      obj.replaceWith(copy);
+    });
+  }
+  swap();
+  phone.addEventListener("change", swap);
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

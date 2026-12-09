@@ -49,5 +49,6 @@ format:
     include-after-body:
       - includes/sidebar-data.html
       - includes/sidebar.html
+      - includes/mobile.html
     filters:
       - filters/survey-card.lua
