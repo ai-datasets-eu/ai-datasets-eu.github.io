@@ -1,8 +1,8 @@
 <script>
 // Sidebar extras: a coloured dot per survey (who was asked), a filter by population, and a
-// country filter (surveys covering that country, plus a link to its national surveys if any).
+// country filter (surveys covering that country).
 // Data: includes/sidebar-data.html, written by figures/make_figures.py from the survey headers
-// (`asked`, `countries`) and the country pages (countries/*.qmd).
+// (`asked`, `countries`).
 (() => {
   const data = window.SIDEBAR_DATA;
   const sidebar = document.querySelector("#quarto-sidebar");
@@ -17,10 +17,6 @@
     items.push({ li: a.closest("li.sidebar-item"), ...info });
   });
 
-  // Root of the site, from the Overview link (works at any folder depth)
-  const home = sidebar.querySelector('a.sidebar-link[href$="index.html"]');
-  const root = home ? home.getAttribute("href").replace(/index\.html$/, "") : "";
-
   // Filter controls under the search box
   const labels = { all: "All", individuals: "Individuals", workers: "Workers", firms: "Firms" };
   const bar = document.createElement("div");
@@ -33,8 +29,7 @@
     '<select class="filter-country" aria-label="Show surveys covering a country">' +
     '<option value="">All countries</option>' +
     data.countries.map(([code, name]) => `<option value="${code}">${name}</option>`).join("") +
-    "</select>" +
-    '<a class="filter-national" hidden></a>';
+    "</select>";
   // Layout: [search box][filter button] on one row; the filters open in a panel below it,
   // and while a filter is on a one-line summary (with a clear button) shows instead
   const search = sidebar.querySelector(".sidebar-search");
@@ -56,7 +51,6 @@
   bar.after(summary);
   if (!search) bar.before(toggle);
   const select = bar.querySelector("select");
-  const national = bar.querySelector(".filter-national");
 
   const state = { pop: "all", country: "" };
   try { Object.assign(state, JSON.parse(sessionStorage.getItem("survey-filter2")) || {}); } catch (e) {}
@@ -78,14 +72,7 @@
       const kids = sec.querySelectorAll("ul li.sidebar-item");
       sec.hidden = kids.length > 0 && [...kids].every(li => li.hidden);
     });
-    // Link to the country's own page, if it has one
     const name = state.country ? data.countries.find(([c]) => c === state.country)[1] : "";
-    const anchor = data.national[state.country];
-    national.hidden = !anchor;
-    if (anchor) {
-      national.href = root + anchor;
-      national.textContent = "Country page: " + name + " \u2192";
-    }
     // Summary line while a filter is on and the panel is closed
     const active = state.pop !== "all" || !!state.country;
     toggle.classList.toggle("active", active);
@@ -93,8 +80,7 @@
     summary.hidden = !active || !bar.hidden;
     summary.innerHTML = active
       ? '<span class="filter-what">' + parts.join(" · ") + "</span>" +
-        '<button type="button" class="filter-clear" aria-label="Clear filter">×</button>' +
-        (anchor ? '<a class="filter-national" href="' + national.href + '">' + national.textContent + "</a>" : "")
+        '<button type="button" class="filter-clear" aria-label="Clear filter">×</button>'
       : "";
     try { sessionStorage.setItem("survey-filter2", JSON.stringify(state)); } catch (e) {}
   };
@@ -114,10 +100,16 @@
   });
   apply();
 
-  // Country pages and the company surveys page sit under "Country evidence", whose list is hidden
-  // (styles.css): mark the "Country evidence" link as the current page instead
-  const ce = sidebar.querySelector('a.sidebar-link[href$="country-evidence.html"]');
-  const sec = ce && ce.closest("li.sidebar-item-section");
-  if (sec && sec.querySelector("ul.sidebar-section .sidebar-link.active")) ce.classList.add("active");
+  // "Additional surveys" starts collapsed, unless the page open is the section page or one of its surveys
+  const extra = sidebar.querySelector('a.sidebar-link[href$="additional-surveys.html"]');
+  const sec = extra && extra.closest("li.sidebar-item-section");
+  const list = sec && sec.querySelector("ul.sidebar-section");
+  if (list && !extra.classList.contains("active") && !list.querySelector(".sidebar-link.active")) {
+    list.classList.remove("show");
+    sec.querySelectorAll('[data-bs-toggle="collapse"]').forEach(t => {
+      t.setAttribute("aria-expanded", "false");
+      t.classList.add("collapsed");
+    });
+  }
 })();
 </script>

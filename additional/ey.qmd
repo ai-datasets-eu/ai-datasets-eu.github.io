@@ -1,0 +1,20 @@
+---
+title: "EY – 2025"
+order: 3
+survey-name: "European AI Barometer 2025"
+link: "https://www.ey.com/content/dam/ey-unified-site/ey-com/es-es/insights/ai/documents/ey-european-ai-barometer-2025.pdf"
+link-text: "EY (2025): European AI Barometer"
+who: "EY"
+when: "March 2025"
+where: "Austria, Belgium, Germany, Spain, France, Italy, Netherlands, Portugal (plus 1 Western European country outside the EU)"
+countries: [AT, BE, DE, ES, FR, IT, NL, PT]
+asked: "Workers"
+n: "4,942"
+sample: "Managers and employees in 9 Western European countries"
+use: any
+question: "\"Have you ever been involved with Artificial Intelligence (for example ChatGPT, Perplexity, Midjourney) or have you actively used it?\""
+adoption-text: "Workers: 78% have ever used or been involved with AI (2025)"
+other-topics: "Attitudes towards AI."
+---
+
+![](../figures/ey-barometer.svg){fig-alt="EY European AI Barometer: 78% of workers had ever used or been involved with AI in 2025, up from 72% in 2024; 70% have a positive attitude towards AI."}

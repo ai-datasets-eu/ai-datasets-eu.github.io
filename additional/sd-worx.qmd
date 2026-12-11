@@ -1,0 +1,19 @@
+---
+title: "SD Worx – 2026"
+order: 2
+survey-name: "HR and Payroll Pulse 2026"
+link: "https://www.sdworx.com/en-en/about-sd-worx/press/2026-07-16-seven-out-ten-european-ai-users-say-they-work-more-efficiently-thanks-ai"
+link-text: "SD Worx (2026): Seven out of ten European AI users say they work more efficiently thanks to AI"
+who: "SD Worx, fieldwork by iVOX"
+when: "27 January to 20 February 2026"
+where: "Belgium, Germany, Ireland, Spain, France, Croatia, Italy, Netherlands, Poland, Romania, Slovenia, Finland, Sweden (plus 3 European countries outside the EU)"
+countries: [BE, DE, IE, ES, FR, HR, IT, NL, PL, RO, SI, FI, SE]
+asked: [Workers, Firms]
+n: ["16,500", "5,936"]
+sample: "Employees, and HR decision-makers, in 16 European countries"
+use: work
+question: "Whether and how often employees use AI at work; exact wording not published"
+adoption-text: "Workers: 29% use AI at work at least once a week (2026)"
+---
+
+![](../figures/sdworx.svg){fig-alt="SD Worx: 29% of European employees used AI at least once a week in 2026; in 2025, 23% used AI regularly at work, up from 18% in 2024, and 38% of employers invested in AI."}

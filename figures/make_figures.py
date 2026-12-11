@@ -254,137 +254,10 @@ FIGURES = {
          ('Germany', 51), ('Belgium', 47), ('Netherlands (lowest in the EU)', 43)],
     ),
     "pwc-hopes": (
-        "Employees using AI at work (2026)",
-        "Employees, May-June 2026",
-        [('*Belgium', 56), ('Western Europe', 56), ('North America', 55), ('Asia Pacific', 72), ('Middle East', 80)],
-    ),
-    "mckinsey-regions": (
-        "Organisations using AI in at least one function (2025)",
-        "Respondents to McKinsey's online survey, by region, as published in the AI Index 2026",
-        [('*Europe', 91), ('North America', 90), ('All regions', 88), ('Greater China', 88),
-         ('Developing markets', 88), ('Asia-Pacific', 82)],
-    ),
-    "mckinsey-jobs": (
-        "AI and head count: expected and reported change",
-        "Respondents whose organisation regularly uses AI, global",
-        [('Expect a decline next year, 2025 survey', 32), ('*Expect a decline next year, 2026 survey', 39),
-         ('Expect little or no change next year, 2026 survey', 43), ('Report a decline over the past year, 2026 survey', 14)],
-    ),
-    # National surveys
-    "ifo-trend": (
-        "German firms using AI in their business processes",
-        "Firms, ifo Business Survey",
-        [('2023', 13.3), ('2024', 27), ('2025', 40.9), ('*2026', 54.5)],
-    ),
-    "bundesbank-genai": (
-        "German firms using or planning to use generative AI",
-        "Firms, firm-weighted; all three years asked in Q2 2025",
-        [('2024', 26), ('*2025', 44), ('2026', 56)],
-    ),
-    "bdi-trend": (
-        "Italian firms using AI",
-        "Firms with 20+ employees",
-        [('2024', 13), ('Start of 2025', 27), ('*Start of 2026', 32)],
-    ),
-    "bdf-use": (
-        "French firms using AI (early 2026)",
-        "Firms with 20+ employees",
-        [('*Generative AI', 67), ('Non-generative AI', 35), ('Generative AI, 20-49 employees', 64), ('Generative AI, 1,000+ employees', 83)],
-    ),
-    "bde-use": (
-        "Spanish firms using AI (late 2024)",
-        "Firms",
-        [('*Any AI', 19.9), ('Generative AI', 18.1), ('Predictive AI', 14.6)],
-    ),
-    "iab-size": (
-        "German establishments using generative AI (2025)",
-        "Establishments, by number of employees",
-        [('*All', 24), ('1-9', 21), ('10-49', 28), ('50-199', 38), ('200+', 48)],
-    ),
-    "diwabe": (
-        "How often German employees work with AI programs (2024)",
-        "Employees aged 16-65",
-        [('Never', 35.7), ('Rarely or sometimes', 44.8), ('*Often or always', 19.6)],
-    ),
-    "austria": (
-        "Generative AI use in Austria, last three months",
-        "People aged 16-74, any purpose",
-        [('2024', 28.0), ('*2025', 39.4), ('Employed people, 2025', 43.2), ('Aged 16-24, 2025', 73.2)],
-    ),
-    "cbs-work": (
-        "Dutch workers using AI for their work (2025)",
-        "Adults in paid work",
-        [('*All', 42.9), ('Higher education', 55.5), ('Medium education', 32.0), ('Lower education', 19.7)],
-    ),
-    "tno-wea": (
-        "Dutch employers using algorithms, AI or big data (2024)",
-        "Establishments with 5+ employees",
-        [('*All', 12.8), ('5-9 employees', 10.5), ('10-49', 11.8), ('50-99', 26.4), ('100+', 27.2)],
-    ),
-    "humlum": (
-        "Danish workers in AI-exposed occupations using ChatGPT for work",
-        "Workers in 11 occupations",
-        [('Late 2023', 39.8), ('*Late 2024', 49.1)],
-    ),
-    "etla": (
-        "Generative AI use in Finland (October 2024)",
-        "Each group",
-        [('Have used generative AI (all aged 18-79)', 47), ('*Have used it for work (people in work)', 29), ('Use it weekly (people in work)', 11)],
-    ),
-    "tem-barometer": (
-        "AI at Finnish workplaces (autumn 2025)",
-        "Wage earners; last two bars: those whose workplace uses AI",
-        [('*AI is used at their workplace', 45), ('Of those: AI improved their own efficiency', 45), ('Of those: AI replaced some work tasks', 18)],
-    ),
-    "nbp": (
-        "Polish enterprises using AI tools",
-        "Surveyed non-financial enterprises; large firms over-represented",
-        [('Q4 2024', 13.7), ('*Q2 2026', 42), ('Large firms, Q2 2026', 59), ('Medium-sized firms, Q2 2026', 43),
-         ('Small and micro firms, Q2 2026', 28)],
-    ),
-    "bopf-2026": (
-        "German firms using at least one AI technology (2026)",
-        "Firms, employment-weighted",
-        [('January 2026', 65), ('*July 2026', 78)],
-    ),
-    "insee-tic": (
-        "French enterprises using AI",
-        "Enterprises with 10+ employees",
-        [('2023', 6), ('2024', 10), ('*2025', 18), ('10-49 employees, 2025', 15), ('50-249, 2025', 31), ('250+, 2025', 58)],
-    ),
-    "sige-ai": (
-        "How important is AI to Italian firms? (Q3 2024)",
-        "Firms with 50+ employees in industry and non-financial services",
-        [('*Important and already adopting it', 11.2), ('Important, plan to adopt within 2 years', 28.4),
-         ('Not important for the business', 33.4), ("Don't know or no answer", 26.9)],
-    ),
-    "bdi-households": (
-        "Generative AI use in Italy (August-September 2024)",
-        "Respondents to the Bank of Italy household survey, any purpose",
-        [('*Used it in the past 12 months', 26), ('Use it at least weekly', 10),
-         ('Workers and retirees: used it in the past 12 months', 36), ('Workers and retirees: use it at least weekly', 13)],
-    ),
-    "statbel-ent": (
-        "Belgian enterprises using AI",
-        "Enterprises with 10+ persons employed",
-        [('2023', 13.8), ('2024', 24.7), ('2025', 34.5), ('*2026', 50.3), ('Brussels, 2026', 59.7), ('Flanders, 2026', 50.5), ('Wallonia, 2026', 45.3)],
-    ),
-    "statbel-ind": (
-        "Generative AI use in Belgium (2025)",
-        "People aged 16-74 (unless stated), any purpose, last 3 months",
-        [('*All', 42.0), ('Brussels', 47.1), ('Flanders', 43.5), ('Wallonia', 37.5),
-         ('Workers', 48.5), ('Aged 16-24', 74.4), ('Aged 65-74', 11.7)],
-    ),
-    "dst-ent": (
-        "Danish enterprises using AI",
-        "Enterprises with 10+ employees, reference month January",
-        [('2023', 15), ('2024', 28), ('2025', 42), ('*2026', 59), ('AI to produce written text or speech, 2026', 44)],
-    ),
-    "dst-ind": (
-        "AI use in Denmark, by situation",
-        "Residents aged 16+",
-        [('In connection with work, 2024', 21), ('*In connection with work, 2025', 27),
-         ('Private purposes, 2025', 34), ('Use it daily, 2025', 11)],
+        "Employees who used AI at work in the past 12 months (2026)",
+        "Global figure from PwC's global release; country figures from PwC's national offices",
+        [('*All 48 countries and regions', 64), ('Austria', 60), ('Romania', 58), ('Belgium (period not stated)', 56),
+         ('Netherlands', 54), ('Germany', 53), ('Sweden', 52), ('Ireland', 51)],
     ),
     # EU surveys added from the wider search
     "dd-use": (
@@ -732,7 +605,7 @@ def pops(asked, use):
 def survey_index():
     """Every EU survey page: title, year, page path, who was asked, EU countries covered."""
     out = []
-    for path in sorted(ROOT.glob("surveys/*/*.qmd")):
+    for path in sorted(ROOT.glob("surveys/*/*.qmd")) + sorted(ROOT.glob("additional/*.qmd")):
         meta = yaml.safe_load(path.read_text(encoding="utf8").split("---")[1])
         asked = str(meta.get("asked", "")).lower()
         cov = meta.get("countries", "eu27")
@@ -747,96 +620,33 @@ def survey_index():
     return out
 
 
-def country_pages():
-    """Country pages (countries/*.qmd): EU country code -> page path and number of national surveys."""
-    pages = {}
-    for path in sorted(ROOT.glob("countries/*.qmd")):
-        text = path.read_text(encoding="utf8")
-        code = yaml.safe_load(text.split("---")[1]).get("country")
-        if code not in EU_COUNTRIES:
-            raise ValueError(f"{path}: `country` must be an EU country code, not {code!r}")
-        pages[code] = {"url": path.relative_to(ROOT).with_suffix(".html").as_posix(), "stem": path.stem,
-                       "n": text.count("{.survey-entry")}
-    return pages
-
-
-def sidebar_data(surveys, pages):
+def sidebar_data(surveys):
     """Data for the sidebar script (includes/sidebar.html): for each survey page, who was asked
-    and which EU countries it covers; the EU countries; and the countries with their own page."""
+    and which EU countries it covers; and the EU countries."""
     import json
     data = {"surveys": {s["url"]: {"pops": s["pops"], "countries": s["countries"]} for s in surveys},
-            "countries": sorted(EU_COUNTRIES.items(), key=lambda kv: kv[1]),
-            "national": {code: page["url"] for code, page in pages.items()}}
+            "countries": sorted(EU_COUNTRIES.items(), key=lambda kv: kv[1])}
     (ROOT / "includes" / "sidebar-data.html").write_text(
         "<script>window.SIDEBAR_DATA = " + json.dumps(data) + ";</script>", encoding="utf8")
 
 
-def country_grid(surveys, pages):
-    """Index of the country evidence page: one tile per EU country, each linking to its page."""
+def company_grid():
+    """Index of the additional surveys page: one card per page in additional/ ("Company – Year",
+    the survey's name and the number of EU countries it covers), in the order of their `order` field."""
+    pages = []
+    for path in ROOT.glob("additional/*.qmd"):
+        meta = yaml.safe_load(path.read_text(encoding="utf8").split("---")[1])
+        pages.append((meta.get("order", 99), path, meta))
     tiles = []
-    for code, name in sorted(EU_COUNTRIES.items(), key=lambda kv: kv[1]):
-        page = pages.get(code)
-        if not page:
-            raise ValueError(f"no page in countries/ for {name} ({code})")
-        n_eu = sum(code in s["countries"] for s in surveys)
-        n = page["n"]
-        count = f'{n} national survey{"s" if n != 1 else ""}' if n else "No national surveys yet"
-        tiles.append(f'<a class="country-tile{" has-national" if n else ""}" href="{page["url"]}">'
-                     f'<span class="ct-name">{name}</span><span class="ct-count">{count}</span>'
-                     f'<span class="ct-eu">{n_eu} EU-wide surveys</span></a>')
-    (OUT / "country-grid.inline.html").write_text('<div class="country-grid">' + "".join(tiles) + "</div>",
+    for _, path, meta in sorted(pages, key=lambda p: (p[0], p[1].name)):
+        n = len(meta.get("countries") or [])
+        eu = f"{n} EU countries" if n else "EU countries not published"
+        tiles.append(f'<a class="survey-tile" href="additional/{path.stem}.html">'
+                     f'<span class="st-name">{meta["title"]}</span>'
+                     f'<span class="st-title">{meta.get("survey-name", "")}</span>'
+                     f'<span class="st-eu">{eu}</span></a>')
+    (OUT / "company-grid.inline.html").write_text('<div class="survey-grid">' + "".join(tiles) + "</div>",
                                                 encoding="utf8")
-
-
-def company_surveys():
-    """Company surveys and the EU countries they cover, from the `companies` field in the header of
-    company-surveys.qmd. `countries` is a list of EU codes, or "eu27"; `notes` gives a country's
-    own figure where the source publishes one."""
-    meta = yaml.safe_load((ROOT / "company-surveys.qmd").read_text(encoding="utf8").split("---")[1])
-    out = []
-    for c in meta.get("companies", []):
-        cov = c.get("countries") or []
-        codes = list(EU_COUNTRIES) if cov == "eu27" else list(cov)
-        unknown = set(codes) - set(EU_COUNTRIES) - {"none"}
-        if unknown:
-            raise ValueError(f"company-surveys.qmd, {c['name']}: unknown country codes {sorted(unknown)}")
-        out.append({**c, "countries": codes, "notes": c.get("notes") or {}})
-    return out
-
-
-def country_coverage(surveys, pages, companies):
-    """For each country page: the EU-wide surveys and the company surveys that cover the country
-    (includes/coverage/<page>.html)."""
-    folder = ROOT / "includes" / "coverage"
-    folder.mkdir(parents=True, exist_ok=True)
-    for old in folder.glob("*.html"):
-        old.unlink()
-    for code, page in pages.items():
-        name = EU_COUNTRIES[code]
-        covering = [s for s in surveys if code in s["countries"]]
-        items = "".join(
-            f'<li><a href="../{s["url"]}" class="cov-link {" ".join("pop-" + p for p in s["pops"])}">'
-            f'{s["title"]}</a> <span class="cov-year">{s["year"]}</span></li>'
-            for s in sorted(covering, key=lambda s: (-int(s["year"]), s["title"])))
-        html = (f'<section class="coverage"><h2>EU-wide surveys covering {name}</h2>'
-                f'<p class="coverage-note">{len(covering)} of the {len(surveys)} EU survey pages include {name}. '
-                'The dot shows who was asked: <span class="key key-individuals"></span>individuals, '
-                '<span class="key key-workers"></span>workers, <span class="key key-firms"></span>firms.</p>'
-                f'<ul class="coverage-list">{items}</ul></section>')
-        mine = [c for c in companies if code in c["countries"]]
-        if mine:
-            rows = "".join(
-                f'<li><a href="../company-surveys.html#{c["anchor"]}">{c["name"]}</a>'
-                f' <span class="cov-year">{c["company"]}, {c["year"]}</span>'
-                + (f'<div class="cov-note">{c["notes"][code]}</div>' if code in c["notes"] else "")
-                + "</li>"
-                for c in mine)
-            html += (f'<section class="coverage coverage-company"><h2>Company surveys covering {name}</h2>'
-                     '<p class="coverage-note">Run or commissioned by private companies. Most use online panels '
-                     'and loose definitions of "using AI" and publish little on method, so treat them with care; '
-                     'they are not plotted on the overview.</p>'
-                     f'<ul class="coverage-list company-list">{rows}</ul></section>')
-        (folder / f'{page["stem"]}.html').write_text(html, encoding="utf8")
 
 
 if __name__ == "__main__":
@@ -849,8 +659,6 @@ if __name__ == "__main__":
     for kind in KINDS:
         timeline(kind, [p for p in points if p["kind"] == kind])
     overview_stats(points)
-    surveys, pages = survey_index(), country_pages()
-    sidebar_data(surveys, pages)
-    country_grid(surveys, pages)
-    country_coverage(surveys, pages, company_surveys())
+    sidebar_data(survey_index())
+    company_grid()
     print(f"wrote {len(FIGURES)} survey charts and {len(KINDS)} overview charts to {OUT}")

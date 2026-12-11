@@ -1,0 +1,22 @@
+---
+title: "AWS – 2026"
+order: 1
+survey-name: "Unlocking Europe's AI Potential 2026"
+link: "https://www.unlockingeuropesaipotential.com/_files/ugd/c4ce6f_e3480cb3bb59487d9428059e7f5019e7.pdf"
+link-text: "AWS / Strand Partners (2026): Unlocking Europe's AI Potential"
+who: "Amazon Web Services, fieldwork by Strand Partners"
+when: "Published March 2026; fieldwork dates not stated"
+where: "Belgium, Czechia, Denmark, Germany, Ireland, Greece, Spain, France, Italy, Netherlands, Poland, Portugal, Finland, Sweden (plus 3 European countries outside the EU)"
+countries: [BE, CZ, DK, DE, IE, EL, ES, FR, IT, NL, PL, PT, FI, SE]
+asked: "Firms"
+n: "17,000"
+sample: "Business leaders in 17 European countries"
+use: firm
+question: "Whether the business has adopted AI; exact wording not published"
+adoption-text: "Firms: 54% say they have adopted AI (2026)"
+other-topics: "Stage of AI adoption (basic, intermediate, advanced)."
+---
+
+![](../figures/aws-trend.svg){fig-alt="Share of European businesses that say they have adopted AI: 33% in 2024, 42% in 2025, 54% in 2026."}
+
+![](../figures/aws-stage.svg){fig-alt="AI adopters by stage in 2026: basic 58%, intermediate 17%, advanced 22%; the published shares sum to 97%."}

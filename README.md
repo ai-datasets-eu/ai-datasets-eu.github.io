@@ -11,19 +11,18 @@ _quarto.yml               site configuration and sidebar (one section per year)
 index.qmd                 overview page
 surveys/<year>/*.qmd      one page per survey; the YAML header fills the table
 surveys/_template.qmd     template for a new entry
-country-evidence.qmd      index of the country pages (grid of the 27 EU countries)
-countries/*.qmd           one page per country; each national survey is a `::: {.survey-entry ...}` block
-includes/                 sidebar script and data, and the generated lists of EU-wide surveys per country
-company-surveys.qmd       surveys run by private companies, one section per company
+includes/                 sidebar script and data
+additional-surveys.qmd    section page for the surveys run by private companies (intro and one card per survey)
+additional/*.qmd          one page per company survey that covers several EU countries; same header as surveys/
 figures/make_figures.py   data and code for all charts (writes figures/*.svg)
 filters/survey-card.lua   builds the link and table from the YAML header
 styles.css                fonts, colours, table
 docs/                     rendered site (serve this folder with GitHub Pages)
 ```
 
-## Adding a national survey
+## Adding a company survey
 
-Add a `::: {.survey-entry name="..." link="..." who="..." when="..." asked="Firms" n="..." sample="..." use="firm" question="..."}` block, with its notes and chart inside, to `countries/<country>.qmd`. For a new country, copy an existing country page and set `country:` to its EU code; the grid, the sidebar and the list of EU-wide surveys pick it up when you run `python figures/make_figures.py`.
+Only company surveys that cover several EU countries are listed. Copy one of `additional/*.qmd`, fill in the header like a survey page (title `"Company – Year"`, `survey-name`, `order` for its place in the menu, `countries` = the EU codes it covers, `[]` if not published, and `adoption-text` instead of the adoption fields, so it stays off the overview charts), and run `python figures/make_figures.py` to update the cards on `additional-surveys.qmd`.
 
 ## Adding a survey
 

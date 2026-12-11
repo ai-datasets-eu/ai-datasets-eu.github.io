@@ -1,0 +1,22 @@
+---
+title: "Deloitte – 2024"
+order: 4
+survey-name: "Trust in generative AI: a European perspective"
+link: "https://www.deloitte.com/global/en/insights/topics/digital-transformation/trust-in-generative-ai-in-europe.html"
+link-text: "Deloitte (2024): Trust in generative AI: a European perspective"
+who: "Deloitte"
+when: "28 June to 12 August 2024"
+where: "Belgium, Germany, Spain, France, Ireland, Italy, Netherlands, Poland, Sweden (plus 2 European countries outside the EU)"
+countries: [BE, DE, ES, FR, IE, IT, NL, PL, SE]
+asked: "Individuals"
+n: "30,252"
+sample: "People aged 16 to 75 in 11 European countries"
+use: both
+question: "\"Have you ever used any generative AI tools, or not?\""
+adoption-text: "Individuals: 44% have ever used generative AI (2024)"
+other-topics: "Awareness of generative AI, and trust in it."
+---
+
+![](../figures/deloitte-use.svg){fig-alt="Deloitte 2024, all respondents: 44% had used generative AI, 22% were aware but not using it, 34% were unaware or unsure."}
+
+![](../figures/deloitte-purpose.svg){fig-alt="Among people aware of generative AI: 47% used it for personal tasks, 23% for work."}

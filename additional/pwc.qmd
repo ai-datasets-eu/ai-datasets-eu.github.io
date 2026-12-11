@@ -1,0 +1,20 @@
+---
+title: "PwC – 2026"
+order: 6
+survey-name: "Global Workforce Hopes and Fears Survey 2026"
+link: "https://www.pwc.com/gx/en/issues/workforce/hopes-and-fears.html"
+link-text: "PwC (2026): Global Workforce Hopes and Fears Survey"
+who: "PwC; country results published by PwC's national offices"
+when: "May and June 2026"
+where: "48 countries and regions; the full list is not published. National results for Austria, Belgium, Denmark, Germany, Greece, Ireland, Netherlands, Romania and Sweden; Latvia is not reported separately"
+countries: [AT, BE, DK, DE, EL, IE, NL, RO, SE]
+asked: "Workers"
+n: "49,364"
+sample: "Workers in 29 sectors, weighted to each country's working population by gender and age; national samples from 437 (Denmark) to 1,685 (Germany)"
+use: work
+question: "Whether employees used AI at work in the past 12 months; exact wording not published"
+adoption-text: "Workers: 64% used AI at work in the past 12 months (2026, all countries and regions); 51% (Ireland) to 60% (Austria) in the EU countries with national releases"
+other-topics: "Daily use of generative AI, AI skills and training, job security, and intention to change employer."
+---
+
+![](../figures/pwc-hopes.svg){fig-alt="Employees who used AI at work in the past 12 months, 2026: 64% across all 48 countries and regions; from PwC national offices, Austria 60%, Romania 58%, Belgium 56% (period not stated), Netherlands 54%, Germany 53%, Sweden 52%, Ireland 51%."}

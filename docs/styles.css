@@ -22,8 +22,7 @@ code { color: #b5295c; }
 
 /* Sidebar: set the year dividers (and the Overview) a visual tier above the survey links */
 .sidebar-item-section > .sidebar-item-container .menu-text,
-.sidebar-menu-container .sidebar-item-text[href$="index.html"] .menu-text,
-.sidebar-menu-container .sidebar-item-text[href$="country-evidence.html"] .menu-text {
+.sidebar-menu-container .sidebar-item-text[href$="index.html"] .menu-text {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -242,10 +241,8 @@ body:has(.hero) #quarto-content, body:has(.hero) main.content { margin-top: 0 !i
 .filter-what { font-weight: 600; color: var(--accent); }
 .filter-clear { border: 0; background: none; padding: 0 .2rem; font-size: 1rem; line-height: 1; color: #84849b; cursor: pointer; }
 .filter-clear:hover { color: #1c1c45; }
-.filter-summary .filter-national { flex-basis: 100%; margin-top: .1rem; }
-#quarto-sidebar a.filter-national { color: var(--accent); font-weight: 500; }
 
-.filter-summary[hidden], .filter-national[hidden], .sidebar-filter[hidden] { display: none !important; }
+.filter-summary[hidden], .sidebar-filter[hidden] { display: none !important; }
 
 /* Sidebar: filter panel */
 .sidebar-filter { margin: .6rem 0 .2rem; }
@@ -264,8 +261,6 @@ body:has(.hero) #quarto-content, body:has(.hero) main.content { margin-top: 0 !i
   border: 1px solid #e1e1e7; border-radius: 6px; background: #fff;
 }
 .filter-country.on { border-color: var(--accent); color: var(--accent); font-weight: 600; }
-.filter-national { display: block; margin-top: .4rem; font-size: .8rem; font-weight: 600; color: var(--accent); text-decoration: none; }
-.filter-national:hover { text-decoration: underline; }
 
 /* Sidebar logo */
 .sidebar-logo-link { display: block; text-align: center; }
@@ -273,60 +268,22 @@ body:has(.hero) #quarto-content, body:has(.hero) main.content { margin-top: 0 !i
 /* The logo stands in for the site title in the sidebar (the title stays in _quarto.yml for the browser tab and search) */
 .sidebar-header .sidebar-title { display: none; }
 
-/* ---------- Country evidence: index grid and country pages ---------- */
-.country-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: .6rem; margin: 1.6rem 0 2rem; }
-.country-tile {
-  display: flex; flex-direction: column; gap: .1rem; padding: .7rem .85rem; border-radius: 10px;
-  border: 1px solid #ededf0; background: #fafafb; color: #84849b; text-decoration: none;
+/* ---------- Additional surveys: one card per survey, linking to its section ---------- */
+.survey-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: .6rem; margin: 1.6rem 0 2rem; }
+.survey-tile {
+  display: flex; flex-direction: column; gap: .15rem; padding: .7rem .85rem; border-radius: 10px;
+  border: 1px solid #b0c6ff; background: #fff; color: #505070; text-decoration: none;
 }
-.country-tile .ct-name { font-weight: 600; color: #696984; }
-.country-tile .ct-count { font-size: .85rem; }
-.country-tile .ct-eu { font-size: .75rem; color: #a0a0b1; }
-.country-tile { background: #fff; border-color: #e1e1e7; }
-.country-tile .ct-name { color: var(--accent); }
-.country-tile.has-national { border-color: #b0c6ff; }
-.country-tile.has-national .ct-count { color: #1c1c45; font-weight: 600; }
-.country-tile:hover { border-color: var(--accent); box-shadow: 0 4px 14px rgba(0, 70, 255, .10); }
-.coverage-company .company-list { columns: 1; }
-.company-list li { padding: .35rem 0; }
-.company-list .cov-note { font-size: .88rem; color: #505070; margin-top: .1rem; }
-
-.survey-entry-out { margin: 0 0 2.4rem; }
-.survey-entry-out h3.entry-title { font-size: 1.25rem; margin: 1.6rem 0 .5rem; }
-.survey-entry-out h3.entry-title a { text-decoration: none; }
-.survey-entry-out h3.entry-title a:hover { text-decoration: underline; }
-.survey-card.entry-card { margin: .4rem 0 1rem; }
-
-.coverage { margin-top: 3rem; }
-.coverage-note { color: #505070; font-size: .95rem; }
-.coverage-list { list-style: none; padding: 0; columns: 2 18rem; column-gap: 2rem; margin: .6rem 0 0; }
-.coverage-list li { break-inside: avoid; padding: .2rem 0; }
-.coverage-list .cov-link { text-decoration: none; }
-.coverage-list .cov-link::before, .coverage-note .key {
-  content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%;
-  margin: 0 .45rem 1px 0; vertical-align: middle; background: var(--dot, #b9b9c5);
-}
-.coverage-note .key { margin: 0 .3rem 1px .2rem; }
-.pop-individuals, .key-individuals { --dot: #0046ff; }
-.pop-workers, .key-workers { --dot: #ffbe5c; }
-.pop-firms, .key-firms { --dot: #696984; }
-.pop-individuals.pop-workers { --dot: linear-gradient(90deg, #0046ff 50%, #ffbe5c 50%); }
-.coverage-list .cov-year { color: #a0a0b1; font-size: .85rem; }
-
-/* Sidebar: "Country evidence" is one link; its pages (countries, company surveys) are not listed */
-.sidebar-item-section:has(> .sidebar-item-container a[href$="country-evidence.html"]) > ul.sidebar-section,
-.sidebar-item-section:has(> .sidebar-item-container a[href$="country-evidence.html"]) .sidebar-item-toggle { display: none !important; }
+.survey-tile .st-name { font-weight: 600; color: var(--accent); }
+.survey-tile .st-title { font-size: .85rem; color: #1c1c45; }
+.survey-tile .st-eu { font-size: .75rem; color: #a0a0b1; }
+.survey-tile:hover { border-color: var(--accent); box-shadow: 0 4px 14px rgba(0, 70, 255, .10); }
 
 /* Survey pages: the title links to the source */
 h1.title a.title-source { color: inherit; font-weight: inherit; text-decoration: none; }
 h1.title a.title-source::after { content: "\2197"; font-size: .55em; font-weight: 500; margin-left: .3em; vertical-align: .45em; color: #84849b; }
 h1.title a.title-source:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .15em; }
 h1.title a.title-source:hover::after { color: var(--accent); }
-
-/* Warning on the country evidence page: red text with an information icon */
-.disclaimer { display: flex; gap: .5rem; align-items: flex-start; color: #cb2029; font-weight: 500; margin: 1rem 0 1.4rem; }
-.disclaimer .bi { flex: none; font-size: 1.1rem; line-height: 1.4; }
-.disclaimer a { color: inherit; text-decoration: underline; }
 
 /* ---------- Phones (narrower than 576px); wider screens are not affected ---------- */
 /* Overview charts: the phone drawing (narrow, taller, larger text; figures/make_figures.py) replaces the compact one */

@@ -1,0 +1,20 @@
+---
+title: "KPMG – 2025"
+order: 5
+survey-name: "Trust, attitudes and use of artificial intelligence 2025"
+link: "https://kpmg.com/xx/en/our-insights/ai-and-technology/trust-attitudes-and-use-of-ai.html"
+link-text: "University of Melbourne and KPMG (2025): Trust, attitudes and use of artificial intelligence: a global study"
+who: "University of Melbourne with KPMG"
+when: "November 2024 to mid-January 2025"
+where: "Austria, Belgium, Czechia, Denmark, Germany, Estonia, Greece, Spain, Finland, France, Hungary, Ireland, Italy, Lithuania, Latvia, Netherlands, Poland, Portugal, Romania, Sweden, Slovenia, Slovakia (plus 25 countries outside the EU)"
+countries: [AT, BE, CZ, DK, DE, EE, EL, ES, FI, FR, HU, IE, IT, LT, LV, NL, PL, PT, RO, SE, SI, SK]
+asked: "Individuals"
+n: "48,340"
+sample: "People in 47 countries, about 1,000 per country, online panels"
+use: both
+question: "\"In your personal life (work/studies), how often do you intentionally use AI tools, including generative AI tools?\" Regular or semi-regular use means at least every few months."
+adoption-text: "Individuals: 43% (Netherlands) to 72% (Latvia) use AI at least every few months; in the Belgium snapshot, 59% of employees intentionally use AI at work"
+other-topics: "Trust in AI and attitudes towards it."
+---
+
+![](../figures/kpmg-countries.svg){fig-alt="People who use AI at least every few months, November 2024 to January 2025: Latvia 72% (highest in the EU), Poland 69%, Italy 60%, Spain 60%, France 51%, Germany 51%, Belgium 47%, Netherlands 43% (lowest in the EU)."}

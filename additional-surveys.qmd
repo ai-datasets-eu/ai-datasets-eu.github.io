@@ -1,0 +1,10 @@
+---
+title: "Additional surveys"
+toc: false
+---
+
+Several other surveys conducted by private companies collected data on the use of AI in more than one EU country. Most use online panels and loose definitions of "using AI", and publish little on method, so they are not plotted on the overview. Each card below opens the survey's page, with its fact table and main results.
+
+```{=html}
+{{< include figures/company-grid.inline.html >}}
+```

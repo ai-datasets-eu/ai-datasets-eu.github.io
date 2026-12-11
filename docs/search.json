@@ -396,695 +396,200 @@
     ]
   },
   {
-    "objectID": "country-evidence.html",
-    "href": "country-evidence.html",
-    "title": "Country evidence",
+    "objectID": "additional-surveys.html",
+    "href": "additional-surveys.html",
+    "title": "Additional surveys",
     "section": "",
-    "text": "National surveys with their own AI questions, from central banks, statistical offices and research institutes, and national releases of the Eurostat surveys where they add regional detail or newer data. They cover one country each, so they are not plotted on the overview.\nEach EU country has its own page with, first, its national surveys: one table per survey (who ran it, when, who was asked, which use of AI the question covers, and the question) and its main result. Below that come the EU-wide surveys that cover the country and, set apart, the surveys run by private companies that include it. The grid shows how many national and EU-wide surveys there are for each country.\nSome national surveys have not yet been validated. Please confirm with the primary sources and report any discrepancies.\nAustria1 national survey20 EU-wide surveysBelgium2 national surveys19 EU-wide surveysBulgariaNo national surveys yet14 EU-wide surveysCroatiaNo national surveys yet14 EU-wide surveysCyprusNo national surveys yet14 EU-wide surveysCzechiaNo national surveys yet15 EU-wide surveysDenmark3 national surveys13 EU-wide surveysEstoniaNo national surveys yet13 EU-wide surveysFinland2 national surveys18 EU-wide surveysFrance2 national surveys20 EU-wide surveysGermany5 national surveys23 EU-wide surveysGreeceNo national surveys yet19 EU-wide surveysHungaryNo national surveys yet14 EU-wide surveysIrelandNo national surveys yet20 EU-wide surveysItaly3 national surveys20 EU-wide surveysLatviaNo national surveys yet14 EU-wide surveysLithuaniaNo national surveys yet13 EU-wide surveysLuxembourgNo national surveys yet15 EU-wide surveysMaltaNo national surveys yet14 EU-wide surveysNetherlands2 national surveys20 EU-wide surveysPoland1 national survey16 EU-wide surveysPortugalNo national surveys yet19 EU-wide surveysRomaniaNo national surveys yet14 EU-wide surveysSlovakiaNo national surveys yet16 EU-wide surveysSloveniaNo national surveys yet13 EU-wide surveysSpain1 national survey20 EU-wide surveysSwedenNo national surveys yet16 EU-wide surveys",
+    "text": "Several other surveys conducted by private companies collected data on the use of AI in more than one EU country. Most use online panels and loose definitions of “using AI”, and publish little on method, so they are not plotted on the overview. Each card below opens the survey’s page, with its fact table and main results.\nAWS – 2026Unlocking Europe's AI Potential 202614 EU countriesSD Worx – 2026HR and Payroll Pulse 202613 EU countriesEY – 2025European AI Barometer 20258 EU countriesDeloitte – 2024Trust in generative AI: a European perspective9 EU countriesKPMG – 2025Trust, attitudes and use of artificial intelligence 202522 EU countriesPwC – 2026Global Workforce Hopes and Fears Survey 20269 EU countries",
     "crumbs": [
-      "Country evidence"
+      "Additional surveys"
     ]
   },
   {
-    "objectID": "countries/spain.html",
-    "href": "countries/spain.html",
-    "title": "Spain",
+    "objectID": "additional/pwc.html",
+    "href": "additional/pwc.html",
+    "title": "PwC – 2026",
     "section": "",
-    "text": "WhoBanco de España\nWhen11 to 25 November 2024\nSampleFirmsN ≈ 6,300Firms of all sizes\nAI useFirm\nQuestionHow much the firm uses predictive and generative AI: none, planned,\nsporadic or pilot, moderate, or high\n\n\n\n20 of the 23 EU survey pages include Spain. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECB CES 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026OECD AI Survey 2026ECB CES 2025ECB SAFE 2025EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025Cedefop AI Skills 2024ECB CES 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Unlocking Europe's AI Potential 2026 AWS / Strand Partners, 2026HR and Payroll Pulse 2026 SD Worx, 2026European AI Barometer 2025 EY, 2025Trust in generative AI: a European perspective Deloitte, 2024Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 202560% use AI at least every few months.",
+    "text": "WhoPwC; country results published by PwC’s national offices\nWhenMay and June 2026\nWhere48 countries and regions; the full list is not published. National\nresults for Austria, Belgium, Denmark, Germany, Greece, Ireland,\nNetherlands, Romania and Sweden; Latvia is not reported separately\nSampleWorkersN = 49,364Workers in 29 sectors, weighted to each country’s working population by\ngender and age; national samples from 437 (Denmark) to 1,685 (Germany)\nAI useAt work\nQuestionWhether employees used AI at work in the past 12 months; exact wording\nnot published\nAdoptionWorkers: 64% used AI at work in the past 12 months (2026, all countries\nand regions); 51% (Ireland) to 60% (Austria) in the EU countries with\nnational releases\n\nMain aim and topics ↓See the results ↓",
     "crumbs": [
-      "Country evidence",
-      "Spain"
+      "Additional surveys",
+      "PwC – 2026"
     ]
   },
   {
-    "objectID": "countries/spain.html#national-surveys",
-    "href": "countries/spain.html#national-surveys",
-    "title": "Spain",
+    "objectID": "additional/pwc.html#about",
+    "href": "additional/pwc.html#about",
+    "title": "PwC – 2026",
+    "section": "About the survey",
+    "text": "About the survey\nAlso covers. Daily use of generative AI, AI skills and training, job security, and\nintention to change employer.",
+    "crumbs": [
+      "Additional surveys",
+      "PwC – 2026"
+    ]
+  },
+  {
+    "objectID": "additional/pwc.html#results",
+    "href": "additional/pwc.html#results",
+    "title": "PwC – 2026",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "Additional surveys",
+      "PwC – 2026"
+    ]
+  },
+  {
+    "objectID": "additional/ey.html",
+    "href": "additional/ey.html",
+    "title": "EY – 2025",
     "section": "",
-    "text": "WhoBanco de España\nWhen11 to 25 November 2024\nSampleFirmsN ≈ 6,300Firms of all sizes\nAI useFirm\nQuestionHow much the firm uses predictive and generative AI: none, planned,\nsporadic or pilot, moderate, or high\n\n\n\n20 of the 23 EU survey pages include Spain. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECB CES 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026OECD AI Survey 2026ECB CES 2025ECB SAFE 2025EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025Cedefop AI Skills 2024ECB CES 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Unlocking Europe's AI Potential 2026 AWS / Strand Partners, 2026HR and Payroll Pulse 2026 SD Worx, 2026European AI Barometer 2025 EY, 2025Trust in generative AI: a European perspective Deloitte, 2024Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 202560% use AI at least every few months.",
+    "text": "WhoEY\nWhenMarch 2025\nWhereAustria, Belgium, Germany, Spain, France, Italy, Netherlands, Portugal\n(plus 1 Western European country outside the EU)\nSampleWorkersN = 4,942Managers and employees in 9 Western European countries\nAI useAny purpose\nQuestion“Have you ever been involved with Artificial Intelligence (for example\nChatGPT, Perplexity, Midjourney) or have you actively used it?”\nAdoptionWorkers: 78% have ever used or been involved with AI (2025)\n\nMain aim and topics ↓See the results ↓",
     "crumbs": [
-      "Country evidence",
-      "Spain"
+      "Additional surveys",
+      "EY – 2025"
     ]
   },
   {
-    "objectID": "countries/slovakia.html",
-    "href": "countries/slovakia.html",
-    "title": "Slovakia",
+    "objectID": "additional/ey.html#about",
+    "href": "additional/ey.html#about",
+    "title": "EY – 2025",
+    "section": "About the survey",
+    "text": "About the survey\nAlso covers. Attitudes towards AI.",
+    "crumbs": [
+      "Additional surveys",
+      "EY – 2025"
+    ]
+  },
+  {
+    "objectID": "additional/ey.html#results",
+    "href": "additional/ey.html#results",
+    "title": "EY – 2025",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "Additional surveys",
+      "EY – 2025"
+    ]
+  },
+  {
+    "objectID": "additional/aws.html",
+    "href": "additional/aws.html",
+    "title": "AWS – 2026",
     "section": "",
-    "text": "No national survey with AI questions is listed for Slovakia yet. To suggest one, please make a request through GitHub.\n16 of the 23 EU survey pages include Slovakia. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026ECB SAFE 2025EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025Cedefop AI Skills 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 2025",
+    "text": "WhoAmazon Web Services, fieldwork by Strand Partners\nWhenPublished March 2026; fieldwork dates not stated\nWhereBelgium, Czechia, Denmark, Germany, Ireland, Greece, Spain, France,\nItaly, Netherlands, Poland, Portugal, Finland, Sweden (plus 3 European\ncountries outside the EU)\nSampleFirmsN = 17,000Business leaders in 17 European countries\nAI useFirm\nQuestionWhether the business has adopted AI; exact wording not published\nAdoptionFirms: 54% say they have adopted AI (2026)\n\nMain aim and topics ↓See the results ↓",
     "crumbs": [
-      "Country evidence",
-      "Slovakia"
+      "Additional surveys",
+      "AWS – 2026"
     ]
   },
   {
-    "objectID": "countries/slovakia.html#national-surveys",
-    "href": "countries/slovakia.html#national-surveys",
-    "title": "Slovakia",
+    "objectID": "additional/aws.html#about",
+    "href": "additional/aws.html#about",
+    "title": "AWS – 2026",
+    "section": "About the survey",
+    "text": "About the survey\nAlso covers. Stage of AI adoption (basic, intermediate, advanced).",
+    "crumbs": [
+      "Additional surveys",
+      "AWS – 2026"
+    ]
+  },
+  {
+    "objectID": "additional/aws.html#results",
+    "href": "additional/aws.html#results",
+    "title": "AWS – 2026",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "Additional surveys",
+      "AWS – 2026"
+    ]
+  },
+  {
+    "objectID": "additional/deloitte.html",
+    "href": "additional/deloitte.html",
+    "title": "Deloitte – 2024",
     "section": "",
-    "text": "No national survey with AI questions is listed for Slovakia yet. To suggest one, please make a request through GitHub.\n16 of the 23 EU survey pages include Slovakia. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026ECB SAFE 2025EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025Cedefop AI Skills 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 2025",
+    "text": "WhoDeloitte\nWhen28 June to 12 August 2024\nWhereBelgium, Germany, Spain, France, Ireland, Italy, Netherlands, Poland,\nSweden (plus 2 European countries outside the EU)\nSampleIndividualsN = 30,252People aged 16 to 75 in 11 European countries\nAI useAt workPrivate life\nQuestion“Have you ever used any generative AI tools, or not?”\nAdoptionIndividuals: 44% have ever used generative AI (2024)\n\nMain aim and topics ↓See the results ↓",
     "crumbs": [
-      "Country evidence",
-      "Slovakia"
+      "Additional surveys",
+      "Deloitte – 2024"
     ]
   },
   {
-    "objectID": "countries/portugal.html",
-    "href": "countries/portugal.html",
-    "title": "Portugal",
+    "objectID": "additional/deloitte.html#about",
+    "href": "additional/deloitte.html#about",
+    "title": "Deloitte – 2024",
+    "section": "About the survey",
+    "text": "About the survey\nAlso covers. Awareness of generative AI, and trust in it.",
+    "crumbs": [
+      "Additional surveys",
+      "Deloitte – 2024"
+    ]
+  },
+  {
+    "objectID": "additional/deloitte.html#results",
+    "href": "additional/deloitte.html#results",
+    "title": "Deloitte – 2024",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "Additional surveys",
+      "Deloitte – 2024"
+    ]
+  },
+  {
+    "objectID": "additional/kpmg.html",
+    "href": "additional/kpmg.html",
+    "title": "KPMG – 2025",
     "section": "",
-    "text": "No national survey with AI questions is listed for Portugal yet. To suggest one, please make a request through GitHub.\n19 of the 23 EU survey pages include Portugal. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECB CES 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026ECB CES 2025ECB SAFE 2025EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025Cedefop AI Skills 2024ECB CES 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Unlocking Europe's AI Potential 2026 AWS / Strand Partners, 2026European AI Barometer 2025 EY, 2025Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 2025",
+    "text": "WhoUniversity of Melbourne with KPMG\nWhenNovember 2024 to mid-January 2025\nWhereAustria, Belgium, Czechia, Denmark, Germany, Estonia, Greece, Spain,\nFinland, France, Hungary, Ireland, Italy, Lithuania, Latvia,\nNetherlands, Poland, Portugal, Romania, Sweden, Slovenia, Slovakia (plus\n25 countries outside the EU)\nSampleIndividualsN = 48,340People in 47 countries, about 1,000 per country, online panels\nAI useAt workPrivate life\nQuestion“In your personal life (work/studies), how often do you intentionally\nuse AI tools, including generative AI tools?” Regular or semi-regular\nuse means at least every few months.\nAdoptionIndividuals: 43% (Netherlands) to 72% (Latvia) use AI at least every few\nmonths; in the Belgium snapshot, 59% of employees intentionally use AI\nat work\n\nMain aim and topics ↓See the results ↓",
     "crumbs": [
-      "Country evidence",
-      "Portugal"
+      "Additional surveys",
+      "KPMG – 2025"
     ]
   },
   {
-    "objectID": "countries/portugal.html#national-surveys",
-    "href": "countries/portugal.html#national-surveys",
-    "title": "Portugal",
+    "objectID": "additional/kpmg.html#about",
+    "href": "additional/kpmg.html#about",
+    "title": "KPMG – 2025",
+    "section": "About the survey",
+    "text": "About the survey\nAlso covers. Trust in AI and attitudes towards it.",
+    "crumbs": [
+      "Additional surveys",
+      "KPMG – 2025"
+    ]
+  },
+  {
+    "objectID": "additional/kpmg.html#results",
+    "href": "additional/kpmg.html#results",
+    "title": "KPMG – 2025",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "Additional surveys",
+      "KPMG – 2025"
+    ]
+  },
+  {
+    "objectID": "additional/sd-worx.html",
+    "href": "additional/sd-worx.html",
+    "title": "SD Worx – 2026",
     "section": "",
-    "text": "No national survey with AI questions is listed for Portugal yet. To suggest one, please make a request through GitHub.\n19 of the 23 EU survey pages include Portugal. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECB CES 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026ECB CES 2025ECB SAFE 2025EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025Cedefop AI Skills 2024ECB CES 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Unlocking Europe's AI Potential 2026 AWS / Strand Partners, 2026European AI Barometer 2025 EY, 2025Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 2025",
+    "text": "WhoSD Worx, fieldwork by iVOX\nWhen27 January to 20 February 2026\nWhereBelgium, Germany, Ireland, Spain, France, Croatia, Italy, Netherlands,\nPoland, Romania, Slovenia, Finland, Sweden (plus 3 European countries\noutside the EU)\nSampleWorkersN = 16,500FirmsN = 5,936Employees, and HR decision-makers, in 16 European countries\nAI useAt work\nQuestionWhether and how often employees use AI at work; exact wording not\npublished\nAdoptionWorkers: 29% use AI at work at least once a week (2026)\n\nSee the results ↓",
     "crumbs": [
-      "Country evidence",
-      "Portugal"
+      "Additional surveys",
+      "SD Worx – 2026"
     ]
   },
   {
-    "objectID": "countries/netherlands.html",
-    "href": "countries/netherlands.html",
-    "title": "Netherlands",
-    "section": "",
-    "text": "WhoStatistics Netherlands (CBS)\nWhen23 January to 30 June 2025\nSampleIndividualsN = 3,834Adults aged 18+; the work question goes to those in paid work\nAI useAt work\nQuestion“Gebruikt u op dit moment kunstmatige intelligentie voor uw werk?” (Do\nyou currently use artificial intelligence for your work?)\n\n\n\n\n\n\nWhoTNO\nWhen15 January to 29 May 2024\nSampleFirmsN = 3,460Establishments with 5+ employees\nAI useFirm\nQuestionWhich technologies the establishment uses, including “algorithms,\nartificial intelligence (AI) or big data techniques to improve\nprocesses, products or services”\n\n\n\n20 of the 23 EU survey pages include Netherlands. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Bick et al. 2026Digital Decade EB 2026ECB CES 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026Bick et al. 2025ECB CES 2025ECB SAFE 2025EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025ECB CES 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Unlocking Europe's AI Potential 2026 AWS / Strand Partners, 2026HR and Payroll Pulse 2026 SD Worx, 2026European AI Barometer 2025 EY, 2025Trust in generative AI: a European perspective Deloitte, 2024Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 202543% use AI at least every few months, the lowest in the EU.",
+    "objectID": "additional/sd-worx.html#results",
+    "href": "additional/sd-worx.html#results",
+    "title": "SD Worx – 2026",
+    "section": "Results",
+    "text": "Results",
     "crumbs": [
-      "Country evidence",
-      "Netherlands"
-    ]
-  },
-  {
-    "objectID": "countries/netherlands.html#national-surveys",
-    "href": "countries/netherlands.html#national-surveys",
-    "title": "Netherlands",
-    "section": "",
-    "text": "WhoStatistics Netherlands (CBS)\nWhen23 January to 30 June 2025\nSampleIndividualsN = 3,834Adults aged 18+; the work question goes to those in paid work\nAI useAt work\nQuestion“Gebruikt u op dit moment kunstmatige intelligentie voor uw werk?” (Do\nyou currently use artificial intelligence for your work?)\n\n\n\n\n\n\nWhoTNO\nWhen15 January to 29 May 2024\nSampleFirmsN = 3,460Establishments with 5+ employees\nAI useFirm\nQuestionWhich technologies the establishment uses, including “algorithms,\nartificial intelligence (AI) or big data techniques to improve\nprocesses, products or services”\n\n\n\n20 of the 23 EU survey pages include Netherlands. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Bick et al. 2026Digital Decade EB 2026ECB CES 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026Bick et al. 2025ECB CES 2025ECB SAFE 2025EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025ECB CES 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Unlocking Europe's AI Potential 2026 AWS / Strand Partners, 2026HR and Payroll Pulse 2026 SD Worx, 2026European AI Barometer 2025 EY, 2025Trust in generative AI: a European perspective Deloitte, 2024Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 202543% use AI at least every few months, the lowest in the EU.",
-    "crumbs": [
-      "Country evidence",
-      "Netherlands"
-    ]
-  },
-  {
-    "objectID": "countries/luxembourg.html",
-    "href": "countries/luxembourg.html",
-    "title": "Luxembourg",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Luxembourg yet. To suggest one, please make a request through GitHub.\n15 of the 23 EU survey pages include Luxembourg. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026EIB Investment Survey 2026OECD AI Survey 2026EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025Cedefop AI Skills 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024",
-    "crumbs": [
-      "Country evidence",
-      "Luxembourg"
-    ]
-  },
-  {
-    "objectID": "countries/luxembourg.html#national-surveys",
-    "href": "countries/luxembourg.html#national-surveys",
-    "title": "Luxembourg",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Luxembourg yet. To suggest one, please make a request through GitHub.\n15 of the 23 EU survey pages include Luxembourg. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026EIB Investment Survey 2026OECD AI Survey 2026EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025Cedefop AI Skills 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024",
-    "crumbs": [
-      "Country evidence",
-      "Luxembourg"
-    ]
-  },
-  {
-    "objectID": "countries/latvia.html",
-    "href": "countries/latvia.html",
-    "title": "Latvia",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Latvia yet. To suggest one, please make a request through GitHub.\n14 of the 23 EU survey pages include Latvia. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 202572% use AI at least every few months, the highest in the EU.",
-    "crumbs": [
-      "Country evidence",
-      "Latvia"
-    ]
-  },
-  {
-    "objectID": "countries/latvia.html#national-surveys",
-    "href": "countries/latvia.html#national-surveys",
-    "title": "Latvia",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Latvia yet. To suggest one, please make a request through GitHub.\n14 of the 23 EU survey pages include Latvia. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 202572% use AI at least every few months, the highest in the EU.",
-    "crumbs": [
-      "Country evidence",
-      "Latvia"
-    ]
-  },
-  {
-    "objectID": "countries/ireland.html",
-    "href": "countries/ireland.html",
-    "title": "Ireland",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Ireland yet. To suggest one, please make a request through GitHub.\n20 of the 23 EU survey pages include Ireland. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECB CES 2026EIB Investment Survey 2026OECD AI Survey 2026ECB CES 2025ECB SAFE 2025EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025Cedefop AI Skills 2024ECB CES 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024OECD SME Survey 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Unlocking Europe's AI Potential 2026 AWS / Strand Partners, 2026HR and Payroll Pulse 2026 SD Worx, 2026Trust in generative AI: a European perspective Deloitte, 2024Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 2025",
-    "crumbs": [
-      "Country evidence",
-      "Ireland"
-    ]
-  },
-  {
-    "objectID": "countries/ireland.html#national-surveys",
-    "href": "countries/ireland.html#national-surveys",
-    "title": "Ireland",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Ireland yet. To suggest one, please make a request through GitHub.\n20 of the 23 EU survey pages include Ireland. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECB CES 2026EIB Investment Survey 2026OECD AI Survey 2026ECB CES 2025ECB SAFE 2025EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025Cedefop AI Skills 2024ECB CES 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024OECD SME Survey 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Unlocking Europe's AI Potential 2026 AWS / Strand Partners, 2026HR and Payroll Pulse 2026 SD Worx, 2026Trust in generative AI: a European perspective Deloitte, 2024Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 2025",
-    "crumbs": [
-      "Country evidence",
-      "Ireland"
-    ]
-  },
-  {
-    "objectID": "countries/greece.html",
-    "href": "countries/greece.html",
-    "title": "Greece",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Greece yet. To suggest one, please make a request through GitHub.\n19 of the 23 EU survey pages include Greece. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECB CES 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026ECB CES 2025ECB SAFE 2025EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025Cedefop AI Skills 2024ECB CES 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Unlocking Europe's AI Potential 2026 AWS / Strand Partners, 2026Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 2025",
-    "crumbs": [
-      "Country evidence",
-      "Greece"
-    ]
-  },
-  {
-    "objectID": "countries/greece.html#national-surveys",
-    "href": "countries/greece.html#national-surveys",
-    "title": "Greece",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Greece yet. To suggest one, please make a request through GitHub.\n19 of the 23 EU survey pages include Greece. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECB CES 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026ECB CES 2025ECB SAFE 2025EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025Cedefop AI Skills 2024ECB CES 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Unlocking Europe's AI Potential 2026 AWS / Strand Partners, 2026Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 2025",
-    "crumbs": [
-      "Country evidence",
-      "Greece"
-    ]
-  },
-  {
-    "objectID": "countries/france.html",
-    "href": "countries/france.html",
-    "title": "France",
-    "section": "",
-    "text": "WhoBanque de France\nWhen25 February to 3 April 2026\nSampleFirmsN ≈ 7,000Results for firms with 20+ employees\nAI useFirm\nQuestionWhat use the firm makes of generative and non-generative AI: intensive,\nlimited, experimental, planned, or none\n\n\n\n\n\n\nWhoINSEE, Insee Première 2120\nWhenFirst quarter of 2025\nSampleFirmsN = 11,000Drawn from about 194,000 enterprises with 10+ employees in mainly market\nsectors, excluding agriculture, finance and insurance\nAI useFirm\nQuestionWhether the enterprise uses any of eight AI technologies\n\nThis is the French part of the Eurostat survey, and the figures are the same as Eurostat’s for France.\n\n\n20 of the 23 EU survey pages include France. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Bick et al. 2026Digital Decade EB 2026ECB CES 2026EIB Investment Survey 2026Bick et al. 2025ECB CES 2025ECB SAFE 2025EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025Cedefop AI Skills 2024ECB CES 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Unlocking Europe's AI Potential 2026 AWS / Strand Partners, 2026HR and Payroll Pulse 2026 SD Worx, 2026European AI Barometer 2025 EY, 2025Trust in generative AI: a European perspective Deloitte, 2024Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 202551% use AI at least every few months.",
-    "crumbs": [
-      "Country evidence",
-      "France"
-    ]
-  },
-  {
-    "objectID": "countries/france.html#national-surveys",
-    "href": "countries/france.html#national-surveys",
-    "title": "France",
-    "section": "",
-    "text": "WhoBanque de France\nWhen25 February to 3 April 2026\nSampleFirmsN ≈ 7,000Results for firms with 20+ employees\nAI useFirm\nQuestionWhat use the firm makes of generative and non-generative AI: intensive,\nlimited, experimental, planned, or none\n\n\n\n\n\n\nWhoINSEE, Insee Première 2120\nWhenFirst quarter of 2025\nSampleFirmsN = 11,000Drawn from about 194,000 enterprises with 10+ employees in mainly market\nsectors, excluding agriculture, finance and insurance\nAI useFirm\nQuestionWhether the enterprise uses any of eight AI technologies\n\nThis is the French part of the Eurostat survey, and the figures are the same as Eurostat’s for France.\n\n\n20 of the 23 EU survey pages include France. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Bick et al. 2026Digital Decade EB 2026ECB CES 2026EIB Investment Survey 2026Bick et al. 2025ECB CES 2025ECB SAFE 2025EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025Cedefop AI Skills 2024ECB CES 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Unlocking Europe's AI Potential 2026 AWS / Strand Partners, 2026HR and Payroll Pulse 2026 SD Worx, 2026European AI Barometer 2025 EY, 2025Trust in generative AI: a European perspective Deloitte, 2024Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 202551% use AI at least every few months.",
-    "crumbs": [
-      "Country evidence",
-      "France"
-    ]
-  },
-  {
-    "objectID": "countries/estonia.html",
-    "href": "countries/estonia.html",
-    "title": "Estonia",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Estonia yet. To suggest one, please make a request through GitHub.\n13 of the 23 EU survey pages include Estonia. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026EIB Investment Survey 2026EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 2025",
-    "crumbs": [
-      "Country evidence",
-      "Estonia"
-    ]
-  },
-  {
-    "objectID": "countries/estonia.html#national-surveys",
-    "href": "countries/estonia.html#national-surveys",
-    "title": "Estonia",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Estonia yet. To suggest one, please make a request through GitHub.\n13 of the 23 EU survey pages include Estonia. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026EIB Investment Survey 2026EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 2025",
-    "crumbs": [
-      "Country evidence",
-      "Estonia"
-    ]
-  },
-  {
-    "objectID": "countries/czechia.html",
-    "href": "countries/czechia.html",
-    "title": "Czechia",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Czechia yet. To suggest one, please make a request through GitHub.\n15 of the 23 EU survey pages include Czechia. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025Cedefop AI Skills 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Unlocking Europe's AI Potential 2026 AWS / Strand Partners, 2026Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 2025",
-    "crumbs": [
-      "Country evidence",
-      "Czechia"
-    ]
-  },
-  {
-    "objectID": "countries/czechia.html#national-surveys",
-    "href": "countries/czechia.html#national-surveys",
-    "title": "Czechia",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Czechia yet. To suggest one, please make a request through GitHub.\n15 of the 23 EU survey pages include Czechia. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025Cedefop AI Skills 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Unlocking Europe's AI Potential 2026 AWS / Strand Partners, 2026Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 2025",
-    "crumbs": [
-      "Country evidence",
-      "Czechia"
-    ]
-  },
-  {
-    "objectID": "countries/croatia.html",
-    "href": "countries/croatia.html",
-    "title": "Croatia",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Croatia yet. To suggest one, please make a request through GitHub.\n14 of the 23 EU survey pages include Croatia. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.HR and Payroll Pulse 2026 SD Worx, 2026",
-    "crumbs": [
-      "Country evidence",
-      "Croatia"
-    ]
-  },
-  {
-    "objectID": "countries/croatia.html#national-surveys",
-    "href": "countries/croatia.html#national-surveys",
-    "title": "Croatia",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Croatia yet. To suggest one, please make a request through GitHub.\n14 of the 23 EU survey pages include Croatia. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.HR and Payroll Pulse 2026 SD Worx, 2026",
-    "crumbs": [
-      "Country evidence",
-      "Croatia"
-    ]
-  },
-  {
-    "objectID": "countries/belgium.html",
-    "href": "countries/belgium.html",
-    "title": "Belgium",
-    "section": "",
-    "text": "WhoStatbel\nWhen2026 (reference year; earlier years from 2023)\nSampleFirmsN ≈ 7,500Enterprises with 2+ persons employed; the figures here are for\nenterprises with 10+ persons employed in the standard Eurostat scope, so\nup to 2025 they equal Eurostat’s figures for Belgium\nAI useFirm\nQuestionWhether the enterprise uses any of eight AI technologies\n\nThis is the Belgian part of the Eurostat survey, with regional results that Eurostat does not publish. Statbel has already published reference year 2026, which Eurostat has not yet released for the EU. In 2026, 45.2% of enterprises with 10 to 49 persons employed used AI, 67.2% of those with 50 to 249 and 89.6% of those with 250 or more (2025: 28.8%, 54.5% and 76.4%).\n\n\n\n\n\nWhoStatbel\nWhen2025\nSampleIndividualsPeople aged 16 to 74\nAI useAt workPrivate life\nQuestionWhether people used generative AI tools in the last three months, and\nfor what purpose\n\nThis is the Belgian part of the Eurostat survey. Of those who used it, 49.6% used it for professional purposes, and 67.5% of users who are in work.\n\n\n19 of the 23 EU survey pages include Belgium. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECB CES 2026EIB Investment Survey 2026OECD AI Survey 2026ECB CES 2025ECB SAFE 2025EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025Cedefop AI Skills 2024ECB CES 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Unlocking Europe's AI Potential 2026 AWS / Strand Partners, 2026HR and Payroll Pulse 2026 SD Worx, 2026European AI Barometer 2025 EY, 2025Trust in generative AI: a European perspective Deloitte, 2024Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 202547% use AI at least every few months; in the Belgium snapshot, 59% of employees say they intentionally use AI at work.",
-    "crumbs": [
-      "Country evidence",
-      "Belgium"
-    ]
-  },
-  {
-    "objectID": "countries/belgium.html#national-surveys",
-    "href": "countries/belgium.html#national-surveys",
-    "title": "Belgium",
-    "section": "",
-    "text": "WhoStatbel\nWhen2026 (reference year; earlier years from 2023)\nSampleFirmsN ≈ 7,500Enterprises with 2+ persons employed; the figures here are for\nenterprises with 10+ persons employed in the standard Eurostat scope, so\nup to 2025 they equal Eurostat’s figures for Belgium\nAI useFirm\nQuestionWhether the enterprise uses any of eight AI technologies\n\nThis is the Belgian part of the Eurostat survey, with regional results that Eurostat does not publish. Statbel has already published reference year 2026, which Eurostat has not yet released for the EU. In 2026, 45.2% of enterprises with 10 to 49 persons employed used AI, 67.2% of those with 50 to 249 and 89.6% of those with 250 or more (2025: 28.8%, 54.5% and 76.4%).\n\n\n\n\n\nWhoStatbel\nWhen2025\nSampleIndividualsPeople aged 16 to 74\nAI useAt workPrivate life\nQuestionWhether people used generative AI tools in the last three months, and\nfor what purpose\n\nThis is the Belgian part of the Eurostat survey. Of those who used it, 49.6% used it for professional purposes, and 67.5% of users who are in work.\n\n\n19 of the 23 EU survey pages include Belgium. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECB CES 2026EIB Investment Survey 2026OECD AI Survey 2026ECB CES 2025ECB SAFE 2025EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025Cedefop AI Skills 2024ECB CES 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Unlocking Europe's AI Potential 2026 AWS / Strand Partners, 2026HR and Payroll Pulse 2026 SD Worx, 2026European AI Barometer 2025 EY, 2025Trust in generative AI: a European perspective Deloitte, 2024Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 202547% use AI at least every few months; in the Belgium snapshot, 59% of employees say they intentionally use AI at work.",
-    "crumbs": [
-      "Country evidence",
-      "Belgium"
-    ]
-  },
-  {
-    "objectID": "company-surveys.html",
-    "href": "company-surveys.html",
-    "title": "Company surveys",
-    "section": "",
-    "text": "Surveys run or commissioned by private companies. Most use online panels and loose definitions of “using AI”, and publish little on method, so they are not plotted on the overview. The label after each name says what the AI question covers: use at work, use for work and in private life (asked separately), use for any purpose, or use by the firm.",
-    "crumbs": [
-      "Country evidence",
-      "Company surveys"
-    ]
-  },
-  {
-    "objectID": "company-surveys.html#aws-strand-partners",
-    "href": "company-surveys.html#aws-strand-partners",
-    "title": "Company surveys",
-    "section": "AWS / Strand Partners",
-    "text": "AWS / Strand Partners\nUnlocking Europe’s AI Potential 2026 Firm · Amazon Web Services, fieldwork by Strand Partners · published March 2026, fieldwork dates not stated · Firms, 17,000 business leaders in 17 European countries (14 in the EU). Asks whether the business has adopted AI; exact wording not published.",
-    "crumbs": [
-      "Country evidence",
-      "Company surveys"
-    ]
-  },
-  {
-    "objectID": "company-surveys.html#sd-worx",
-    "href": "company-surveys.html#sd-worx",
-    "title": "Company surveys",
-    "section": "SD Worx",
-    "text": "SD Worx\nHR and Payroll Pulse 2026 At work · SD Worx, fieldwork by iVOX · 27 January to 20 February 2026 · Workers and firms, 16,500 employees and 5,936 HR decision-makers in 16 European countries (13 in the EU). Asks whether and how often employees use AI at work; exact wording not published.",
-    "crumbs": [
-      "Country evidence",
-      "Company surveys"
-    ]
-  },
-  {
-    "objectID": "company-surveys.html#ey",
-    "href": "company-surveys.html#ey",
-    "title": "Company surveys",
-    "section": "EY",
-    "text": "EY\nEuropean AI Barometer 2025 Any purpose · EY · March 2025 · Workers, 4,942 managers and employees in 9 Western European countries (8 in the EU). “Have you ever been involved with Artificial Intelligence (for example ChatGPT, Perplexity, Midjourney) or have you actively used it?”",
-    "crumbs": [
-      "Country evidence",
-      "Company surveys"
-    ]
-  },
-  {
-    "objectID": "company-surveys.html#deloitte",
-    "href": "company-surveys.html#deloitte",
-    "title": "Company surveys",
-    "section": "Deloitte",
-    "text": "Deloitte\nTrust in generative AI: a European perspective Work and private · Deloitte · 28 June to 12 August 2024 · Individuals, 30,252 people aged 16 to 75 in 11 European countries (9 in the EU). “Have you ever used any generative AI tools, or not?”",
-    "crumbs": [
-      "Country evidence",
-      "Company surveys"
-    ]
-  },
-  {
-    "objectID": "company-surveys.html#kpmg-university-of-melbourne",
-    "href": "company-surveys.html#kpmg-university-of-melbourne",
-    "title": "Company surveys",
-    "section": "KPMG / University of Melbourne",
-    "text": "KPMG / University of Melbourne\nTrust, attitudes and use of artificial intelligence: a global study 2025 Work and private · University of Melbourne with KPMG · November 2024 to mid-January 2025 · Individuals, 48,340 people in 47 countries (22 in the EU), about 1,000 per country, online panels. “In your personal life (work/studies), how often do you intentionally use AI tools, including generative AI tools?” Regular or semi-regular use means at least every few months. In the Belgium snapshot, 59% of employees say they intentionally use AI at work.",
-    "crumbs": [
-      "Country evidence",
-      "Company surveys"
-    ]
-  },
-  {
-    "objectID": "company-surveys.html#pwc",
-    "href": "company-surveys.html#pwc",
-    "title": "Company surveys",
-    "section": "PwC",
-    "text": "PwC\nGlobal Workforce Hopes and Fears Survey 2026 At work · PwC · May and June 2026 · Workers, 49,364 employees in 48 countries and regions, 1,041 in Belgium. Asks whether employees use AI at work; exact wording not published. Figures are from PwC Belgium’s press release.",
-    "crumbs": [
-      "Country evidence",
-      "Company surveys"
-    ]
-  },
-  {
-    "objectID": "company-surveys.html#mckinsey",
-    "href": "company-surveys.html#mckinsey",
-    "title": "Company surveys",
-    "section": "McKinsey",
-    "text": "McKinsey\nThe state of AI in 2026: On the road to ROI Firm · McKinsey & Company · 4 May to 8 June 2026 · Organisations, as reported by 1,719 respondents at all levels in 97 countries answering an online survey about their organisation; 36% work for organisations with more than $1 billion in annual revenue; weighted by each country’s share of global GDP. Asks whether the organisation regularly uses AI in at least one business function; exact wording not published.\nIn 2026, 89% of respondents said their organisation regularly uses AI in at least one business function, against 88% in 2025 (Exhibit 1). Among organisations using AI, 44% are scaling it across the enterprise, up from 38%. The 2026 report gives no results by region. The Stanford AI Index 2026 publishes McKinsey’s 2025 results by region (Figure 4.3.2, p. 194): Europe 91%, up from 80% in 2024 and 57% in 2023, although before 2025 McKinsey asked about adoption rather than regular use. Respondents are not a representative sample of firms and any regular use in a single function counts, so the share is far above the 20% of EU enterprises with 10+ employees in Eurostat’s 2025 survey.\n\n\nThe 2026 survey asked respondents whose organisation regularly uses AI how AI changed total employment over the past year: 14% report a decline, less than half the 32% who expected one in the 2025 survey, and two-thirds report little or no change (Exhibit 16).",
-    "crumbs": [
-      "Country evidence",
-      "Company surveys"
-    ]
-  },
-  {
-    "objectID": "countries/austria.html",
-    "href": "countries/austria.html",
-    "title": "Austria",
-    "section": "",
-    "text": "WhoStatistics Austria\nWhenApril to July 2025\nSampleIndividualsN = 5,550People aged 16 to 74\nAI useAny purpose\nQuestionWhether people have used AI tools to generate text, images or other\ncontent, and how often in the last three months\n\n\n\n20 of the 23 EU survey pages include Austria. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECB CES 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026OECD AI Survey 2026ECB CES 2025ECB SAFE 2025EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025ECB CES 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024OECD SME Survey 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.European AI Barometer 2025 EY, 2025Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 2025",
-    "crumbs": [
-      "Country evidence",
-      "Austria"
-    ]
-  },
-  {
-    "objectID": "countries/austria.html#national-surveys",
-    "href": "countries/austria.html#national-surveys",
-    "title": "Austria",
-    "section": "",
-    "text": "WhoStatistics Austria\nWhenApril to July 2025\nSampleIndividualsN = 5,550People aged 16 to 74\nAI useAny purpose\nQuestionWhether people have used AI tools to generate text, images or other\ncontent, and how often in the last three months\n\n\n\n20 of the 23 EU survey pages include Austria. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECB CES 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026OECD AI Survey 2026ECB CES 2025ECB SAFE 2025EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025ECB CES 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024OECD SME Survey 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.European AI Barometer 2025 EY, 2025Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 2025",
-    "crumbs": [
-      "Country evidence",
-      "Austria"
-    ]
-  },
-  {
-    "objectID": "countries/bulgaria.html",
-    "href": "countries/bulgaria.html",
-    "title": "Bulgaria",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Bulgaria yet. To suggest one, please make a request through GitHub.\n14 of the 23 EU survey pages include Bulgaria. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024",
-    "crumbs": [
-      "Country evidence",
-      "Bulgaria"
-    ]
-  },
-  {
-    "objectID": "countries/bulgaria.html#national-surveys",
-    "href": "countries/bulgaria.html#national-surveys",
-    "title": "Bulgaria",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Bulgaria yet. To suggest one, please make a request through GitHub.\n14 of the 23 EU survey pages include Bulgaria. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024",
-    "crumbs": [
-      "Country evidence",
-      "Bulgaria"
-    ]
-  },
-  {
-    "objectID": "countries/cyprus.html",
-    "href": "countries/cyprus.html",
-    "title": "Cyprus",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Cyprus yet. To suggest one, please make a request through GitHub.\n14 of the 23 EU survey pages include Cyprus. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024",
-    "crumbs": [
-      "Country evidence",
-      "Cyprus"
-    ]
-  },
-  {
-    "objectID": "countries/cyprus.html#national-surveys",
-    "href": "countries/cyprus.html#national-surveys",
-    "title": "Cyprus",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Cyprus yet. To suggest one, please make a request through GitHub.\n14 of the 23 EU survey pages include Cyprus. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024",
-    "crumbs": [
-      "Country evidence",
-      "Cyprus"
-    ]
-  },
-  {
-    "objectID": "countries/denmark.html",
-    "href": "countries/denmark.html",
-    "title": "Denmark",
-    "section": "",
-    "text": "WhoHumlum and Vestergaard, fielded by Statistics Denmark\nWhenNovember to December 2024 (first wave late 2023)\nSampleWorkersN = 25,241Workers in 11 AI-exposed occupations covering about a fifth of Danish\nemployment\nAI useAt workPrivate lifeAnswers for work and for leisure\nQuestion“Har du benyttet følgende AI chatbots?” (Have you used the following AI\nchatbots?)\n\n\n\n\n\n\nWhoStatistics Denmark\nWhenReference month January of each year, latest January 2026\nSampleFirmsN ≈ 4,000Enterprises with 10+ employees in private non-financial industries,\nexcluding mining\nAI useFirm\nQuestionWhether the enterprise uses any of eight AI technologies\n\nThis is the Danish part of the Eurostat survey, already published for 2026. Figures for 2023 to 2025 were revised to the new industry classification (NACE Rev. 2.1), so they may differ from those published earlier.\n\n\n\n\n\nWhoStatistics Denmark\nWhen2024 and 2025\nSampleIndividualsN ≈ 4,800 per quarterResidents aged 16+; some questions go to only part of the sample\nAI useAt workPrivate lifeSituations of use, including work and private purposes (several answers\npossible)\nQuestion“In which situations do you typically use artificial intelligence,\ngenerative AI tools or language models as a tool?”, and how often in the\npast 12 months\n\nThe frequency categories changed between 2024 and 2025.\n\n\n13 of the 23 EU survey pages include Denmark. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026EIB Investment Survey 2026EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Unlocking Europe's AI Potential 2026 AWS / Strand Partners, 2026Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 2025",
-    "crumbs": [
-      "Country evidence",
-      "Denmark"
-    ]
-  },
-  {
-    "objectID": "countries/denmark.html#national-surveys",
-    "href": "countries/denmark.html#national-surveys",
-    "title": "Denmark",
-    "section": "",
-    "text": "WhoHumlum and Vestergaard, fielded by Statistics Denmark\nWhenNovember to December 2024 (first wave late 2023)\nSampleWorkersN = 25,241Workers in 11 AI-exposed occupations covering about a fifth of Danish\nemployment\nAI useAt workPrivate lifeAnswers for work and for leisure\nQuestion“Har du benyttet følgende AI chatbots?” (Have you used the following AI\nchatbots?)\n\n\n\n\n\n\nWhoStatistics Denmark\nWhenReference month January of each year, latest January 2026\nSampleFirmsN ≈ 4,000Enterprises with 10+ employees in private non-financial industries,\nexcluding mining\nAI useFirm\nQuestionWhether the enterprise uses any of eight AI technologies\n\nThis is the Danish part of the Eurostat survey, already published for 2026. Figures for 2023 to 2025 were revised to the new industry classification (NACE Rev. 2.1), so they may differ from those published earlier.\n\n\n\n\n\nWhoStatistics Denmark\nWhen2024 and 2025\nSampleIndividualsN ≈ 4,800 per quarterResidents aged 16+; some questions go to only part of the sample\nAI useAt workPrivate lifeSituations of use, including work and private purposes (several answers\npossible)\nQuestion“In which situations do you typically use artificial intelligence,\ngenerative AI tools or language models as a tool?”, and how often in the\npast 12 months\n\nThe frequency categories changed between 2024 and 2025.\n\n\n13 of the 23 EU survey pages include Denmark. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026EIB Investment Survey 2026EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Unlocking Europe's AI Potential 2026 AWS / Strand Partners, 2026Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 2025",
-    "crumbs": [
-      "Country evidence",
-      "Denmark"
-    ]
-  },
-  {
-    "objectID": "countries/finland.html",
-    "href": "countries/finland.html",
-    "title": "Finland",
-    "section": "",
-    "text": "WhoETLA\nWhen8 to 21 October 2024\nSampleIndividualsN = 2,018People aged 18 to 79\nAI useAt workPrivate lifeAny use, and separately use for a task in the job\nQuestionHow often people used an AI web application in the last 12 months, and\nwhether they have used AI for a task in their job\n\n\n\n\n\n\nWhoMinistry of Economic Affairs and Employment, data collected by\nStatistics Finland\nWhenAutumn 2025\nSampleWorkersWage earners aged 18 to 64\nAI useAt workAI used at the respondent’s workplace\nQuestionWhether AI technology is used at the respondent’s workplace, and with\nwhat effects\n\n\n\n18 of the 23 EU survey pages include Finland. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECB CES 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026ECB CES 2025ECB SAFE 2025EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025ECB CES 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Unlocking Europe's AI Potential 2026 AWS / Strand Partners, 2026HR and Payroll Pulse 2026 SD Worx, 2026Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 2025",
-    "crumbs": [
-      "Country evidence",
-      "Finland"
-    ]
-  },
-  {
-    "objectID": "countries/finland.html#national-surveys",
-    "href": "countries/finland.html#national-surveys",
-    "title": "Finland",
-    "section": "",
-    "text": "WhoETLA\nWhen8 to 21 October 2024\nSampleIndividualsN = 2,018People aged 18 to 79\nAI useAt workPrivate lifeAny use, and separately use for a task in the job\nQuestionHow often people used an AI web application in the last 12 months, and\nwhether they have used AI for a task in their job\n\n\n\n\n\n\nWhoMinistry of Economic Affairs and Employment, data collected by\nStatistics Finland\nWhenAutumn 2025\nSampleWorkersWage earners aged 18 to 64\nAI useAt workAI used at the respondent’s workplace\nQuestionWhether AI technology is used at the respondent’s workplace, and with\nwhat effects\n\n\n\n18 of the 23 EU survey pages include Finland. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECB CES 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026ECB CES 2025ECB SAFE 2025EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025ECB CES 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Unlocking Europe's AI Potential 2026 AWS / Strand Partners, 2026HR and Payroll Pulse 2026 SD Worx, 2026Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 2025",
-    "crumbs": [
-      "Country evidence",
-      "Finland"
-    ]
-  },
-  {
-    "objectID": "countries/germany.html",
-    "href": "countries/germany.html",
-    "title": "Germany",
-    "section": "",
-    "text": "Whoifo Institute\nWhenMay 2026\nSampleFirmsN ≈ 9,000\nAI useFirm\nQuestionWhether AI is in use, planned, under discussion, or not an issue\n\n\n\n\n\n\nWhoDeutsche Bundesbank, Monthly Report March 2026, box “Generative AI in\nGerman enterprises: adoption, costs and expected economic impact”\n(pp. 109-110)\nWhenApril to June 2025\nSampleFirmsN = 7,000\nAI useFirm\nQuestion“Has your enterprise already used generative artificial intelligence\n(AI) or is it planning to use it in future?”, asked for 2024, 2025 and\n2026\n\n\n\n\n\n\nWhoDeutsche Bundesbank, reported in Yotzov et al., NBER Working Paper 34836\n(revised October 2026)\nWhenJanuary and July 2026\nSampleFirmsN ≈ 2,500 (January), ≈ 2,300 (July)Results weighted by employment\nAI useFirm\nQuestion“Which of the following artificial intelligence technologies, if any,\ndoes your business currently use?”, from a list that includes generative\nAI and machine learning\n\nThe list changed slightly between the two waves. Both values are from Figure A4 of the October 2026 revision. The question differs from the 2025 module above, so the two are not comparable. Weighting by employment gives large firms more weight and raises the share, so it is not comparable with the firm shares of ifo or the establishment shares of IAB either; the authors find that weighting, firm size and who answers each move measured adoption by five to twelve percentage points (p. 15).\n\n\n\n\n\nWhoInstitute for Employment Research (IAB)\nWhenJuly to November 2025\nSampleFirmsN ≈ 15,000Establishments of all sizes\nAI useFirm\nQuestionWhether the establishment uses generative AI, and since when\n\n\n\n\n\n\nWhoBAuA, ZEW, IAB and BIBB\nWhenJuly to December 2024\nSampleWorkersN = 9,835Employees aged 16 to 65\nAI useAt work\nQuestion“How often do you work with AI-supported computer programs?”\n\n\n\n23 of the 23 EU survey pages include Germany. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Bick et al. 2026Digital Decade EB 2026ECB CES 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026OECD AI Survey 2026Bick et al. 2025ECB CES 2025ECB SAFE 2025EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025Cedefop AI Skills 2024ECB CES 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024OECD SME Survey 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Unlocking Europe's AI Potential 2026 AWS / Strand Partners, 2026HR and Payroll Pulse 2026 SD Worx, 2026European AI Barometer 2025 EY, 2025Trust in generative AI: a European perspective Deloitte, 2024Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 202551% use AI at least every few months.",
-    "crumbs": [
-      "Country evidence",
-      "Germany"
-    ]
-  },
-  {
-    "objectID": "countries/germany.html#national-surveys",
-    "href": "countries/germany.html#national-surveys",
-    "title": "Germany",
-    "section": "",
-    "text": "Whoifo Institute\nWhenMay 2026\nSampleFirmsN ≈ 9,000\nAI useFirm\nQuestionWhether AI is in use, planned, under discussion, or not an issue\n\n\n\n\n\n\nWhoDeutsche Bundesbank, Monthly Report March 2026, box “Generative AI in\nGerman enterprises: adoption, costs and expected economic impact”\n(pp. 109-110)\nWhenApril to June 2025\nSampleFirmsN = 7,000\nAI useFirm\nQuestion“Has your enterprise already used generative artificial intelligence\n(AI) or is it planning to use it in future?”, asked for 2024, 2025 and\n2026\n\n\n\n\n\n\nWhoDeutsche Bundesbank, reported in Yotzov et al., NBER Working Paper 34836\n(revised October 2026)\nWhenJanuary and July 2026\nSampleFirmsN ≈ 2,500 (January), ≈ 2,300 (July)Results weighted by employment\nAI useFirm\nQuestion“Which of the following artificial intelligence technologies, if any,\ndoes your business currently use?”, from a list that includes generative\nAI and machine learning\n\nThe list changed slightly between the two waves. Both values are from Figure A4 of the October 2026 revision. The question differs from the 2025 module above, so the two are not comparable. Weighting by employment gives large firms more weight and raises the share, so it is not comparable with the firm shares of ifo or the establishment shares of IAB either; the authors find that weighting, firm size and who answers each move measured adoption by five to twelve percentage points (p. 15).\n\n\n\n\n\nWhoInstitute for Employment Research (IAB)\nWhenJuly to November 2025\nSampleFirmsN ≈ 15,000Establishments of all sizes\nAI useFirm\nQuestionWhether the establishment uses generative AI, and since when\n\n\n\n\n\n\nWhoBAuA, ZEW, IAB and BIBB\nWhenJuly to December 2024\nSampleWorkersN = 9,835Employees aged 16 to 65\nAI useAt work\nQuestion“How often do you work with AI-supported computer programs?”\n\n\n\n23 of the 23 EU survey pages include Germany. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Bick et al. 2026Digital Decade EB 2026ECB CES 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026OECD AI Survey 2026Bick et al. 2025ECB CES 2025ECB SAFE 2025EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025Cedefop AI Skills 2024ECB CES 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024OECD SME Survey 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Unlocking Europe's AI Potential 2026 AWS / Strand Partners, 2026HR and Payroll Pulse 2026 SD Worx, 2026European AI Barometer 2025 EY, 2025Trust in generative AI: a European perspective Deloitte, 2024Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 202551% use AI at least every few months.",
-    "crumbs": [
-      "Country evidence",
-      "Germany"
-    ]
-  },
-  {
-    "objectID": "countries/hungary.html",
-    "href": "countries/hungary.html",
-    "title": "Hungary",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Hungary yet. To suggest one, please make a request through GitHub.\n14 of the 23 EU survey pages include Hungary. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 2025",
-    "crumbs": [
-      "Country evidence",
-      "Hungary"
-    ]
-  },
-  {
-    "objectID": "countries/hungary.html#national-surveys",
-    "href": "countries/hungary.html#national-surveys",
-    "title": "Hungary",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Hungary yet. To suggest one, please make a request through GitHub.\n14 of the 23 EU survey pages include Hungary. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 2025",
-    "crumbs": [
-      "Country evidence",
-      "Hungary"
-    ]
-  },
-  {
-    "objectID": "countries/italy.html",
-    "href": "countries/italy.html",
-    "title": "Italy",
-    "section": "",
-    "text": "WhoBanca d’Italia\nWhen17 February to 12 May 2026\nSampleFirmsN ≈ 4,000Firms with 20+ employees\nAI useFirm\nQuestionWhat use the firm makes of predictive and generative AI: extensive,\nlimited, experimental, planned, or none\n\n\n\n\n\n\nWhoBanca d’Italia, reported in Ropele and Tagliabracci (2026), Questioni di\nEconomia e Finanza 1005\nWhenThird quarter of 2024\nSampleFirmsN ≈ 1,300Firms with 50+ employees in industry and non-financial private services\n(the roughly 200 construction firms in each wave were not asked the AI\nquestions); results weighted\nAI useFirm\nQuestion“How important is the use of artificial intelligence (e.g., cloud\ncomputing, predictive and/or generative artificial intelligence,\nrobotics) to your company’s activities?”\n\nThe examples include cloud computing and robotics, so the question is broader than AI alone.\n\n\n\n\n\nWhoBanca d’Italia, reported in Loschiavo and Moscatelli (2025), Questioni\ndi Economia e Finanza 929\nWhenAugust to September 2024\nSampleIndividualsN = 1,916Households, surveyed online from the sample of the Survey on Household\nIncome and Wealth\nAI useAny purpose\nQuestion“How often have you used Gen AI tools in the past 12 months?”\n\n\n\n20 of the 23 EU survey pages include Italy. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Bick et al. 2026Digital Decade EB 2026ECB CES 2026EIB Investment Survey 2026OECD AI Survey 2026Bick et al. 2025ECB CES 2025ECB SAFE 2025EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025ECB CES 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Unlocking Europe's AI Potential 2026 AWS / Strand Partners, 2026HR and Payroll Pulse 2026 SD Worx, 2026European AI Barometer 2025 EY, 2025Trust in generative AI: a European perspective Deloitte, 2024Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 202560% use AI at least every few months.",
-    "crumbs": [
-      "Country evidence",
-      "Italy"
-    ]
-  },
-  {
-    "objectID": "countries/italy.html#national-surveys",
-    "href": "countries/italy.html#national-surveys",
-    "title": "Italy",
-    "section": "",
-    "text": "WhoBanca d’Italia\nWhen17 February to 12 May 2026\nSampleFirmsN ≈ 4,000Firms with 20+ employees\nAI useFirm\nQuestionWhat use the firm makes of predictive and generative AI: extensive,\nlimited, experimental, planned, or none\n\n\n\n\n\n\nWhoBanca d’Italia, reported in Ropele and Tagliabracci (2026), Questioni di\nEconomia e Finanza 1005\nWhenThird quarter of 2024\nSampleFirmsN ≈ 1,300Firms with 50+ employees in industry and non-financial private services\n(the roughly 200 construction firms in each wave were not asked the AI\nquestions); results weighted\nAI useFirm\nQuestion“How important is the use of artificial intelligence (e.g., cloud\ncomputing, predictive and/or generative artificial intelligence,\nrobotics) to your company’s activities?”\n\nThe examples include cloud computing and robotics, so the question is broader than AI alone.\n\n\n\n\n\nWhoBanca d’Italia, reported in Loschiavo and Moscatelli (2025), Questioni\ndi Economia e Finanza 929\nWhenAugust to September 2024\nSampleIndividualsN = 1,916Households, surveyed online from the sample of the Survey on Household\nIncome and Wealth\nAI useAny purpose\nQuestion“How often have you used Gen AI tools in the past 12 months?”\n\n\n\n20 of the 23 EU survey pages include Italy. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Bick et al. 2026Digital Decade EB 2026ECB CES 2026EIB Investment Survey 2026OECD AI Survey 2026Bick et al. 2025ECB CES 2025ECB SAFE 2025EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025ECB CES 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Unlocking Europe's AI Potential 2026 AWS / Strand Partners, 2026HR and Payroll Pulse 2026 SD Worx, 2026European AI Barometer 2025 EY, 2025Trust in generative AI: a European perspective Deloitte, 2024Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 202560% use AI at least every few months.",
-    "crumbs": [
-      "Country evidence",
-      "Italy"
-    ]
-  },
-  {
-    "objectID": "countries/lithuania.html",
-    "href": "countries/lithuania.html",
-    "title": "Lithuania",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Lithuania yet. To suggest one, please make a request through GitHub.\n13 of the 23 EU survey pages include Lithuania. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026EIB Investment Survey 2026EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 2025",
-    "crumbs": [
-      "Country evidence",
-      "Lithuania"
-    ]
-  },
-  {
-    "objectID": "countries/lithuania.html#national-surveys",
-    "href": "countries/lithuania.html#national-surveys",
-    "title": "Lithuania",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Lithuania yet. To suggest one, please make a request through GitHub.\n13 of the 23 EU survey pages include Lithuania. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026EIB Investment Survey 2026EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 2025",
-    "crumbs": [
-      "Country evidence",
-      "Lithuania"
-    ]
-  },
-  {
-    "objectID": "countries/malta.html",
-    "href": "countries/malta.html",
-    "title": "Malta",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Malta yet. To suggest one, please make a request through GitHub.\n14 of the 23 EU survey pages include Malta. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024",
-    "crumbs": [
-      "Country evidence",
-      "Malta"
-    ]
-  },
-  {
-    "objectID": "countries/malta.html#national-surveys",
-    "href": "countries/malta.html#national-surveys",
-    "title": "Malta",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Malta yet. To suggest one, please make a request through GitHub.\n14 of the 23 EU survey pages include Malta. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024",
-    "crumbs": [
-      "Country evidence",
-      "Malta"
-    ]
-  },
-  {
-    "objectID": "countries/poland.html",
-    "href": "countries/poland.html",
-    "title": "Poland",
-    "section": "",
-    "text": "WhoNarodowy Bank Polski\nWhenDecember 2024 and April to May 2026\nSampleFirmsN = 2,490 (December 2024), 1,913 (2026)Non-financial enterprises in all sectors except agriculture, forestry\nand fishing; Quick Monitoring survey (December 2024) and NBP Annual\nSurvey (April to May 2026)\nAI useFirm\nQuestionWhether the firm uses AI tools, plans to, sees no use for them, or has\nnot looked into them\n\nThe December 2024 results are reported in the January 2025 report (p. 37). NBP notes that large firms are over-represented in its samples and micro firms clearly under-represented, so the shares are likely above those for all firms; the two waves also come from different NBP surveys.\n\n\n16 of the 23 EU survey pages include Poland. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026OECD AI Survey 2026EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025Cedefop AI Skills 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Unlocking Europe's AI Potential 2026 AWS / Strand Partners, 2026HR and Payroll Pulse 2026 SD Worx, 2026Trust in generative AI: a European perspective Deloitte, 2024Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 202569% use AI at least every few months.",
-    "crumbs": [
-      "Country evidence",
-      "Poland"
-    ]
-  },
-  {
-    "objectID": "countries/poland.html#national-surveys",
-    "href": "countries/poland.html#national-surveys",
-    "title": "Poland",
-    "section": "",
-    "text": "WhoNarodowy Bank Polski\nWhenDecember 2024 and April to May 2026\nSampleFirmsN = 2,490 (December 2024), 1,913 (2026)Non-financial enterprises in all sectors except agriculture, forestry\nand fishing; Quick Monitoring survey (December 2024) and NBP Annual\nSurvey (April to May 2026)\nAI useFirm\nQuestionWhether the firm uses AI tools, plans to, sees no use for them, or has\nnot looked into them\n\nThe December 2024 results are reported in the January 2025 report (p. 37). NBP notes that large firms are over-represented in its samples and micro firms clearly under-represented, so the shares are likely above those for all firms; the two waves also come from different NBP surveys.\n\n\n16 of the 23 EU survey pages include Poland. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026OECD AI Survey 2026EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025Cedefop AI Skills 2024EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Unlocking Europe's AI Potential 2026 AWS / Strand Partners, 2026HR and Payroll Pulse 2026 SD Worx, 2026Trust in generative AI: a European perspective Deloitte, 2024Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 202569% use AI at least every few months.",
-    "crumbs": [
-      "Country evidence",
-      "Poland"
-    ]
-  },
-  {
-    "objectID": "countries/romania.html",
-    "href": "countries/romania.html",
-    "title": "Romania",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Romania yet. To suggest one, please make a request through GitHub.\n14 of the 23 EU survey pages include Romania. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.HR and Payroll Pulse 2026 SD Worx, 2026Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 2025",
-    "crumbs": [
-      "Country evidence",
-      "Romania"
-    ]
-  },
-  {
-    "objectID": "countries/romania.html#national-surveys",
-    "href": "countries/romania.html#national-surveys",
-    "title": "Romania",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Romania yet. To suggest one, please make a request through GitHub.\n14 of the 23 EU survey pages include Romania. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.HR and Payroll Pulse 2026 SD Worx, 2026Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 2025",
-    "crumbs": [
-      "Country evidence",
-      "Romania"
-    ]
-  },
-  {
-    "objectID": "countries/slovenia.html",
-    "href": "countries/slovenia.html",
-    "title": "Slovenia",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Slovenia yet. To suggest one, please make a request through GitHub.\n13 of the 23 EU survey pages include Slovenia. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026EIB Investment Survey 2026EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.HR and Payroll Pulse 2026 SD Worx, 2026Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 2025",
-    "crumbs": [
-      "Country evidence",
-      "Slovenia"
-    ]
-  },
-  {
-    "objectID": "countries/slovenia.html#national-surveys",
-    "href": "countries/slovenia.html#national-surveys",
-    "title": "Slovenia",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Slovenia yet. To suggest one, please make a request through GitHub.\n13 of the 23 EU survey pages include Slovenia. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Digital Decade EB 2026EIB Investment Survey 2026EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.HR and Payroll Pulse 2026 SD Worx, 2026Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 2025",
-    "crumbs": [
-      "Country evidence",
-      "Slovenia"
-    ]
-  },
-  {
-    "objectID": "countries/sweden.html",
-    "href": "countries/sweden.html",
-    "title": "Sweden",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Sweden yet. To suggest one, please make a request through GitHub.\n16 of the 23 EU survey pages include Sweden. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Bick et al. 2026Digital Decade EB 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026Bick et al. 2025EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Unlocking Europe's AI Potential 2026 AWS / Strand Partners, 2026HR and Payroll Pulse 2026 SD Worx, 2026Trust in generative AI: a European perspective Deloitte, 2024Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 2025",
-    "crumbs": [
-      "Country evidence",
-      "Sweden"
-    ]
-  },
-  {
-    "objectID": "countries/sweden.html#national-surveys",
-    "href": "countries/sweden.html#national-surveys",
-    "title": "Sweden",
-    "section": "",
-    "text": "No national survey with AI questions is listed for Sweden yet. To suggest one, please make a request through GitHub.\n16 of the 23 EU survey pages include Sweden. The dot shows who was asked: individuals, workers, firms.AI in Companies EB 2026Bick et al. 2026Digital Decade EB 2026ECFIN Consumer Survey 2026EIB Investment Survey 2026Bick et al. 2025EIB Investment Survey 2025EU-OSHA OSH Pulse 2025Eurostat Enterprises 2025Eurostat Individuals 2025Start/Scaleup EB 2025EU-OSHA ESENER 2024Eurofound EWCS 2024Eurostat Enterprises 2024Future of Work EB 2024JRC AIM-WORK 2024Run or commissioned by private companies. Most use online panels and loose definitions of \"using AI\" and publish little on method, so treat them with care; they are not plotted on the overview.Unlocking Europe's AI Potential 2026 AWS / Strand Partners, 2026HR and Payroll Pulse 2026 SD Worx, 2026Trust in generative AI: a European perspective Deloitte, 2024Trust, attitudes and use of artificial intelligence 2025 KPMG / University of Melbourne, 2025",
-    "crumbs": [
-      "Country evidence",
-      "Sweden"
+      "Additional surveys",
+      "SD Worx – 2026"
     ]
   },
   {

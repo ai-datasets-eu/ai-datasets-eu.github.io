@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-09T18:08:20.397861</dc:date>
+    <dc:date>2026-12-11T16:53:08.720006</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -33,22 +33,22 @@ z
    <g id="line2d_1">
     <path d="M 11.267942 82.530783 
 L 463.932058 82.530783 
-" clip-path="url(#p67bb6b103a)" style="fill: none; stroke: #eef2ff; stroke-width: 9; stroke-linecap: round"/>
+" clip-path="url(#p2d2f9be1fe)" style="fill: none; stroke: #eef2ff; stroke-width: 9; stroke-linecap: round"/>
    </g>
    <g id="line2d_2">
     <path d="M 11.267942 119.15687 
 L 463.932058 119.15687 
-" clip-path="url(#p67bb6b103a)" style="fill: none; stroke: #eef2ff; stroke-width: 9; stroke-linecap: round"/>
+" clip-path="url(#p2d2f9be1fe)" style="fill: none; stroke: #eef2ff; stroke-width: 9; stroke-linecap: round"/>
    </g>
    <g id="line2d_3">
     <path d="M 11.267942 82.530783 
 L 250.586266 82.530783 
-" clip-path="url(#p67bb6b103a)" style="fill: none; stroke: #0046ff; stroke-width: 9; stroke-linecap: round"/>
+" clip-path="url(#p2d2f9be1fe)" style="fill: none; stroke: #0046ff; stroke-width: 9; stroke-linecap: round"/>
    </g>
    <g id="line2d_4">
     <path d="M 11.267942 119.15687 
 L 160.146202 119.15687 
-" clip-path="url(#p67bb6b103a)" style="fill: none; stroke: #ffbe5c; stroke-width: 9; stroke-linecap: round"/>
+" clip-path="url(#p2d2f9be1fe)" style="fill: none; stroke: #ffbe5c; stroke-width: 9; stroke-linecap: round"/>
    </g>
    <g id="text_1">
     <!-- Use AI for any purpose (all respondents) -->
@@ -1547,7 +1547,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p67bb6b103a">
+  <clipPath id="p2d2f9be1fe">
    <rect x="5.7024" y="56.16" width="463.7952" height="84.24"/>
   </clipPath>
  </defs>
