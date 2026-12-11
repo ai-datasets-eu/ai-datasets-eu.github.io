@@ -247,6 +247,12 @@ FIGURES = {
         "People aware of generative AI",
         [("Personal tasks", 47), ("Work", 23)],
     ),
+    "oecd-geai-work": (
+        "Employed people using generative AI for work (2026)",
+        "Average over surveyed OECD countries",
+        [('*All employed', 50), ('Use it for core tasks', 20),
+         ('Tertiary-educated, highly exposed jobs', 61), ('No college degree, low-exposure jobs', 36)],
+    ),
     "kpmg-countries": (
         "People using AI regularly or semi-regularly, EU countries",
         "People, any purpose, Nov 2024-Jan 2025; selected EU countries",
