@@ -1,119 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://ai-datasets-eu.github.io/surveys/2026/oecd-global-ai.html</loc>
-    <lastmod>2026-12-11T16:00:16.989Z</lastmod>
+    <loc>https://ai-datasets-eu.github.io/surveys/2026/yotzov-et-al.html</loc>
+    <lastmod>2026-12-11T17:30:08.372Z</lastmod>
   </url>
   <url>
-    <loc>https://ai-datasets-eu.github.io/surveys/2026/eib-eibis.html</loc>
-    <lastmod>2026-11-24T09:18:01.749Z</lastmod>
+    <loc>https://ai-datasets-eu.github.io/surveys/2026/oecd-ai-survey.html</loc>
+    <lastmod>2026-12-04T16:50:44.133Z</lastmod>
   </url>
   <url>
-    <loc>https://ai-datasets-eu.github.io/surveys/2026/ecb-ces.html</loc>
-    <lastmod>2026-12-04T15:44:01.022Z</lastmod>
+    <loc>https://ai-datasets-eu.github.io/surveys/2026/ecfin-consumer.html</loc>
+    <lastmod>2026-11-24T09:18:01.753Z</lastmod>
   </url>
   <url>
-    <loc>https://ai-datasets-eu.github.io/surveys/2026/bick-et-al.html</loc>
-    <lastmod>2026-11-24T09:57:22.892Z</lastmod>
+    <loc>https://ai-datasets-eu.github.io/surveys/2026/digital-decade.html</loc>
+    <lastmod>2026-11-24T09:18:01.753Z</lastmod>
   </url>
   <url>
-    <loc>https://ai-datasets-eu.github.io/surveys/2025/startups-scaleups-eb.html</loc>
-    <lastmod>2026-11-24T09:54:12.953Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-datasets-eu.github.io/surveys/2025/harmonized-cb.html</loc>
-    <lastmod>2026-12-11T17:04:35.463Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-datasets-eu.github.io/surveys/2025/eurostat-ict-enterprises.html</loc>
-    <lastmod>2026-11-24T09:40:15.211Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-datasets-eu.github.io/surveys/2025/eib-eibis.html</loc>
-    <lastmod>2026-12-09T16:48:58.245Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-datasets-eu.github.io/surveys/2025/ecb-ces.html</loc>
-    <lastmod>2026-11-24T09:57:22.904Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-datasets-eu.github.io/surveys/2024/oecd-sme-genai.html</loc>
-    <lastmod>2026-12-04T16:46:20.293Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-datasets-eu.github.io/surveys/2024/future-of-work-eb.html</loc>
-    <lastmod>2026-12-04T16:23:34.428Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-datasets-eu.github.io/surveys/2024/eurofound-ewcs.html</loc>
-    <lastmod>2026-12-04T15:50:55.131Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-datasets-eu.github.io/surveys/2024/ecb-ces.html</loc>
-    <lastmod>2026-12-04T15:50:55.131Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-datasets-eu.github.io/index.html</loc>
-    <lastmod>2026-12-09T15:59:13.189Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-datasets-eu.github.io/additional/sd-worx.html</loc>
-    <lastmod>2026-12-11T15:41:12.736Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-datasets-eu.github.io/additional/kpmg.html</loc>
-    <lastmod>2026-12-11T15:41:12.805Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-datasets-eu.github.io/additional/deloitte.html</loc>
-    <lastmod>2026-12-11T15:41:12.781Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-datasets-eu.github.io/additional/aws.html</loc>
-    <lastmod>2026-12-11T15:41:12.711Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-datasets-eu.github.io/additional/ey.html</loc>
-    <lastmod>2026-12-11T15:41:12.760Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-datasets-eu.github.io/additional/pwc.html</loc>
-    <lastmod>2026-12-11T15:49:18.844Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-datasets-eu.github.io/additional-surveys.html</loc>
-    <lastmod>2026-12-11T15:41:28.418Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-datasets-eu.github.io/surveys/2024/cedefop-ai-skills.html</loc>
-    <lastmod>2026-12-04T15:54:31.254Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-datasets-eu.github.io/surveys/2024/esener.html</loc>
-    <lastmod>2026-12-04T16:08:51.915Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-datasets-eu.github.io/surveys/2024/eurostat-ict-enterprises.html</loc>
-    <lastmod>2026-11-23T20:34:45.932Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-datasets-eu.github.io/surveys/2024/jrc-aim-work.html</loc>
-    <lastmod>2026-12-04T16:35:20.301Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-datasets-eu.github.io/surveys/2025/bick-et-al.html</loc>
-    <lastmod>2026-11-24T09:57:22.892Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-datasets-eu.github.io/surveys/2025/ecb-safe.html</loc>
-    <lastmod>2026-11-24T09:57:22.892Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-datasets-eu.github.io/surveys/2025/ess-cronos.html</loc>
-    <lastmod>2026-12-11T17:04:35.488Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-datasets-eu.github.io/surveys/2025/eurostat-ict-individuals.html</loc>
+    <loc>https://ai-datasets-eu.github.io/surveys/2026/ai-in-companies-eb.html</loc>
     <lastmod>2026-11-24T09:40:15.211Z</lastmod>
   </url>
   <url>
@@ -121,19 +25,119 @@
     <lastmod>2026-11-24T10:12:43.308Z</lastmod>
   </url>
   <url>
-    <loc>https://ai-datasets-eu.github.io/surveys/2026/ai-in-companies-eb.html</loc>
+    <loc>https://ai-datasets-eu.github.io/surveys/2025/eurostat-ict-individuals.html</loc>
     <lastmod>2026-11-24T09:40:15.211Z</lastmod>
   </url>
   <url>
-    <loc>https://ai-datasets-eu.github.io/surveys/2026/digital-decade.html</loc>
-    <lastmod>2026-11-24T09:18:01.753Z</lastmod>
+    <loc>https://ai-datasets-eu.github.io/surveys/2025/ess-cronos.html</loc>
+    <lastmod>2026-12-11T17:04:35.488Z</lastmod>
   </url>
   <url>
-    <loc>https://ai-datasets-eu.github.io/surveys/2026/ecfin-consumer.html</loc>
-    <lastmod>2026-11-24T09:18:01.753Z</lastmod>
+    <loc>https://ai-datasets-eu.github.io/surveys/2025/ecb-safe.html</loc>
+    <lastmod>2026-11-24T09:57:22.892Z</lastmod>
   </url>
   <url>
-    <loc>https://ai-datasets-eu.github.io/surveys/2026/oecd-ai-survey.html</loc>
-    <lastmod>2026-12-04T16:50:44.133Z</lastmod>
+    <loc>https://ai-datasets-eu.github.io/surveys/2025/bick-et-al.html</loc>
+    <lastmod>2026-11-24T09:57:22.892Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-datasets-eu.github.io/surveys/2024/jrc-aim-work.html</loc>
+    <lastmod>2026-12-04T16:35:20.301Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-datasets-eu.github.io/surveys/2024/eurostat-ict-enterprises.html</loc>
+    <lastmod>2026-11-23T20:34:45.932Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-datasets-eu.github.io/surveys/2024/esener.html</loc>
+    <lastmod>2026-12-04T16:08:51.915Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-datasets-eu.github.io/surveys/2024/cedefop-ai-skills.html</loc>
+    <lastmod>2026-12-04T15:54:31.254Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-datasets-eu.github.io/additional-surveys.html</loc>
+    <lastmod>2026-12-11T15:41:28.418Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-datasets-eu.github.io/additional/pwc.html</loc>
+    <lastmod>2026-12-11T15:49:18.844Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-datasets-eu.github.io/additional/ey.html</loc>
+    <lastmod>2026-12-11T15:41:12.760Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-datasets-eu.github.io/additional/aws.html</loc>
+    <lastmod>2026-12-11T15:41:12.711Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-datasets-eu.github.io/additional/deloitte.html</loc>
+    <lastmod>2026-12-11T15:41:12.781Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-datasets-eu.github.io/additional/kpmg.html</loc>
+    <lastmod>2026-12-11T15:41:12.805Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-datasets-eu.github.io/additional/sd-worx.html</loc>
+    <lastmod>2026-12-11T15:41:12.736Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-datasets-eu.github.io/index.html</loc>
+    <lastmod>2026-12-09T15:59:13.189Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-datasets-eu.github.io/surveys/2024/ecb-ces.html</loc>
+    <lastmod>2026-12-04T15:50:55.131Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-datasets-eu.github.io/surveys/2024/eurofound-ewcs.html</loc>
+    <lastmod>2026-12-04T15:50:55.131Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-datasets-eu.github.io/surveys/2024/future-of-work-eb.html</loc>
+    <lastmod>2026-12-04T16:23:34.428Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-datasets-eu.github.io/surveys/2024/oecd-sme-genai.html</loc>
+    <lastmod>2026-12-04T16:46:20.293Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-datasets-eu.github.io/surveys/2025/ecb-ces.html</loc>
+    <lastmod>2026-11-24T09:57:22.904Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-datasets-eu.github.io/surveys/2025/eib-eibis.html</loc>
+    <lastmod>2026-12-09T16:48:58.245Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-datasets-eu.github.io/surveys/2025/eurostat-ict-enterprises.html</loc>
+    <lastmod>2026-11-24T09:40:15.211Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-datasets-eu.github.io/surveys/2025/harmonized-cb.html</loc>
+    <lastmod>2026-12-11T17:04:35.463Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-datasets-eu.github.io/surveys/2025/startups-scaleups-eb.html</loc>
+    <lastmod>2026-11-24T09:54:12.953Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-datasets-eu.github.io/surveys/2026/bick-et-al.html</loc>
+    <lastmod>2026-11-24T09:57:22.892Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-datasets-eu.github.io/surveys/2026/ecb-ces.html</loc>
+    <lastmod>2026-12-04T15:44:01.022Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-datasets-eu.github.io/surveys/2026/eib-eibis.html</loc>
+    <lastmod>2026-11-24T09:18:01.749Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-datasets-eu.github.io/surveys/2026/oecd-global-ai.html</loc>
+    <lastmod>2026-12-11T16:00:16.989Z</lastmod>
   </url>
 </urlset>

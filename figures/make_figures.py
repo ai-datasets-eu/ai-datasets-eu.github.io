@@ -270,6 +270,12 @@ FIGURES = {
         [("Austria", 31), ("Slovenia", 31), ("Belgium", 27), ("Portugal", 27), ("Czechia", 26),
          ("Poland", 22), ("France", 22), ("Finland", 18), ("Hungary", 17)],
     ),
+    "yotzov-countries": (
+        "Firms using at least one AI technology (mid-2026)",
+        "Senior executives; US, UK, Germany, Mexico employment-weighted",
+        [("*All seven countries", 78), ("Germany", 78), ("United States", 95, {"color": US_RED}),
+         ("United Kingdom", 88), ("Canada", 82), ("Australia", 68), ("Mexico", 64), ("South Africa", 56)],
+    ),
     "kpmg-countries": (
         "People using AI regularly or semi-regularly, EU countries",
         "People, any purpose, Nov 2024-Jan 2025; selected EU countries",

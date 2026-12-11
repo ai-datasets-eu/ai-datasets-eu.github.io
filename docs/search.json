@@ -1,1001 +1,68 @@
 [
   {
-    "objectID": "surveys/2026/oecd-global-ai.html",
-    "href": "surveys/2026/oecd-global-ai.html",
-    "title": "OECD Global AI",
+    "objectID": "surveys/2026/yotzov-et-al.html",
+    "href": "surveys/2026/yotzov-et-al.html",
+    "title": "Yotzov et al.",
     "section": "",
-    "text": "WhoOECD Economics Department, with Google (co-funding) and Ipsos\n(fieldwork)\nWhenEnd of February to early July 2026\nWhere24 EU countries (all except Cyprus, Luxembourg and Malta), plus 38 other\ncountries, including nearly all OECD and G20 countries\nSampleIndividualsN = 71,652Adults aged 18 and over in 62 countries, about 1,000 per country (about\n2,000 in France, Germany, Italy and Poland); online in the EU countries,\nplus face-to-face interviews in Bulgaria\nAI useAt workPrivate life\nQuestion“Have you ever used generative AI tools like Gemini, ChatGPT, CoPilot,\nDeepSeek, etc.?” Then: “Do you use AI for any of the following\npurposes?” To help with your work / For personal use (not related to\nwork or employment), and how often for each\nDemographicsIndividualsage, gender, education, broad occupation, household income, household composition, urbanicity, migration background, access to digital tools, country\nAdoptionIndividuals: 60-75% use generative AI in most OECD countries, 19-41% use\nit for work and 6% use it daily for work (OECD average); country results\nonly as a chart in the paper\n\nMain aim and topics ↓See the results ↓",
+    "text": "WhoYotzov, Barrero, Bloom et al. (academic project run with central banks:\nAtlanta Fed, Bank of England, Bundesbank, Bank of Canada, Banco de\nMéxico, South African Reserve Bank, and Macquarie University)\nWhenMay to July 2026 (Germany: July 2026); earlier wave November 2025 to\nJanuary 2026\nWhereGermany (plus US, UK, Canada, Australia, Mexico and South Africa)\nSampleFirmsN = 8,879CEOs, CFOs and senior executives in established business surveys, 2,303\nof them in the Bundesbank Online Panel - Firms; results for the US, UK,\nGermany and Mexico weighted by employment, the others equal-weighted\nAI useFirm\nQuestion“Which of the following artificial intelligence technologies, if any,\ndoes your business currently use?” Data processing using machine\nlearning / Visual content creation / Generative AI / Image processing\nusing machine learning / Robotics and autonomous vehicles / Other\nDemographicsFirmssize, productivity, pay, firm age, age of directors, industry, country\nAdoptionFirms: 78% use at least one AI technology in Germany and across all\nseven countries (mid-2026, employment-weighted in Germany)\n\nMain aim and topics ↓See the results ↓",
     "crumbs": [
       "2026",
-      "OECD Global AI"
+      "Yotzov et al."
     ]
   },
   {
-    "objectID": "surveys/2026/oecd-global-ai.html#about",
-    "href": "surveys/2026/oecd-global-ai.html#about",
-    "title": "OECD Global AI",
+    "objectID": "surveys/2026/yotzov-et-al.html#about",
+    "href": "surveys/2026/yotzov-et-al.html#about",
+    "title": "Yotzov et al.",
     "section": "About the survey",
-    "text": "About the survey\nMain aim. To give harmonised measures across countries of generative AI use, how\nintensively it is used, the barriers to using it more, and sentiment\ntowards AI.\nAlso covers. Use for core or secondary tasks, new tasks done with AI, changes in job\nrequirements, views on the impact of AI now and in five years,\nexcitement or concern about AI, and barriers to more intensive use.",
+    "text": "About the survey\nMain aim. To build comparable firm-level measures of AI adoption and its realised\nand expected effects on employment and productivity across countries, by\nasking identical questions in large surveys of senior executives.\nAlso covers. Spending on AI, executives’ own weekly AI use, past and expected effects\nof AI on employment and on productivity.",
     "crumbs": [
       "2026",
-      "OECD Global AI"
+      "Yotzov et al."
     ]
   },
   {
-    "objectID": "surveys/2026/oecd-global-ai.html#results",
-    "href": "surveys/2026/oecd-global-ai.html#results",
-    "title": "OECD Global AI",
-    "section": "Results",
-    "text": "Results",
-    "crumbs": [
-      "2026",
-      "OECD Global AI"
-    ]
-  },
-  {
-    "objectID": "surveys/2026/eib-eibis.html",
-    "href": "surveys/2026/eib-eibis.html",
-    "title": "EIB Investment Survey",
-    "section": "",
-    "text": "WhoEuropean Investment Bank\nWhen2026\nWhereEU-27 (plus a US sample)\nSampleFirmsN = 12,083\nAI useFirm\nQuestion“I would like to ask about your company’s systematic use of generative\nAI tools to improve processes. […] Does your company use these kinds of\ntools in any of the following areas?”\nDemographicsFirmssize, sector, country, turnover, employment, wage bill, exporter or importer, female ownership and management\nAdoptionFirms: 67% (use of generative AI tools only. The 2025 figure combined a big data and\nAI question with a question on investing in generative AI tools, so the\ntwo waves are not comparable)\n\nMain aim and topics ↓See the results ↓",
-    "crumbs": [
-      "2026",
-      "EIB Investment Survey"
-    ]
-  },
-  {
-    "objectID": "surveys/2026/eib-eibis.html#about",
-    "href": "surveys/2026/eib-eibis.html#about",
-    "title": "EIB Investment Survey",
-    "section": "About the survey",
-    "text": "About the survey\nMain aim. To track firms’ investment activity, financing needs and obstacles to\ninvestment across the EU. The generative AI questions ask in which\nbusiness areas firms use these tools.\nAlso covers. Plans to adopt generative AI within 12 months, expected benefits and\nreasons for not using it (incl. lack of skilled staff); investment by\nasset type (including training of employees), obstacles to investment,\naccess to finance, innovation, climate investment and trade.",
-    "crumbs": [
-      "2026",
-      "EIB Investment Survey"
-    ]
-  },
-  {
-    "objectID": "surveys/2026/eib-eibis.html#results",
-    "href": "surveys/2026/eib-eibis.html#results",
-    "title": "EIB Investment Survey",
+    "objectID": "surveys/2026/yotzov-et-al.html#results",
+    "href": "surveys/2026/yotzov-et-al.html#results",
+    "title": "Yotzov et al.",
     "section": "Results",
     "text": "Results",
     "crumbs": [
       "2026",
-      "EIB Investment Survey"
+      "Yotzov et al."
     ]
   },
   {
-    "objectID": "surveys/2026/ecb-ces.html",
-    "href": "surveys/2026/ecb-ces.html",
-    "title": "ECB CES",
+    "objectID": "surveys/2026/oecd-ai-survey.html",
+    "href": "surveys/2026/oecd-ai-survey.html",
+    "title": "OECD AI Survey",
     "section": "",
-    "text": "WhoEuropean Central Bank\nWhen2026\nWhere11 euro area countries\nSampleWorkersN ≈ 20,000 per monthConsumer Expectations Survey\nAI useAt work\nQuestion“Do you personally use artificial intelligence (AI) in your work\n(including tools such as ChatGPT, Claude, Gemini, etc.)?”\nDemographicsWorkersage, sex, education, occupation, sector, contracted hours, household income, tenure, countryFirmscompany size (reported by worker)\nAdoptionWorkers: 52% (employed, all ages)\n\nMain aim and topics ↓See the results ↓",
+    "text": "WhoOECD\nWhen2026\nWhereAustria, Belgium, Germany, Ireland, Italy, Luxembourg, Poland, Spain\n(plus Australia, Israel, Switzerland, UK, US and Japan)\nSampleWorkersN = 22,000+FirmsN = 8,000+Two separate surveys: workers aged 18 to 65, and employers (not in\nBelgium and Poland)\nAI useAt workFirm\nQuestionEmployers: “What role did AI play in these headcount\nreductions?”Workers: “How worried are you about losing your job as a\nresult of AI in the next year?”\nDemographicsWorkersage, sex, education, AI use, countryFirmssize, industry, AI adoption, country\nAdoptionNot reported in the policy brief\n\nMain aim and topics ↓See the results ↓",
     "crumbs": [
       "2026",
-      "ECB CES"
+      "OECD AI Survey"
     ]
   },
   {
-    "objectID": "surveys/2026/ecb-ces.html#about",
-    "href": "surveys/2026/ecb-ces.html#about",
-    "title": "ECB CES",
+    "objectID": "surveys/2026/oecd-ai-survey.html#about",
+    "href": "surveys/2026/oecd-ai-survey.html#about",
+    "title": "OECD AI Survey",
     "section": "About the survey",
-    "text": "About the survey\nMain aim. To monitor euro area households’ expectations and economic behaviour for\nmonetary policy. The AI questions ask workers whether they use AI in\ntheir job and how much time it saves them.\nAlso covers. Frequency of AI use, tasks, hours saved, effects on the amount and\nquality of work, barriers and incentives, expected AI use in the\nrespondent’s sector, expected effects of AI on jobs, household income\nand prices, and views on AI regulation. The survey also covers job\ntraining, job satisfaction, job search and reservation wages, and\nexpectations about inflation, income and consumption.",
+    "text": "About the survey\nMain aim. To give comparable data across countries on how employers and workers\nuse AI and how it changes work, hiring and skill needs.\nAlso covers. Headcount changes and the role of AI in them, who is most affected,\nexpected headcount effects, worry about job loss, intensity of AI use,\nskill needs and training.",
     "crumbs": [
       "2026",
-      "ECB CES"
+      "OECD AI Survey"
     ]
   },
   {
-    "objectID": "surveys/2026/ecb-ces.html#results",
-    "href": "surveys/2026/ecb-ces.html#results",
-    "title": "ECB CES",
-    "section": "Results",
-    "text": "Results\n\n52% of euro area workers used AI in their work in 2026, up from 26% in 2024 and 41% in 2025.\nAmong euro area workers who use AI, June 2026: 56% say it increased the amount of work they complete and 47% the quality of their work.",
-    "crumbs": [
-      "2026",
-      "ECB CES"
-    ]
-  },
-  {
-    "objectID": "surveys/2026/bick-et-al.html",
-    "href": "surveys/2026/bick-et-al.html",
-    "title": "Bick et al.",
-    "section": "",
-    "text": "WhoBick, Blandin, Deming, Fuchs-Schündeln and Jessen (academic survey)\nWhen2026\nWhereGermany, France, Italy, Netherlands, Sweden (plus UK and US)\nSampleWorkersN = 20,916Employed, aged 18 to 67; about 3,000 per country\nAI useAt workPrivate lifeSeparate questions on use for the job and outside it, but only of people\nin work\nQuestion“Do you use Generative AI for your job?”\nDemographicsWorkersage, sex, education, income, occupation, sector, hours worked, countryFirmsestablishment size (reported by worker)\nAdoptionWorkers: 31.3% (employed, aged 18-67, mean of the five EU countries)\n\nMain aim and topics ↓See the results ↓",
-    "crumbs": [
-      "2026",
-      "Bick et al."
-    ]
-  },
-  {
-    "objectID": "surveys/2026/bick-et-al.html#about",
-    "href": "surveys/2026/bick-et-al.html#about",
-    "title": "Bick et al.",
-    "section": "About the survey",
-    "text": "About the survey\nMain aim. To measure generative AI use at work in a way that is comparable between\nthe United States and Europe, using the same questionnaire in every\ncountry, and to see how adoption changed since the 2025 wave.\nAlso covers. Which tools are used, days and hours of use, time saved, tasks, reasons\nfor not using it, employer provision of AI tools and training, employer\nencouragement and management practices.",
-    "crumbs": [
-      "2026",
-      "Bick et al."
-    ]
-  },
-  {
-    "objectID": "surveys/2026/bick-et-al.html#results",
-    "href": "surveys/2026/bick-et-al.html#results",
-    "title": "Bick et al.",
+    "objectID": "surveys/2026/oecd-ai-survey.html#results",
+    "href": "surveys/2026/oecd-ai-survey.html#results",
+    "title": "OECD AI Survey",
     "section": "Results",
     "text": "Results",
     "crumbs": [
       "2026",
-      "Bick et al."
-    ]
-  },
-  {
-    "objectID": "surveys/2025/startups-scaleups-eb.html",
-    "href": "surveys/2025/startups-scaleups-eb.html",
-    "title": "Start/Scaleup EB",
-    "section": "",
-    "text": "WhoEuropean Commission (DG GROW)\nWhen2025\nWhereEU-27 (plus 11 non-EU countries)\nSampleFirmsN = 12,653SMEs with 1 to 249 employees in the EU\nAI useFirm\nQuestion“Which of the following advanced technologies, if any, has your\nenterprise adopted to date? […] Artificial intelligence, e.g. machine\nlearning, Large Language Models”\nDemographicsFirmssize class, sector, industrial ecosystem, startup or scaleup status, firm age, turnover, exporting, country\nAdoptionFirms: 14%\n\nMain aim and topics ↓See the results ↓",
-    "crumbs": [
-      "2025",
-      "Start/Scaleup EB"
-    ]
-  },
-  {
-    "objectID": "surveys/2025/startups-scaleups-eb.html#about",
-    "href": "surveys/2025/startups-scaleups-eb.html#about",
-    "title": "Start/Scaleup EB",
-    "section": "About the survey",
-    "text": "About the survey\nMain aim. To understand the conditions for starting and scaling up a business in\nthe EU. AI adoption is one answer option in a question on advanced\ntechnologies firms may have taken up.\nAlso covers. Access to finance, access to skills and difficulty hiring or keeping\nskilled staff, past and planned growth in employment and turnover,\nbarriers to growth, innovation and single-market barriers.",
-    "crumbs": [
-      "2025",
-      "Start/Scaleup EB"
-    ]
-  },
-  {
-    "objectID": "surveys/2025/startups-scaleups-eb.html#results",
-    "href": "surveys/2025/startups-scaleups-eb.html#results",
-    "title": "Start/Scaleup EB",
-    "section": "Results",
-    "text": "Results",
-    "crumbs": [
-      "2025",
-      "Start/Scaleup EB"
-    ]
-  },
-  {
-    "objectID": "surveys/2025/harmonized-cb.html",
-    "href": "surveys/2025/harmonized-cb.html",
-    "title": "Harmonized CB",
-    "section": "",
-    "text": "WhoDeutsche Bundesbank, Banca d’Italia and Banco de España, with a common\nquestionnaire\nWhenGermany: April-June 2024 and 2025; Italy: February-May 2024 and 2025;\nSpain: November 2024\nWhereGermany, Italy, Spain\nSampleFirmsBundesbank Online Panel - Firms (more than 7,000 firms in April-June\n2025), Banca d’Italia’s Survey of Industrial and Service Firms (INVIND)\nand Banco de España’s Business Activity Survey (EBAE, about 6,300 firms\nin November 2024). Harmonised results cover firms with 20+ employees in\nindustry (excluding construction) and non-financial private services,\nweighted by firm\nAI useFirm\nQuestionWhether the firm uses predictive and generative AI, and how intensively:\nintensive, limited or experimental use\nDemographicsFirmssize, sector, productivity (turnover per employee), use of cloud computing and robotics, country\nAdoptionFirms (20+ employees) using generative AI: Germany 58% and Italy 24% in\n2025, Spain 26% in November 2024; fewer than 4% use it intensively in\neach country\n\nMain aim and topics ↓See the results ↓",
-    "crumbs": [
-      "2025",
-      "Harmonized CB"
-    ]
-  },
-  {
-    "objectID": "surveys/2025/harmonized-cb.html#about",
-    "href": "surveys/2025/harmonized-cb.html#about",
-    "title": "Harmonized CB",
-    "section": "About the survey",
-    "text": "About the survey\nMain aim. To measure AI adoption, with a focus on generative AI, in a way that is\ncomparable across Germany, Italy and Spain.\nAlso covers. Intensity of generative AI use, objectives for using AI, use of cloud\ncomputing and robotics, and (Italy and Spain only) expected effects of\nAI on employment.",
-    "crumbs": [
-      "2025",
-      "Harmonized CB"
-    ]
-  },
-  {
-    "objectID": "surveys/2025/harmonized-cb.html#results",
-    "href": "surveys/2025/harmonized-cb.html#results",
-    "title": "Harmonized CB",
-    "section": "Results",
-    "text": "Results",
-    "crumbs": [
-      "2025",
-      "Harmonized CB"
-    ]
-  },
-  {
-    "objectID": "surveys/2025/eurostat-ict-enterprises.html",
-    "href": "surveys/2025/eurostat-ict-enterprises.html",
-    "title": "Eurostat Enterprises",
-    "section": "",
-    "text": "WhoEurostat\nWhen2025\nWhereEU-27\nSampleFirmsN = 157,000Enterprises with 10+ employees\nAI useFirm\nQuestionDoes the enterprise use any of eight AI technologies (text mining,\nspeech recognition, language generation, image generation, image\nrecognition, machine learning, process automation, autonomous machines)?\nDemographicsFirmssector, company size, country, turnover, region, type of AI technology\nAdoptionFirms: 20%\n\nMain aim and topics ↓See the results ↓",
-    "crumbs": [
-      "2025",
-      "Eurostat Enterprises"
-    ]
-  },
-  {
-    "objectID": "surveys/2025/eurostat-ict-enterprises.html#about",
-    "href": "surveys/2025/eurostat-ict-enterprises.html#about",
-    "title": "Eurostat Enterprises",
-    "section": "About the survey",
-    "text": "About the survey\nMain aim. To produce official, comparable statistics on how businesses use digital\ntechnologies, for monitoring the EU’s Digital Decade targets. AI is one\nmodule among several.\nAlso covers. AI by business function and reasons for not using AI; cloud computing,\ndata analytics, business software, e-commerce and green ICT.",
-    "crumbs": [
-      "2025",
-      "Eurostat Enterprises"
-    ]
-  },
-  {
-    "objectID": "surveys/2025/eurostat-ict-enterprises.html#results",
-    "href": "surveys/2025/eurostat-ict-enterprises.html#results",
-    "title": "Eurostat Enterprises",
-    "section": "Results",
-    "text": "Results",
-    "crumbs": [
-      "2025",
-      "Eurostat Enterprises"
-    ]
-  },
-  {
-    "objectID": "surveys/2025/eib-eibis.html",
-    "href": "surveys/2025/eib-eibis.html",
-    "title": "EIB Investment Survey",
-    "section": "",
-    "text": "WhoEuropean Investment Bank\nWhen2025\nWhereEU-27 (plus a US sample)\nSampleFirmsN = 11,990\nAI useFirm\nQuestionTwo questions combined: whether the firm has implemented “Big data\nanalytics and artificial intelligence”, and “I would like to ask about\nyour company’s systematic use of generative AI tools to improve\nprocesses. […] Does your company invest in these kinds of tools in any\nof the following areas?”\nDemographicsFirmssize, sector, country, turnover, employment, wage bill, exporter or importer, female ownership and management\nAdoptionFirms: 37% (EIB measure of firms using generative AI, built from a big data and AI\nquestion and a generative AI investment question; weighted by value\nadded. Not comparable with the 2026 wave)\n\nMain aim and topics ↓See the results ↓",
-    "crumbs": [
-      "2025",
-      "EIB Investment Survey"
-    ]
-  },
-  {
-    "objectID": "surveys/2025/eib-eibis.html#about",
-    "href": "surveys/2025/eib-eibis.html#about",
-    "title": "EIB Investment Survey",
-    "section": "About the survey",
-    "text": "About the survey\nMain aim. To track firms’ investment activity, financing needs and obstacles to\ninvestment across the EU. Generative AI was added as part of the section\non digital technologies.\nAlso covers. Investment by asset type (including training of employees), obstacles to\ninvestment such as a shortage of staff with the right skills, access to\nfinance, innovation and digitalisation, climate investment and trade.",
-    "crumbs": [
-      "2025",
-      "EIB Investment Survey"
-    ]
-  },
-  {
-    "objectID": "surveys/2025/eib-eibis.html#results",
-    "href": "surveys/2025/eib-eibis.html#results",
-    "title": "EIB Investment Survey",
-    "section": "Results",
-    "text": "Results",
-    "crumbs": [
-      "2025",
-      "EIB Investment Survey"
-    ]
-  },
-  {
-    "objectID": "surveys/2025/ecb-ces.html",
-    "href": "surveys/2025/ecb-ces.html",
-    "title": "ECB CES",
-    "section": "",
-    "text": "WhoEuropean Central Bank\nWhen2025\nWhere11 euro area countries\nSampleWorkersN ≈ 20,000 per monthConsumer Expectations Survey\nAI useAt work\nQuestionWhether they personally use AI in their work\nDemographicsWorkersage, sex, education, occupation, sector, contracted hours, household income, tenure, countryFirmscompany size (reported by worker)\nAdoptionWorkers: 41% (employed, all ages)\n\nMain aim and topics ↓See the results ↓",
-    "crumbs": [
-      "2025",
-      "ECB CES"
-    ]
-  },
-  {
-    "objectID": "surveys/2025/ecb-ces.html#about",
-    "href": "surveys/2025/ecb-ces.html#about",
-    "title": "ECB CES",
-    "section": "About the survey",
-    "text": "About the survey\nMain aim. To monitor euro area households’ expectations and economic behaviour for\nmonetary policy. The AI question asks workers whether they use AI in\ntheir job.\nAlso covers. Expected effect of technological advances such as AI on their job and\nemployment prospects. The survey also covers job training, job\nsatisfaction, job search and reservation wages, and expectations about\ninflation, income and consumption.",
-    "crumbs": [
-      "2025",
-      "ECB CES"
-    ]
-  },
-  {
-    "objectID": "surveys/2025/ecb-ces.html#results",
-    "href": "surveys/2025/ecb-ces.html#results",
-    "title": "ECB CES",
-    "section": "Results",
-    "text": "Results",
-    "crumbs": [
-      "2025",
-      "ECB CES"
-    ]
-  },
-  {
-    "objectID": "surveys/2024/oecd-sme-genai.html",
-    "href": "surveys/2024/oecd-sme-genai.html",
-    "title": "OECD SME Survey",
-    "section": "",
-    "text": "WhoOECD, fieldwork by Ipsos\nWhen2024\nWhere7 OECD countries: Austria, Germany and Ireland in the EU; also Canada,\nJapan, Korea and the United Kingdom\nSampleFirmsN = 5,232SMEs with 1 to 249 employees\nAI useFirm: any staff use\nQuestion“Does anyone in your company, and please include yourself, ever use\ngenerative AI for work?”\nDemographicsFirmssize class (1, 2-9, 10-49, 50-249), sector, firm age, country, owner’s gender (one-person firms only)\nAdoption31% of SMEs across the 7 countries\n\nMain aim and topics ↓See the results ↓",
-    "crumbs": [
-      "2024",
-      "OECD SME Survey"
-    ]
-  },
-  {
-    "objectID": "surveys/2024/oecd-sme-genai.html#about",
-    "href": "surveys/2024/oecd-sme-genai.html#about",
-    "title": "OECD SME Survey",
-    "section": "About the survey",
-    "text": "About the survey\nMain aim. To find out how small and medium-sized enterprises use generative AI to\ndeal with skill and labour shortages, and how it changes the skills they\nneed.\nAlso covers. Labour and skill shortages, workload, employment effects and staff\nneeds, which skills AI replaces or complements, productivity, AI\ntraining for employees, internal guidelines on use, and barriers to\nadoption.",
-    "crumbs": [
-      "2024",
-      "OECD SME Survey"
-    ]
-  },
-  {
-    "objectID": "surveys/2024/oecd-sme-genai.html#results",
-    "href": "surveys/2024/oecd-sme-genai.html#results",
-    "title": "OECD SME Survey",
-    "section": "Results",
-    "text": "Results",
-    "crumbs": [
-      "2024",
-      "OECD SME Survey"
-    ]
-  },
-  {
-    "objectID": "surveys/2024/future-of-work-eb.html",
-    "href": "surveys/2024/future-of-work-eb.html",
-    "title": "Future of Work EB",
-    "section": "",
-    "text": "WhoEuropean Commission (DG EMPL)\nWhen2024\nWhereEU-27\nSampleIndividualsN = 26,415People aged 15+\nAI useFirmNo question on the respondent’s own AI use; asks about the employer’s\nuse of digital technologies, including AI\nQuestion“How positively or negatively do you perceive the use of robots and\nArtificial Intelligence in the workplace?”\nDemographicsIndividualsage, sex, age at end of education, occupation (socio-professional category), employment status, sector, difficulty paying bills, countryFirmsworkplace size (reported by respondent)\nAdoptionNo adoption question\n\nMain aim and topics ↓See the results ↓",
-    "crumbs": [
-      "2024",
-      "Future of Work EB"
-    ]
-  },
-  {
-    "objectID": "surveys/2024/future-of-work-eb.html#about",
-    "href": "surveys/2024/future-of-work-eb.html#about",
-    "title": "Future of Work EB",
-    "section": "About the survey",
-    "text": "About the survey\nMain aim. To gauge public attitudes towards AI and digital technology in the\nworkplace, including support for rules on how employers use them. It\nmeasures opinions rather than use.\nAlso covers. Algorithmic management (hiring, task allocation, monitoring, performance\nevaluation, dismissal), transparency and access to one’s data,\nemployer-provided tools and training for AI, digital skills, job\nsecurity and work pace.",
-    "crumbs": [
-      "2024",
-      "Future of Work EB"
-    ]
-  },
-  {
-    "objectID": "surveys/2024/future-of-work-eb.html#results",
-    "href": "surveys/2024/future-of-work-eb.html#results",
-    "title": "Future of Work EB",
-    "section": "Results",
-    "text": "Results",
-    "crumbs": [
-      "2024",
-      "Future of Work EB"
-    ]
-  },
-  {
-    "objectID": "surveys/2024/eurofound-ewcs.html",
-    "href": "surveys/2024/eurofound-ewcs.html",
-    "title": "Eurofound EWCS",
-    "section": "",
-    "text": "WhoEurofound\nWhen2024\nWhere35 European countries\nSampleWorkersN = 36,644\nAI useAt work\nQuestion“And do you use the following equipment in your work? […] Artificial\nIntelligence that simplifies complex mental tasks or makes\nrecommendations on how you should be working? (ChatGPT, LLAMA, DALL-E,\nMidjourney, Jasper)”\nDemographicsWorkersage, sex, education, occupation, contract type, working hours, earnings, migrant background, tenure, countryFirmsworkplace size (reported by worker), sector, employment change over 3 years, worker representation\nAdoptionWorkers: 12% (workers, all ages)\n\nMain aim and topics ↓See the results ↓",
-    "crumbs": [
-      "2024",
-      "Eurofound EWCS"
-    ]
-  },
-  {
-    "objectID": "surveys/2024/eurofound-ewcs.html#about",
-    "href": "surveys/2024/eurofound-ewcs.html#about",
-    "title": "Eurofound EWCS",
-    "section": "About the survey",
-    "text": "About the survey\nMain aim. To monitor working conditions and job quality across Europe. The AI\nquestion is one of many in a long questionnaire on tasks, autonomy, work\nintensity and health.\nAlso covers. The seven job-quality indices (physical and social environment, working\ntime, work intensity, skills and discretion, prospects, earnings),\nalgorithmic management, training, health and well-being, telework and\nwork-life balance.",
-    "crumbs": [
-      "2024",
-      "Eurofound EWCS"
-    ]
-  },
-  {
-    "objectID": "surveys/2024/eurofound-ewcs.html#results",
-    "href": "surveys/2024/eurofound-ewcs.html#results",
-    "title": "Eurofound EWCS",
-    "section": "Results",
-    "text": "Results",
-    "crumbs": [
-      "2024",
-      "Eurofound EWCS"
-    ]
-  },
-  {
-    "objectID": "surveys/2024/ecb-ces.html",
-    "href": "surveys/2024/ecb-ces.html",
-    "title": "ECB CES",
-    "section": "",
-    "text": "WhoEuropean Central Bank\nWhenMay 2024\nWhere11 euro area countries\nSampleWorkersWorkers responding to the Consumer Expectations Survey, an online panel\nAI useAt work\nQuestion“Do you personally use artificial intelligence (including a large\nlanguage model, such as ChatGPT or Gemini) in your work?”\nDemographicsWorkersage, sex, education, occupation, sector, training received, country\nAdoptionWorkers: 26% (employed, all ages)\n\nMain aim and topics ↓See the results ↓",
-    "crumbs": [
-      "2024",
-      "ECB CES"
-    ]
-  },
-  {
-    "objectID": "surveys/2024/ecb-ces.html#about",
-    "href": "surveys/2024/ecb-ces.html#about",
-    "title": "ECB CES",
-    "section": "About the survey",
-    "text": "About the survey\nMain aim. To monitor euro area households’ expectations and economic behaviour for\nmonetary policy. The May 2024 survey asked workers whether they use AI\nin their job and how they expect technology to affect their job.\nAlso covers. Expected effect of technological advances such as AI on their job and\nemployment prospects over the next five years; AI use and attitudes by\nsector and occupation.",
-    "crumbs": [
-      "2024",
-      "ECB CES"
-    ]
-  },
-  {
-    "objectID": "surveys/2024/ecb-ces.html#results",
-    "href": "surveys/2024/ecb-ces.html#results",
-    "title": "ECB CES",
-    "section": "Results",
-    "text": "Results",
-    "crumbs": [
-      "2024",
-      "ECB CES"
-    ]
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "GenAI Surveys in Europe",
-    "section": "",
-    "text": "GenAI Surveys in Europe\n  This repository (EU-AI) collects the surveys on generative artificial intelligence run in European countries.\n    To add a new survey, please make a request through  GitHub\nSurveys fielded in 2026 put the share using AI at:54 to 61% of people31 to 52% of workers42 to 67% of firmsThese ranges are wide, because each survey makes different choices when defining:artificial intelligence toolsadoption and intensitythe target population…\n\n  \n  See the trends ↓\n\n\n\n  Individuals\n  Workers\n  Firms\n\n\n\n  AI use by individuals\n  General population surveys ask whether people use AI for any purpose: at work, in their studies or in private life.\n\n2024\n2025\n2026\n\n0\n\n20\n\n40\n\n60\n\n80%\n\nEurostat Individuals, May 2025: 32.7% (EU-27)Eurostat 32.7%\nDigital Decade EB, February 2026: 61% (EU-27)Digital Decade 61%\nECFIN Consumer Survey, March 2026: 54% (18 EU Member States)ECFIN 54%\n\nEU-27\n\n10+ EU countries\n\n\n2024\n2025\n2026\n\n0\n\n20\n\n40\n\n60\n\n80%\n\nEurostat Individuals, May 2025: 32.7% (EU-27)Eurostat 32.7%\nDigital Decade EB, February 2026: 61% (EU-27)Digital Decade 61%\nECFIN Consumer Survey, March 2026: 54% (18 EU Member States)ECFIN 54%\n\nEU-27\n\n10+ EU countries\n\n\n2024\n2025\n2026\n\n0\n\n20\n\n40\n\n60\n\n80%\n\nEurostat Individuals, May 2025: 32.7% (EU-27)Eurostat 32.7%\nDigital Decade EB, February 2026: 61% (EU-27)Digital Decade 61%\nECFIN Consumer Survey, March 2026: 54% (18 EU Member States)ECFIN 54%\n\nEU-27\n\n10+ EU countries\n\n\n\n\n\n  AI use by workers\n  Worker surveys ask whether people use AI in their job. Results depend on who is covered and how AI is named.\n\n2024\n2025\n2026\n\n0\n\n10\n\n20\n\n30\n\n40\n\n50\n\n60%\n\n\n\nEurofound EWCS, April 2024: 12% (35 European countries)EWCS 12%\nECB CES, May 2024: 26% (11 euro area countries)26%\nJRC AIM-WORK, December 2024: 30% (EU-27)AIM-WORK 30%\nEU-OSHA OSH Pulse, April 2025: 18% (EU-27 (plus Iceland, Norway, Switzerland))OSH Pulse 18%\nBick et al., June 2025: 30% (Germany, France, Italy, Netherlands, Sweden (plus UK and US))30%\nECB CES, June 2025: 41% (11 euro area countries)41%\nBick et al., January 2026: 31.3% (Germany, France, Italy, Netherlands, Sweden (plus UK and US))Bick et al. 31.3%\nECFIN Consumer Survey, March 2026: 34.5% (18 EU Member States)ECFIN 34.5%\nECB CES, June 2026: 52% (11 euro area countries)CES 52%\n\nEU-27\n\n10+ EU countries\n\nUnder 10 countries\n\n\n2024\n2025\n2026\n\n0\n\n10\n\n20\n\n30\n\n40\n\n50\n\n60%\n\n\n\nEurofound EWCS, April 2024: 12% (35 European countries)EWCS 12%\nECB CES, May 2024: 26% (11 euro area countries)26%\nJRC AIM-WORK, December 2024: 30% (EU-27)AIM-WORK 30%\nEU-OSHA OSH Pulse, April 2025: 18% (EU-27 (plus Iceland, Norway, Switzerland))OSH Pulse 18%\nBick et al., June 2025: 30% (Germany, France, Italy, Netherlands, Sweden (plus UK and US))30%\nECB CES, June 2025: 41% (11 euro area countries)41%\nBick et al., January 2026: 31.3% (Germany, France, Italy, Netherlands, Sweden (plus UK and US))Bick et al. 31.3%\nECFIN Consumer Survey, March 2026: 34.5% (18 EU Member States)ECFIN 34.5%\nECB CES, June 2026: 52% (11 euro area countries)CES 52%\n\nEU-27\n\n10+ EU countries\n\nUnder 10 countries\n\n\n2024\n2025\n2026\n\n0\n\n10\n\n20\n\n30\n\n40\n\n50\n\n60%\n\n\n\nEurofound EWCS, April 2024: 12% (35 European countries)EWCS 12%\nECB CES, May 2024: 26% (11 euro area countries)26%\nJRC AIM-WORK, December 2024: 30% (EU-27)AIM-WORK 30%\nEU-OSHA OSH Pulse, April 2025: 18% (EU-27 (plus Iceland, Norway, Switzerland))OSH Pulse 18%\nBick et al., June 2025: 30% (Germany, France, Italy, Netherlands, Sweden (plus UK and US))30%\nECB CES, June 2025: 41% (11 euro area countries)41%\nBick et al., January 2026: 31.3% (Germany, France, Italy, Netherlands, Sweden (plus UK and US))Bick et al. 31.3%\nECFIN Consumer Survey, March 2026: 34.5% (18 EU Member States)ECFIN 34.5%\nECB CES, June 2026: 52% (11 euro area countries)CES 52%\n\nEU-27\n\n10+ EU countries\n\nUnder 10 countries\n\n\n\n\n\n  AI use by firms\n  Firm surveys ask whether the business uses AI. Results depend on firm size, weighting and what counts as use.\n\n2024\n2025\n2026\n\n0\n\n20\n\n40\n\n60\n\n80%\n\n\nEurostat Enterprises, February 2024: 13.5% (EU-27)13.5%\nEU-OSHA ESENER, July 2024: 7% (EU-27 (plus Iceland, Norway, Switzerland))ESENER 7%\nEurostat Enterprises, February 2025: 20% (EU-27)Eurostat 20%\nStart/Scaleup EB, March 2025: 14% (EU-27 (plus 11 non-EU countries))Eurobarometer 14%\nEIB Investment Survey, May 2025: 37% (EU-27 (plus a US sample))EIBIS 37%\nECB SAFE, December 2025: 38% (12 euro area countries)SAFE 38%\nAI in Companies EB, March 2026: 42% (EU-27)Eurobarometer 42%\nEIB Investment Survey, May 2026: 67% (EU-27 (plus a US sample))EIBIS 67%\n\nEU-27\n\n10+ EU countries\n\n\n2024\n2025\n2026\n\n0\n\n20\n\n40\n\n60\n\n80%\n\n\nEurostat Enterprises, February 2024: 13.5% (EU-27)13.5%\nEU-OSHA ESENER, July 2024: 7% (EU-27 (plus Iceland, Norway, Switzerland))ESENER 7%\nEurostat Enterprises, February 2025: 20% (EU-27)Eurostat 20%\nStart/Scaleup EB, March 2025: 14% (EU-27 (plus 11 non-EU countries))Eurobarometer 14%\nEIB Investment Survey, May 2025: 37% (EU-27 (plus a US sample))EIBIS 37%\nECB SAFE, December 2025: 38% (12 euro area countries)SAFE 38%\nAI in Companies EB, March 2026: 42% (EU-27)Eurobarometer 42%\nEIB Investment Survey, May 2026: 67% (EU-27 (plus a US sample))EIBIS 67%\n\nEU-27\n\n10+ EU countries\n\n\n2024\n2025\n2026\n\n0\n\n20\n\n40\n\n60\n\n80%\n\n\nEurostat Enterprises, February 2024: 13.5% (EU-27)13.5%\nEU-OSHA ESENER, July 2024: 7% (EU-27 (plus Iceland, Norway, Switzerland))ESENER 7%\nEurostat Enterprises, February 2025: 20% (EU-27)Eurostat 20%\nStart/Scaleup EB, March 2025: 14% (EU-27 (plus 11 non-EU countries))Eurobarometer 14%\nEIB Investment Survey, May 2025: 37% (EU-27 (plus a US sample))EIBIS 37%\nECB SAFE, December 2025: 38% (12 euro area countries)SAFE 38%\nAI in Companies EB, March 2026: 42% (EU-27)Eurobarometer 42%\nEIB Investment Survey, May 2026: 67% (EU-27 (plus a US sample))EIBIS 67%\n\nEU-27\n\n10+ EU countries",
-    "crumbs": [
-      "Overview"
-    ]
-  },
-  {
-    "objectID": "additional/sd-worx.html",
-    "href": "additional/sd-worx.html",
-    "title": "SD Worx – 2026",
-    "section": "",
-    "text": "WhoSD Worx, fieldwork by iVOX\nWhen27 January to 20 February 2026\nWhereBelgium, Germany, Ireland, Spain, France, Croatia, Italy, Netherlands,\nPoland, Romania, Slovenia, Finland, Sweden (plus 3 European countries\noutside the EU)\nSampleWorkersN = 16,500FirmsN = 5,936Employees, and HR decision-makers, in 16 European countries\nAI useAt work\nQuestionWhether and how often employees use AI at work; exact wording not\npublished\nAdoptionWorkers: 29% use AI at work at least once a week (2026)\n\nSee the results ↓",
-    "crumbs": [
-      "Additional surveys",
-      "SD Worx – 2026"
-    ]
-  },
-  {
-    "objectID": "additional/sd-worx.html#results",
-    "href": "additional/sd-worx.html#results",
-    "title": "SD Worx – 2026",
-    "section": "Results",
-    "text": "Results",
-    "crumbs": [
-      "Additional surveys",
-      "SD Worx – 2026"
-    ]
-  },
-  {
-    "objectID": "additional/kpmg.html",
-    "href": "additional/kpmg.html",
-    "title": "KPMG – 2025",
-    "section": "",
-    "text": "WhoUniversity of Melbourne with KPMG\nWhenNovember 2024 to mid-January 2025\nWhereAustria, Belgium, Czechia, Denmark, Germany, Estonia, Greece, Spain,\nFinland, France, Hungary, Ireland, Italy, Lithuania, Latvia,\nNetherlands, Poland, Portugal, Romania, Sweden, Slovenia, Slovakia (plus\n25 countries outside the EU)\nSampleIndividualsN = 48,340People in 47 countries, about 1,000 per country, online panels\nAI useAt workPrivate life\nQuestion“In your personal life (work/studies), how often do you intentionally\nuse AI tools, including generative AI tools?” Regular or semi-regular\nuse means at least every few months.\nAdoptionIndividuals: 43% (Netherlands) to 72% (Latvia) use AI at least every few\nmonths; in the Belgium snapshot, 59% of employees intentionally use AI\nat work\n\nMain aim and topics ↓See the results ↓",
-    "crumbs": [
-      "Additional surveys",
-      "KPMG – 2025"
-    ]
-  },
-  {
-    "objectID": "additional/kpmg.html#about",
-    "href": "additional/kpmg.html#about",
-    "title": "KPMG – 2025",
-    "section": "About the survey",
-    "text": "About the survey\nAlso covers. Trust in AI and attitudes towards it.",
-    "crumbs": [
-      "Additional surveys",
-      "KPMG – 2025"
-    ]
-  },
-  {
-    "objectID": "additional/kpmg.html#results",
-    "href": "additional/kpmg.html#results",
-    "title": "KPMG – 2025",
-    "section": "Results",
-    "text": "Results",
-    "crumbs": [
-      "Additional surveys",
-      "KPMG – 2025"
-    ]
-  },
-  {
-    "objectID": "additional/deloitte.html",
-    "href": "additional/deloitte.html",
-    "title": "Deloitte – 2024",
-    "section": "",
-    "text": "WhoDeloitte\nWhen28 June to 12 August 2024\nWhereBelgium, Germany, Spain, France, Ireland, Italy, Netherlands, Poland,\nSweden (plus 2 European countries outside the EU)\nSampleIndividualsN = 30,252People aged 16 to 75 in 11 European countries\nAI useAt workPrivate life\nQuestion“Have you ever used any generative AI tools, or not?”\nAdoptionIndividuals: 44% have ever used generative AI (2024)\n\nMain aim and topics ↓See the results ↓",
-    "crumbs": [
-      "Additional surveys",
-      "Deloitte – 2024"
-    ]
-  },
-  {
-    "objectID": "additional/deloitte.html#about",
-    "href": "additional/deloitte.html#about",
-    "title": "Deloitte – 2024",
-    "section": "About the survey",
-    "text": "About the survey\nAlso covers. Awareness of generative AI, and trust in it.",
-    "crumbs": [
-      "Additional surveys",
-      "Deloitte – 2024"
-    ]
-  },
-  {
-    "objectID": "additional/deloitte.html#results",
-    "href": "additional/deloitte.html#results",
-    "title": "Deloitte – 2024",
-    "section": "Results",
-    "text": "Results",
-    "crumbs": [
-      "Additional surveys",
-      "Deloitte – 2024"
-    ]
-  },
-  {
-    "objectID": "additional/aws.html",
-    "href": "additional/aws.html",
-    "title": "AWS – 2026",
-    "section": "",
-    "text": "WhoAmazon Web Services, fieldwork by Strand Partners\nWhenPublished March 2026; fieldwork dates not stated\nWhereBelgium, Czechia, Denmark, Germany, Ireland, Greece, Spain, France,\nItaly, Netherlands, Poland, Portugal, Finland, Sweden (plus 3 European\ncountries outside the EU)\nSampleFirmsN = 17,000Business leaders in 17 European countries\nAI useFirm\nQuestionWhether the business has adopted AI; exact wording not published\nAdoptionFirms: 54% say they have adopted AI (2026)\n\nMain aim and topics ↓See the results ↓",
-    "crumbs": [
-      "Additional surveys",
-      "AWS – 2026"
-    ]
-  },
-  {
-    "objectID": "additional/aws.html#about",
-    "href": "additional/aws.html#about",
-    "title": "AWS – 2026",
-    "section": "About the survey",
-    "text": "About the survey\nAlso covers. Stage of AI adoption (basic, intermediate, advanced).",
-    "crumbs": [
-      "Additional surveys",
-      "AWS – 2026"
-    ]
-  },
-  {
-    "objectID": "additional/aws.html#results",
-    "href": "additional/aws.html#results",
-    "title": "AWS – 2026",
-    "section": "Results",
-    "text": "Results",
-    "crumbs": [
-      "Additional surveys",
-      "AWS – 2026"
-    ]
-  },
-  {
-    "objectID": "additional/ey.html",
-    "href": "additional/ey.html",
-    "title": "EY – 2025",
-    "section": "",
-    "text": "WhoEY\nWhenMarch 2025\nWhereAustria, Belgium, Germany, Spain, France, Italy, Netherlands, Portugal\n(plus 1 Western European country outside the EU)\nSampleWorkersN = 4,942Managers and employees in 9 Western European countries\nAI useAny purpose\nQuestion“Have you ever been involved with Artificial Intelligence (for example\nChatGPT, Perplexity, Midjourney) or have you actively used it?”\nAdoptionWorkers: 78% have ever used or been involved with AI (2025)\n\nMain aim and topics ↓See the results ↓",
-    "crumbs": [
-      "Additional surveys",
-      "EY – 2025"
-    ]
-  },
-  {
-    "objectID": "additional/ey.html#about",
-    "href": "additional/ey.html#about",
-    "title": "EY – 2025",
-    "section": "About the survey",
-    "text": "About the survey\nAlso covers. Attitudes towards AI.",
-    "crumbs": [
-      "Additional surveys",
-      "EY – 2025"
-    ]
-  },
-  {
-    "objectID": "additional/ey.html#results",
-    "href": "additional/ey.html#results",
-    "title": "EY – 2025",
-    "section": "Results",
-    "text": "Results",
-    "crumbs": [
-      "Additional surveys",
-      "EY – 2025"
-    ]
-  },
-  {
-    "objectID": "additional/pwc.html",
-    "href": "additional/pwc.html",
-    "title": "PwC – 2026",
-    "section": "",
-    "text": "WhoPwC; country results published by PwC’s national offices\nWhenMay and June 2026\nWhere48 countries and regions; the full list is not published. National\nresults for Austria, Belgium, Denmark, Germany, Greece, Ireland,\nNetherlands, Romania and Sweden; Latvia is not reported separately\nSampleWorkersN = 49,364Workers in 29 sectors, weighted to each country’s working population by\ngender and age; national samples from 437 (Denmark) to 1,685 (Germany)\nAI useAt work\nQuestionWhether employees used AI at work in the past 12 months; exact wording\nnot published\nAdoptionWorkers: 64% used AI at work in the past 12 months (2026, all countries\nand regions); 51% (Ireland) to 60% (Austria) in the EU countries with\nnational releases\n\nMain aim and topics ↓See the results ↓",
-    "crumbs": [
-      "Additional surveys",
-      "PwC – 2026"
-    ]
-  },
-  {
-    "objectID": "additional/pwc.html#about",
-    "href": "additional/pwc.html#about",
-    "title": "PwC – 2026",
-    "section": "About the survey",
-    "text": "About the survey\nAlso covers. Daily use of generative AI, AI skills and training, job security, and\nintention to change employer.",
-    "crumbs": [
-      "Additional surveys",
-      "PwC – 2026"
-    ]
-  },
-  {
-    "objectID": "additional/pwc.html#results",
-    "href": "additional/pwc.html#results",
-    "title": "PwC – 2026",
-    "section": "Results",
-    "text": "Results",
-    "crumbs": [
-      "Additional surveys",
-      "PwC – 2026"
-    ]
-  },
-  {
-    "objectID": "additional-surveys.html",
-    "href": "additional-surveys.html",
-    "title": "Additional surveys",
-    "section": "",
-    "text": "Several other surveys conducted by private companies collected data on the use of AI in more than one EU country. Most use online panels and loose definitions of “using AI”, and publish little on method, so they are not plotted on the overview. Each card below opens the survey’s page, with its fact table and main results.\nAWS – 2026Unlocking Europe's AI Potential 202614 EU countriesSD Worx – 2026HR and Payroll Pulse 202613 EU countriesEY – 2025European AI Barometer 20258 EU countriesDeloitte – 2024Trust in generative AI: a European perspective9 EU countriesKPMG – 2025Trust, attitudes and use of artificial intelligence 202522 EU countriesPwC – 2026Global Workforce Hopes and Fears Survey 20269 EU countries",
-    "crumbs": [
-      "Additional surveys"
-    ]
-  },
-  {
-    "objectID": "surveys/2024/cedefop-ai-skills.html",
-    "href": "surveys/2024/cedefop-ai-skills.html",
-    "title": "Cedefop AI Skills",
-    "section": "",
-    "text": "WhoCedefop\nWhen2024\nWhere11 EU countries\nSampleWorkersN = 5,342Employees aged 16 to 64\nAI useAt work: respondent or colleagues\nQuestion“To the best of your knowledge, do you or your colleagues use any AI\ntools or systems at your workplace?”\nDemographicsWorkersage, sex, occupation, sector, contract type, pay, countryFirmsworkplace size (reported by worker), sector, worker representation\nAdoptionWorkplace: 28% say they or colleagues use AI at work\n\nMain aim and topics ↓See the results ↓",
-    "crumbs": [
-      "2024",
-      "Cedefop AI Skills"
-    ]
-  },
-  {
-    "objectID": "surveys/2024/cedefop-ai-skills.html#about",
-    "href": "surveys/2024/cedefop-ai-skills.html#about",
-    "title": "Cedefop AI Skills",
-    "section": "About the survey",
-    "text": "About the survey\nMain aim. To measure how AI is changing skill needs at work: who works with AI,\nwhich tasks it changes, and whether workers have the skills and training\nto keep up. It follows up Cedefop’s second European skills and jobs\nsurvey.\nAlso covers. AI skills and AI literacy, AI training in the last 12 months, task\nchange, job control, fear of job loss, productivity and time savings,\nalgorithmic management and social dialogue.",
-    "crumbs": [
-      "2024",
-      "Cedefop AI Skills"
-    ]
-  },
-  {
-    "objectID": "surveys/2024/cedefop-ai-skills.html#results",
-    "href": "surveys/2024/cedefop-ai-skills.html#results",
-    "title": "Cedefop AI Skills",
-    "section": "Results",
-    "text": "Results",
-    "crumbs": [
-      "2024",
-      "Cedefop AI Skills"
-    ]
-  },
-  {
-    "objectID": "surveys/2024/esener.html",
-    "href": "surveys/2024/esener.html",
-    "title": "EU-OSHA ESENER",
-    "section": "",
-    "text": "WhoEU-OSHA\nWhen2024\nWhereEU-27 (plus Iceland, Norway, Switzerland)\nSampleFirmsN = 41,458Establishments with 5+ employees\nAI useFirm: establishment\nQuestion“Does your establishment use any of the following digital technologies\nfor work? […] Machines, systems or computers that use Artificial\nIntelligence to perform work tasks”\nDemographicsFirmssize, sector, establishment age, single or multi-site, remote or hybrid work, country\nAdoptionFirms: 7% (establishments with 5+ employees)\n\nMain aim and topics ↓See the results ↓",
-    "crumbs": [
-      "2024",
-      "EU-OSHA ESENER"
-    ]
-  },
-  {
-    "objectID": "surveys/2024/esener.html#about",
-    "href": "surveys/2024/esener.html#about",
-    "title": "EU-OSHA ESENER",
-    "section": "About the survey",
-    "text": "About the survey\nMain aim. To find out how European workplaces manage safety and health risks. AI\nis covered as one of several digital technologies that may create new\nrisks for workers.\nAlso covers. Algorithmic task allocation and digital monitoring of workers, perceived\nrisks of digitalisation (work intensity, fear of job loss, worker data),\npsychosocial risks, risk assessment, health and safety training, and\nworker participation.",
-    "crumbs": [
-      "2024",
-      "EU-OSHA ESENER"
-    ]
-  },
-  {
-    "objectID": "surveys/2024/esener.html#results",
-    "href": "surveys/2024/esener.html#results",
-    "title": "EU-OSHA ESENER",
-    "section": "Results",
-    "text": "Results",
-    "crumbs": [
-      "2024",
-      "EU-OSHA ESENER"
-    ]
-  },
-  {
-    "objectID": "surveys/2024/eurostat-ict-enterprises.html",
-    "href": "surveys/2024/eurostat-ict-enterprises.html",
-    "title": "Eurostat Enterprises",
-    "section": "",
-    "text": "WhoEurostat\nWhen2024\nWhereEU-27\nSampleFirmsEnterprises with 10+ employees\nAI useFirm\nQuestionDoes the enterprise use any of a list of AI technologies (text mining,\nspeech recognition, language generation, image recognition, machine\nlearning, process automation, autonomous machines)?\nDemographicsFirmssector, size class (10-49, 50-249, 250+), country, turnover, region\nAdoptionFirms: 13.5%\n\nMain aim and topics ↓See the results ↓",
-    "crumbs": [
-      "2024",
-      "Eurostat Enterprises"
-    ]
-  },
-  {
-    "objectID": "surveys/2024/eurostat-ict-enterprises.html#about",
-    "href": "surveys/2024/eurostat-ict-enterprises.html#about",
-    "title": "Eurostat Enterprises",
-    "section": "About the survey",
-    "text": "About the survey\nMain aim. To produce official, comparable statistics on how businesses use digital\ntechnologies, for monitoring the EU’s Digital Decade targets. AI is one\nmodule among several.\nAlso covers. ICT specialists and hard-to-fill ICT vacancies, ICT training for staff,\nremote access and remote meetings, ICT security, e-commerce; AI in\nbusiness functions, checks of AI output for bias, and reasons for not\nusing AI.",
-    "crumbs": [
-      "2024",
-      "Eurostat Enterprises"
-    ]
-  },
-  {
-    "objectID": "surveys/2024/eurostat-ict-enterprises.html#results",
-    "href": "surveys/2024/eurostat-ict-enterprises.html#results",
-    "title": "Eurostat Enterprises",
-    "section": "Results",
-    "text": "Results",
-    "crumbs": [
-      "2024",
-      "Eurostat Enterprises"
-    ]
-  },
-  {
-    "objectID": "surveys/2024/jrc-aim-work.html",
-    "href": "surveys/2024/jrc-aim-work.html",
-    "title": "JRC AIM-WORK",
-    "section": "",
-    "text": "WhoEuropean Commission (JRC and DG EMPL)\nWhen2024-25\nWhereEU-27\nSampleWorkersN = 70,316People aged 16 to 65\nAI useAt work: main paid job\nQuestion“In the last 12 months, did you use an AI-powered tool when performing\nyour main paid job?”\nDemographicsWorkersage, sex, education, occupation, contract type, working hours, earnings, migrant background, region, countryFirmsfirm size (reported by worker), sector, trade union presence\nAdoptionWorkers: 30% (workers aged 16-65)\n\nMain aim and topics ↓See the results ↓",
-    "crumbs": [
-      "2024",
-      "JRC AIM-WORK"
-    ]
-  },
-  {
-    "objectID": "surveys/2024/jrc-aim-work.html#about",
-    "href": "surveys/2024/jrc-aim-work.html#about",
-    "title": "JRC AIM-WORK",
-    "section": "About the survey",
-    "text": "About the survey\nMain aim. To measure how common AI tools, digital monitoring and algorithmic\nmanagement are in European workplaces, and how they relate to working\nconditions.\nAlso covers. Digital monitoring, algorithmic management, autonomy, working time and\ntelework, work with robots, platform work, worker voice, and whether AI\nmade tasks easier or harder.",
-    "crumbs": [
-      "2024",
-      "JRC AIM-WORK"
-    ]
-  },
-  {
-    "objectID": "surveys/2024/jrc-aim-work.html#results",
-    "href": "surveys/2024/jrc-aim-work.html#results",
-    "title": "JRC AIM-WORK",
-    "section": "Results",
-    "text": "Results",
-    "crumbs": [
-      "2024",
-      "JRC AIM-WORK"
-    ]
-  },
-  {
-    "objectID": "surveys/2025/bick-et-al.html",
-    "href": "surveys/2025/bick-et-al.html",
-    "title": "Bick et al.",
-    "section": "",
-    "text": "WhoBick, Blandin, Deming, Fuchs-Schündeln and Jessen (academic survey)\nWhen2025\nWhereGermany, France, Italy, Netherlands, Sweden (plus UK and US)\nSampleWorkersN = 34,499Employed, aged 18 to 67; about 5,000 per country\nAI useAt workPrivate lifeSeparate questions on use for the job and outside it, but only of people\nin work\nQuestion“Do you use Generative AI for your job?”\nDemographicsWorkersage, sex, education, income, occupation, sector, hours worked, countryFirmsestablishment size (reported by worker)\nAdoptionWorkers: 30% (employed, aged 18-67, mean of the five EU countries)\n\nMain aim and topics ↓See the results ↓",
-    "crumbs": [
-      "2025",
-      "Bick et al."
-    ]
-  },
-  {
-    "objectID": "surveys/2025/bick-et-al.html#about",
-    "href": "surveys/2025/bick-et-al.html#about",
-    "title": "Bick et al.",
-    "section": "About the survey",
-    "text": "About the survey\nMain aim. To measure generative AI use at work in a way that is comparable between\nthe United States and Europe, using the same questionnaire in every\ncountry, and to estimate the time workers save.\nAlso covers. Which tools are used, days and hours of use, time saved, tasks AI is\nused for, and reasons for not using it.",
-    "crumbs": [
-      "2025",
-      "Bick et al."
-    ]
-  },
-  {
-    "objectID": "surveys/2025/bick-et-al.html#results",
-    "href": "surveys/2025/bick-et-al.html#results",
-    "title": "Bick et al.",
-    "section": "Results",
-    "text": "Results",
-    "crumbs": [
-      "2025",
-      "Bick et al."
-    ]
-  },
-  {
-    "objectID": "surveys/2025/ecb-safe.html",
-    "href": "surveys/2025/ecb-safe.html",
-    "title": "ECB SAFE",
-    "section": "",
-    "text": "WhoEuropean Central Bank\nWhenJune and December 2025\nWhere12 euro area countries\nSampleFirmsN = 5,067\nAI useFirm\nQuestion“How would you assess the use of AI technologies in your firm?” AI\ntechnologies cover predictive tools (e.g. text mining, voice and image\nrecognition, machine learning), generative tools (e.g. chatbots, text or\nimage generation) and robotic process automation, in one question\nDemographicsFirmssize, sector, country, firm age, turnover, exporter, ownership\nAdoptionFirms: 38% (moderate or significant use; 71% including very infrequent or pilot use)\n\nMain aim and topics ↓See the results ↓",
-    "crumbs": [
-      "2025",
-      "ECB SAFE"
-    ]
-  },
-  {
-    "objectID": "surveys/2025/ecb-safe.html#about",
-    "href": "surveys/2025/ecb-safe.html#about",
-    "title": "ECB SAFE",
-    "section": "About the survey",
-    "text": "About the survey\nMain aim. To monitor the financing conditions of euro area firms for monetary\npolicy. AI questions were added to two rounds: in June 2025, whether\nfirms had invested in AI and what share of their investment went to it;\nin December 2025, how intensively they use AI, why, and what holds them\nback.\nAlso covers. Access to finance, investment, employment and wage expectations, labour\ncosts, availability of skilled staff, and firms’ expectations of how\nmuch their competitors invest in AI.",
-    "crumbs": [
-      "2025",
-      "ECB SAFE"
-    ]
-  },
-  {
-    "objectID": "surveys/2025/ecb-safe.html#results",
-    "href": "surveys/2025/ecb-safe.html#results",
-    "title": "ECB SAFE",
-    "section": "Results",
-    "text": "Results",
-    "crumbs": [
-      "2025",
-      "ECB SAFE"
-    ]
-  },
-  {
-    "objectID": "surveys/2025/ess-cronos.html",
-    "href": "surveys/2025/ess-cronos.html",
-    "title": "ESS CRONOS-3",
-    "section": "",
-    "text": "WhoEuropean Social Survey (CRONOS-3 panel), analysed by Bielefeld\nUniversity for the Infra4NextGen project\nWhenOctober 2024 to May 2025, five waves; AI use asked in wave 5\nWhereAustria, Belgium, Czechia, Finland, France, Hungary, Poland, Portugal,\nSlovenia (plus Iceland and the UK)\nSampleIndividualsN ≈ 12,000Panellists recruited from ESS rounds 10 and 11, answering online or on\npaper; results weighted (post-stratification)\nAI useAny purpose\nQuestionHow often respondents use AI applications to create or adapt text, from\nnever to several times a day; those who said they do not know how to\ninstruct AI to write or adapt texts were not asked and count as never\nDemographicsIndividualsage, education, employment, country\nAdoptionIndividuals: 17% (Hungary) to 31% (Austria, Slovenia) use AI for text\ncreation at least several times a month\n\nMain aim and topics ↓See the results ↓",
-    "crumbs": [
-      "2025",
-      "ESS CRONOS-3"
-    ]
-  },
-  {
-    "objectID": "surveys/2025/ess-cronos.html#about",
-    "href": "surveys/2025/ess-cronos.html#about",
-    "title": "ESS CRONOS-3",
-    "section": "About the survey",
-    "text": "About the survey\nMain aim. To give a first cross-national picture of Europeans’ AI skills, their\nuse of AI and their views on AI and technological change.\nAlso covers. Self-assessed digital and AI skills, which uses of AI employers should\nbe allowed, comfort with AI at work, whether AI puts jobs at risk, and\nexpected changes in society from new technology.",
-    "crumbs": [
-      "2025",
-      "ESS CRONOS-3"
-    ]
-  },
-  {
-    "objectID": "surveys/2025/ess-cronos.html#results",
-    "href": "surveys/2025/ess-cronos.html#results",
-    "title": "ESS CRONOS-3",
-    "section": "Results",
-    "text": "Results",
-    "crumbs": [
-      "2025",
-      "ESS CRONOS-3"
-    ]
-  },
-  {
-    "objectID": "surveys/2025/eurostat-ict-individuals.html",
-    "href": "surveys/2025/eurostat-ict-individuals.html",
-    "title": "Eurostat Individuals",
-    "section": "",
-    "text": "WhoEurostat\nWhen2025\nWhereEU-27\nSampleIndividualsPeople aged 16 to 74\nAI useAt workPrivate life\nQuestion“Have you used any generative AI tools (e.g. ChatGPT, Copilot, Gemini,\nLLaMA, Midjourney, DALL-E) to create content like text, images,\nprogramming code, or videos in the last 3 months?” Then: “What was the\npurpose of using generative AI tools in the last 3 months?” For private\npurposes / For professional (work) purposes / For formal education\n(several answers possible)\nDemographicsIndividualsage, sex, education, employment status, occupation, degree of urbanisation, country of birth and citizenship, country\nAdoptionIndividuals: 32.7%\n\nMain aim and topics ↓See the results ↓",
-    "crumbs": [
-      "2025",
-      "Eurostat Individuals"
-    ]
-  },
-  {
-    "objectID": "surveys/2025/eurostat-ict-individuals.html#about",
-    "href": "surveys/2025/eurostat-ict-individuals.html#about",
-    "title": "Eurostat Individuals",
-    "section": "About the survey",
-    "text": "About the survey\nMain aim. To produce official, comparable statistics on how people use the\ninternet and digital technologies. Questions on generative AI were asked\nfor the first time in 2025.\nAlso covers. Digital skills, online learning, online job search, privacy and data\nprotection, misinformation, e-government and e-commerce.",
-    "crumbs": [
-      "2025",
-      "Eurostat Individuals"
-    ]
-  },
-  {
-    "objectID": "surveys/2025/eurostat-ict-individuals.html#results",
-    "href": "surveys/2025/eurostat-ict-individuals.html#results",
-    "title": "Eurostat Individuals",
-    "section": "Results",
-    "text": "Results",
-    "crumbs": [
-      "2025",
-      "Eurostat Individuals"
-    ]
-  },
-  {
-    "objectID": "surveys/2025/osh-pulse.html",
-    "href": "surveys/2025/osh-pulse.html",
-    "title": "EU-OSHA OSH Pulse",
-    "section": "",
-    "text": "WhoEU-OSHA\nWhen2025\nWhereEU-27 (plus Iceland, Norway, Switzerland)\nSampleWorkersN = 25,688People in employment aged 16+ in the EU\nAI useAt work: main job\nQuestion“Do you use any of the following digital technologies for your main job?\n[…] Software or tools powered by artificial intelligence”\nDemographicsWorkersage, sex, education, occupation, contract type, sector, supervisory role, platform work, countryFirmsworkplace size (reported by worker)\nAdoptionWorkers: 18% (employed, aged 16+)\n\nMain aim and topics ↓See the results ↓",
-    "crumbs": [
-      "2025",
-      "EU-OSHA OSH Pulse"
-    ]
-  },
-  {
-    "objectID": "surveys/2025/osh-pulse.html#about",
-    "href": "surveys/2025/osh-pulse.html#about",
-    "title": "EU-OSHA OSH Pulse",
-    "section": "About the survey",
-    "text": "About the survey\nMain aim. To take a quick reading of workers’ safety and health, this time with a\nfocus on climate change and digitalisation. AI appears among the digital\ntechnologies workers use in their main job.\nAlso covers. Effects of digital technologies on workload, pace, autonomy and skill\nuse; algorithmic management and monitoring; psychosocial risks, health\noutcomes, climate and heat at work, and job insecurity.",
-    "crumbs": [
-      "2025",
-      "EU-OSHA OSH Pulse"
-    ]
-  },
-  {
-    "objectID": "surveys/2025/osh-pulse.html#results",
-    "href": "surveys/2025/osh-pulse.html#results",
-    "title": "EU-OSHA OSH Pulse",
-    "section": "Results",
-    "text": "Results",
-    "crumbs": [
-      "2025",
-      "EU-OSHA OSH Pulse"
-    ]
-  },
-  {
-    "objectID": "surveys/2026/ai-in-companies-eb.html",
-    "href": "surveys/2026/ai-in-companies-eb.html",
-    "title": "AI in Companies EB",
-    "section": "",
-    "text": "WhoEuropean Commission (DG EMPL)\nWhen2026\nWhereEU-27\nSampleFirmsN = 12,826SMEs and mid-caps (1 to 749 employees)\nAI useFirm\nQuestionDoes the company use AI or algorithmic management in the workplace\n(asked as one item, so the two cannot be separated), and what drives or\nholds back adoption?\nDemographicsFirmssize class (1-9 to 250-749), sector, turnover, country, in-house or external supplier, supplier location (EU or not)\nAdoptionFirms: 42%\n\nMain aim and topics ↓See the results ↓",
-    "crumbs": [
-      "2026",
-      "AI in Companies EB"
-    ]
-  },
-  {
-    "objectID": "surveys/2026/ai-in-companies-eb.html#about",
-    "href": "surveys/2026/ai-in-companies-eb.html#about",
-    "title": "AI in Companies EB",
-    "section": "About the survey",
-    "text": "About the survey\nMain aim. To identify what drives and what hinders the adoption of AI and\nalgorithmic management in smaller companies, with a focus on workplace\nissues.\nAlso covers. Workforce uses (recruitment, HR decisions, performance monitoring,\nscheduling, health and safety, training), human oversight, expected\neffects on job quality (job satisfaction, safety, privacy, workload),\nemployees’ reactions as seen by employers, motivations such as labour\nshortages, and barriers.",
-    "crumbs": [
-      "2026",
-      "AI in Companies EB"
-    ]
-  },
-  {
-    "objectID": "surveys/2026/ai-in-companies-eb.html#results",
-    "href": "surveys/2026/ai-in-companies-eb.html#results",
-    "title": "AI in Companies EB",
-    "section": "Results",
-    "text": "Results",
-    "crumbs": [
-      "2026",
-      "AI in Companies EB"
-    ]
-  },
-  {
-    "objectID": "surveys/2026/digital-decade.html",
-    "href": "surveys/2026/digital-decade.html",
-    "title": "Digital Decade EB",
-    "section": "",
-    "text": "WhoEuropean Commission (DG CNECT)\nWhen2026\nWhereEU-27\nSampleIndividualsN = 26,494People aged 15+\nAI useAt workPrivate life\nQuestion“How often do you use generative AI tools? In your personal life / In\nyour work, or your studies”\nDemographicsIndividualsage, sex, age at end of education, occupation (socio-professional category), difficulty paying bills, country\nAdoptionIndividuals: 61%\n\nMain aim and topics ↓See the results ↓",
-    "crumbs": [
-      "2026",
-      "Digital Decade EB"
-    ]
-  },
-  {
-    "objectID": "surveys/2026/digital-decade.html#about",
-    "href": "surveys/2026/digital-decade.html#about",
-    "title": "Digital Decade EB",
-    "section": "About the survey",
-    "text": "About the survey\nMain aim. To track citizens’ views on the digital transformation and the EU’s\nDigital Decade priorities. The 2026 edition asked for the first time how\noften people use generative AI tools.\nAlso covers. Obstacles to using generative AI (incl. lack of training or skills and\nfear of job losses), AI regulation, digital rights, digital public\nservices, disinformation and EU digital policy priorities.",
-    "crumbs": [
-      "2026",
-      "Digital Decade EB"
-    ]
-  },
-  {
-    "objectID": "surveys/2026/digital-decade.html#results",
-    "href": "surveys/2026/digital-decade.html#results",
-    "title": "Digital Decade EB",
-    "section": "Results",
-    "text": "Results\n\nThe figures are from the report, p. 37.",
-    "crumbs": [
-      "2026",
-      "Digital Decade EB"
+      "OECD AI Survey"
     ]
   },
   {
@@ -1032,36 +99,1002 @@
     ]
   },
   {
-    "objectID": "surveys/2026/oecd-ai-survey.html",
-    "href": "surveys/2026/oecd-ai-survey.html",
-    "title": "OECD AI Survey",
+    "objectID": "surveys/2026/digital-decade.html",
+    "href": "surveys/2026/digital-decade.html",
+    "title": "Digital Decade EB",
     "section": "",
-    "text": "WhoOECD\nWhen2026\nWhereAustria, Belgium, Germany, Ireland, Italy, Luxembourg, Poland, Spain\n(plus Australia, Israel, Switzerland, UK, US and Japan)\nSampleWorkersN = 22,000+FirmsN = 8,000+Two separate surveys: workers aged 18 to 65, and employers (not in\nBelgium and Poland)\nAI useAt workFirm\nQuestionEmployers: “What role did AI play in these headcount\nreductions?”Workers: “How worried are you about losing your job as a\nresult of AI in the next year?”\nDemographicsWorkersage, sex, education, AI use, countryFirmssize, industry, AI adoption, country\nAdoptionNot reported in the policy brief\n\nMain aim and topics ↓See the results ↓",
+    "text": "WhoEuropean Commission (DG CNECT)\nWhen2026\nWhereEU-27\nSampleIndividualsN = 26,494People aged 15+\nAI useAt workPrivate life\nQuestion“How often do you use generative AI tools? In your personal life / In\nyour work, or your studies”\nDemographicsIndividualsage, sex, age at end of education, occupation (socio-professional category), difficulty paying bills, country\nAdoptionIndividuals: 61%\n\nMain aim and topics ↓See the results ↓",
     "crumbs": [
       "2026",
-      "OECD AI Survey"
+      "Digital Decade EB"
     ]
   },
   {
-    "objectID": "surveys/2026/oecd-ai-survey.html#about",
-    "href": "surveys/2026/oecd-ai-survey.html#about",
-    "title": "OECD AI Survey",
+    "objectID": "surveys/2026/digital-decade.html#about",
+    "href": "surveys/2026/digital-decade.html#about",
+    "title": "Digital Decade EB",
     "section": "About the survey",
-    "text": "About the survey\nMain aim. To give comparable data across countries on how employers and workers\nuse AI and how it changes work, hiring and skill needs.\nAlso covers. Headcount changes and the role of AI in them, who is most affected,\nexpected headcount effects, worry about job loss, intensity of AI use,\nskill needs and training.",
+    "text": "About the survey\nMain aim. To track citizens’ views on the digital transformation and the EU’s\nDigital Decade priorities. The 2026 edition asked for the first time how\noften people use generative AI tools.\nAlso covers. Obstacles to using generative AI (incl. lack of training or skills and\nfear of job losses), AI regulation, digital rights, digital public\nservices, disinformation and EU digital policy priorities.",
     "crumbs": [
       "2026",
-      "OECD AI Survey"
+      "Digital Decade EB"
     ]
   },
   {
-    "objectID": "surveys/2026/oecd-ai-survey.html#results",
-    "href": "surveys/2026/oecd-ai-survey.html#results",
-    "title": "OECD AI Survey",
+    "objectID": "surveys/2026/digital-decade.html#results",
+    "href": "surveys/2026/digital-decade.html#results",
+    "title": "Digital Decade EB",
+    "section": "Results",
+    "text": "Results\n\nThe figures are from the report, p. 37.",
+    "crumbs": [
+      "2026",
+      "Digital Decade EB"
+    ]
+  },
+  {
+    "objectID": "surveys/2026/ai-in-companies-eb.html",
+    "href": "surveys/2026/ai-in-companies-eb.html",
+    "title": "AI in Companies EB",
+    "section": "",
+    "text": "WhoEuropean Commission (DG EMPL)\nWhen2026\nWhereEU-27\nSampleFirmsN = 12,826SMEs and mid-caps (1 to 749 employees)\nAI useFirm\nQuestionDoes the company use AI or algorithmic management in the workplace\n(asked as one item, so the two cannot be separated), and what drives or\nholds back adoption?\nDemographicsFirmssize class (1-9 to 250-749), sector, turnover, country, in-house or external supplier, supplier location (EU or not)\nAdoptionFirms: 42%\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "2026",
+      "AI in Companies EB"
+    ]
+  },
+  {
+    "objectID": "surveys/2026/ai-in-companies-eb.html#about",
+    "href": "surveys/2026/ai-in-companies-eb.html#about",
+    "title": "AI in Companies EB",
+    "section": "About the survey",
+    "text": "About the survey\nMain aim. To identify what drives and what hinders the adoption of AI and\nalgorithmic management in smaller companies, with a focus on workplace\nissues.\nAlso covers. Workforce uses (recruitment, HR decisions, performance monitoring,\nscheduling, health and safety, training), human oversight, expected\neffects on job quality (job satisfaction, safety, privacy, workload),\nemployees’ reactions as seen by employers, motivations such as labour\nshortages, and barriers.",
+    "crumbs": [
+      "2026",
+      "AI in Companies EB"
+    ]
+  },
+  {
+    "objectID": "surveys/2026/ai-in-companies-eb.html#results",
+    "href": "surveys/2026/ai-in-companies-eb.html#results",
+    "title": "AI in Companies EB",
     "section": "Results",
     "text": "Results",
     "crumbs": [
       "2026",
-      "OECD AI Survey"
+      "AI in Companies EB"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/osh-pulse.html",
+    "href": "surveys/2025/osh-pulse.html",
+    "title": "EU-OSHA OSH Pulse",
+    "section": "",
+    "text": "WhoEU-OSHA\nWhen2025\nWhereEU-27 (plus Iceland, Norway, Switzerland)\nSampleWorkersN = 25,688People in employment aged 16+ in the EU\nAI useAt work: main job\nQuestion“Do you use any of the following digital technologies for your main job?\n[…] Software or tools powered by artificial intelligence”\nDemographicsWorkersage, sex, education, occupation, contract type, sector, supervisory role, platform work, countryFirmsworkplace size (reported by worker)\nAdoptionWorkers: 18% (employed, aged 16+)\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "2025",
+      "EU-OSHA OSH Pulse"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/osh-pulse.html#about",
+    "href": "surveys/2025/osh-pulse.html#about",
+    "title": "EU-OSHA OSH Pulse",
+    "section": "About the survey",
+    "text": "About the survey\nMain aim. To take a quick reading of workers’ safety and health, this time with a\nfocus on climate change and digitalisation. AI appears among the digital\ntechnologies workers use in their main job.\nAlso covers. Effects of digital technologies on workload, pace, autonomy and skill\nuse; algorithmic management and monitoring; psychosocial risks, health\noutcomes, climate and heat at work, and job insecurity.",
+    "crumbs": [
+      "2025",
+      "EU-OSHA OSH Pulse"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/osh-pulse.html#results",
+    "href": "surveys/2025/osh-pulse.html#results",
+    "title": "EU-OSHA OSH Pulse",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "2025",
+      "EU-OSHA OSH Pulse"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/eurostat-ict-individuals.html",
+    "href": "surveys/2025/eurostat-ict-individuals.html",
+    "title": "Eurostat Individuals",
+    "section": "",
+    "text": "WhoEurostat\nWhen2025\nWhereEU-27\nSampleIndividualsPeople aged 16 to 74\nAI useAt workPrivate life\nQuestion“Have you used any generative AI tools (e.g. ChatGPT, Copilot, Gemini,\nLLaMA, Midjourney, DALL-E) to create content like text, images,\nprogramming code, or videos in the last 3 months?” Then: “What was the\npurpose of using generative AI tools in the last 3 months?” For private\npurposes / For professional (work) purposes / For formal education\n(several answers possible)\nDemographicsIndividualsage, sex, education, employment status, occupation, degree of urbanisation, country of birth and citizenship, country\nAdoptionIndividuals: 32.7%\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "2025",
+      "Eurostat Individuals"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/eurostat-ict-individuals.html#about",
+    "href": "surveys/2025/eurostat-ict-individuals.html#about",
+    "title": "Eurostat Individuals",
+    "section": "About the survey",
+    "text": "About the survey\nMain aim. To produce official, comparable statistics on how people use the\ninternet and digital technologies. Questions on generative AI were asked\nfor the first time in 2025.\nAlso covers. Digital skills, online learning, online job search, privacy and data\nprotection, misinformation, e-government and e-commerce.",
+    "crumbs": [
+      "2025",
+      "Eurostat Individuals"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/eurostat-ict-individuals.html#results",
+    "href": "surveys/2025/eurostat-ict-individuals.html#results",
+    "title": "Eurostat Individuals",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "2025",
+      "Eurostat Individuals"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/ess-cronos.html",
+    "href": "surveys/2025/ess-cronos.html",
+    "title": "ESS CRONOS-3",
+    "section": "",
+    "text": "WhoEuropean Social Survey (CRONOS-3 panel), analysed by Bielefeld\nUniversity for the Infra4NextGen project\nWhenOctober 2024 to May 2025, five waves; AI use asked in wave 5\nWhereAustria, Belgium, Czechia, Finland, France, Hungary, Poland, Portugal,\nSlovenia (plus Iceland and the UK)\nSampleIndividualsN ≈ 12,000Panellists recruited from ESS rounds 10 and 11, answering online or on\npaper; results weighted (post-stratification)\nAI useAny purpose\nQuestionHow often respondents use AI applications to create or adapt text, from\nnever to several times a day; those who said they do not know how to\ninstruct AI to write or adapt texts were not asked and count as never\nDemographicsIndividualsage, education, employment, country\nAdoptionIndividuals: 17% (Hungary) to 31% (Austria, Slovenia) use AI for text\ncreation at least several times a month\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "2025",
+      "ESS CRONOS-3"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/ess-cronos.html#about",
+    "href": "surveys/2025/ess-cronos.html#about",
+    "title": "ESS CRONOS-3",
+    "section": "About the survey",
+    "text": "About the survey\nMain aim. To give a first cross-national picture of Europeans’ AI skills, their\nuse of AI and their views on AI and technological change.\nAlso covers. Self-assessed digital and AI skills, which uses of AI employers should\nbe allowed, comfort with AI at work, whether AI puts jobs at risk, and\nexpected changes in society from new technology.",
+    "crumbs": [
+      "2025",
+      "ESS CRONOS-3"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/ess-cronos.html#results",
+    "href": "surveys/2025/ess-cronos.html#results",
+    "title": "ESS CRONOS-3",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "2025",
+      "ESS CRONOS-3"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/ecb-safe.html",
+    "href": "surveys/2025/ecb-safe.html",
+    "title": "ECB SAFE",
+    "section": "",
+    "text": "WhoEuropean Central Bank\nWhenJune and December 2025\nWhere12 euro area countries\nSampleFirmsN = 5,067\nAI useFirm\nQuestion“How would you assess the use of AI technologies in your firm?” AI\ntechnologies cover predictive tools (e.g. text mining, voice and image\nrecognition, machine learning), generative tools (e.g. chatbots, text or\nimage generation) and robotic process automation, in one question\nDemographicsFirmssize, sector, country, firm age, turnover, exporter, ownership\nAdoptionFirms: 38% (moderate or significant use; 71% including very infrequent or pilot use)\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "2025",
+      "ECB SAFE"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/ecb-safe.html#about",
+    "href": "surveys/2025/ecb-safe.html#about",
+    "title": "ECB SAFE",
+    "section": "About the survey",
+    "text": "About the survey\nMain aim. To monitor the financing conditions of euro area firms for monetary\npolicy. AI questions were added to two rounds: in June 2025, whether\nfirms had invested in AI and what share of their investment went to it;\nin December 2025, how intensively they use AI, why, and what holds them\nback.\nAlso covers. Access to finance, investment, employment and wage expectations, labour\ncosts, availability of skilled staff, and firms’ expectations of how\nmuch their competitors invest in AI.",
+    "crumbs": [
+      "2025",
+      "ECB SAFE"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/ecb-safe.html#results",
+    "href": "surveys/2025/ecb-safe.html#results",
+    "title": "ECB SAFE",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "2025",
+      "ECB SAFE"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/bick-et-al.html",
+    "href": "surveys/2025/bick-et-al.html",
+    "title": "Bick et al.",
+    "section": "",
+    "text": "WhoBick, Blandin, Deming, Fuchs-Schündeln and Jessen (academic survey)\nWhen2025\nWhereGermany, France, Italy, Netherlands, Sweden (plus UK and US)\nSampleWorkersN = 34,499Employed, aged 18 to 67; about 5,000 per country\nAI useAt workPrivate lifeSeparate questions on use for the job and outside it, but only of people\nin work\nQuestion“Do you use Generative AI for your job?”\nDemographicsWorkersage, sex, education, income, occupation, sector, hours worked, countryFirmsestablishment size (reported by worker)\nAdoptionWorkers: 30% (employed, aged 18-67, mean of the five EU countries)\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "2025",
+      "Bick et al."
+    ]
+  },
+  {
+    "objectID": "surveys/2025/bick-et-al.html#about",
+    "href": "surveys/2025/bick-et-al.html#about",
+    "title": "Bick et al.",
+    "section": "About the survey",
+    "text": "About the survey\nMain aim. To measure generative AI use at work in a way that is comparable between\nthe United States and Europe, using the same questionnaire in every\ncountry, and to estimate the time workers save.\nAlso covers. Which tools are used, days and hours of use, time saved, tasks AI is\nused for, and reasons for not using it.",
+    "crumbs": [
+      "2025",
+      "Bick et al."
+    ]
+  },
+  {
+    "objectID": "surveys/2025/bick-et-al.html#results",
+    "href": "surveys/2025/bick-et-al.html#results",
+    "title": "Bick et al.",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "2025",
+      "Bick et al."
+    ]
+  },
+  {
+    "objectID": "surveys/2024/jrc-aim-work.html",
+    "href": "surveys/2024/jrc-aim-work.html",
+    "title": "JRC AIM-WORK",
+    "section": "",
+    "text": "WhoEuropean Commission (JRC and DG EMPL)\nWhen2024-25\nWhereEU-27\nSampleWorkersN = 70,316People aged 16 to 65\nAI useAt work: main paid job\nQuestion“In the last 12 months, did you use an AI-powered tool when performing\nyour main paid job?”\nDemographicsWorkersage, sex, education, occupation, contract type, working hours, earnings, migrant background, region, countryFirmsfirm size (reported by worker), sector, trade union presence\nAdoptionWorkers: 30% (workers aged 16-65)\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "2024",
+      "JRC AIM-WORK"
+    ]
+  },
+  {
+    "objectID": "surveys/2024/jrc-aim-work.html#about",
+    "href": "surveys/2024/jrc-aim-work.html#about",
+    "title": "JRC AIM-WORK",
+    "section": "About the survey",
+    "text": "About the survey\nMain aim. To measure how common AI tools, digital monitoring and algorithmic\nmanagement are in European workplaces, and how they relate to working\nconditions.\nAlso covers. Digital monitoring, algorithmic management, autonomy, working time and\ntelework, work with robots, platform work, worker voice, and whether AI\nmade tasks easier or harder.",
+    "crumbs": [
+      "2024",
+      "JRC AIM-WORK"
+    ]
+  },
+  {
+    "objectID": "surveys/2024/jrc-aim-work.html#results",
+    "href": "surveys/2024/jrc-aim-work.html#results",
+    "title": "JRC AIM-WORK",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "2024",
+      "JRC AIM-WORK"
+    ]
+  },
+  {
+    "objectID": "surveys/2024/eurostat-ict-enterprises.html",
+    "href": "surveys/2024/eurostat-ict-enterprises.html",
+    "title": "Eurostat Enterprises",
+    "section": "",
+    "text": "WhoEurostat\nWhen2024\nWhereEU-27\nSampleFirmsEnterprises with 10+ employees\nAI useFirm\nQuestionDoes the enterprise use any of a list of AI technologies (text mining,\nspeech recognition, language generation, image recognition, machine\nlearning, process automation, autonomous machines)?\nDemographicsFirmssector, size class (10-49, 50-249, 250+), country, turnover, region\nAdoptionFirms: 13.5%\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "2024",
+      "Eurostat Enterprises"
+    ]
+  },
+  {
+    "objectID": "surveys/2024/eurostat-ict-enterprises.html#about",
+    "href": "surveys/2024/eurostat-ict-enterprises.html#about",
+    "title": "Eurostat Enterprises",
+    "section": "About the survey",
+    "text": "About the survey\nMain aim. To produce official, comparable statistics on how businesses use digital\ntechnologies, for monitoring the EU’s Digital Decade targets. AI is one\nmodule among several.\nAlso covers. ICT specialists and hard-to-fill ICT vacancies, ICT training for staff,\nremote access and remote meetings, ICT security, e-commerce; AI in\nbusiness functions, checks of AI output for bias, and reasons for not\nusing AI.",
+    "crumbs": [
+      "2024",
+      "Eurostat Enterprises"
+    ]
+  },
+  {
+    "objectID": "surveys/2024/eurostat-ict-enterprises.html#results",
+    "href": "surveys/2024/eurostat-ict-enterprises.html#results",
+    "title": "Eurostat Enterprises",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "2024",
+      "Eurostat Enterprises"
+    ]
+  },
+  {
+    "objectID": "surveys/2024/esener.html",
+    "href": "surveys/2024/esener.html",
+    "title": "EU-OSHA ESENER",
+    "section": "",
+    "text": "WhoEU-OSHA\nWhen2024\nWhereEU-27 (plus Iceland, Norway, Switzerland)\nSampleFirmsN = 41,458Establishments with 5+ employees\nAI useFirm: establishment\nQuestion“Does your establishment use any of the following digital technologies\nfor work? […] Machines, systems or computers that use Artificial\nIntelligence to perform work tasks”\nDemographicsFirmssize, sector, establishment age, single or multi-site, remote or hybrid work, country\nAdoptionFirms: 7% (establishments with 5+ employees)\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "2024",
+      "EU-OSHA ESENER"
+    ]
+  },
+  {
+    "objectID": "surveys/2024/esener.html#about",
+    "href": "surveys/2024/esener.html#about",
+    "title": "EU-OSHA ESENER",
+    "section": "About the survey",
+    "text": "About the survey\nMain aim. To find out how European workplaces manage safety and health risks. AI\nis covered as one of several digital technologies that may create new\nrisks for workers.\nAlso covers. Algorithmic task allocation and digital monitoring of workers, perceived\nrisks of digitalisation (work intensity, fear of job loss, worker data),\npsychosocial risks, risk assessment, health and safety training, and\nworker participation.",
+    "crumbs": [
+      "2024",
+      "EU-OSHA ESENER"
+    ]
+  },
+  {
+    "objectID": "surveys/2024/esener.html#results",
+    "href": "surveys/2024/esener.html#results",
+    "title": "EU-OSHA ESENER",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "2024",
+      "EU-OSHA ESENER"
+    ]
+  },
+  {
+    "objectID": "surveys/2024/cedefop-ai-skills.html",
+    "href": "surveys/2024/cedefop-ai-skills.html",
+    "title": "Cedefop AI Skills",
+    "section": "",
+    "text": "WhoCedefop\nWhen2024\nWhere11 EU countries\nSampleWorkersN = 5,342Employees aged 16 to 64\nAI useAt work: respondent or colleagues\nQuestion“To the best of your knowledge, do you or your colleagues use any AI\ntools or systems at your workplace?”\nDemographicsWorkersage, sex, occupation, sector, contract type, pay, countryFirmsworkplace size (reported by worker), sector, worker representation\nAdoptionWorkplace: 28% say they or colleagues use AI at work\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "2024",
+      "Cedefop AI Skills"
+    ]
+  },
+  {
+    "objectID": "surveys/2024/cedefop-ai-skills.html#about",
+    "href": "surveys/2024/cedefop-ai-skills.html#about",
+    "title": "Cedefop AI Skills",
+    "section": "About the survey",
+    "text": "About the survey\nMain aim. To measure how AI is changing skill needs at work: who works with AI,\nwhich tasks it changes, and whether workers have the skills and training\nto keep up. It follows up Cedefop’s second European skills and jobs\nsurvey.\nAlso covers. AI skills and AI literacy, AI training in the last 12 months, task\nchange, job control, fear of job loss, productivity and time savings,\nalgorithmic management and social dialogue.",
+    "crumbs": [
+      "2024",
+      "Cedefop AI Skills"
+    ]
+  },
+  {
+    "objectID": "surveys/2024/cedefop-ai-skills.html#results",
+    "href": "surveys/2024/cedefop-ai-skills.html#results",
+    "title": "Cedefop AI Skills",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "2024",
+      "Cedefop AI Skills"
+    ]
+  },
+  {
+    "objectID": "additional-surveys.html",
+    "href": "additional-surveys.html",
+    "title": "Additional surveys",
+    "section": "",
+    "text": "Several other surveys conducted by private companies collected data on the use of AI in more than one EU country. Most use online panels and loose definitions of “using AI”, and publish little on method, so they are not plotted on the overview. Each card below opens the survey’s page, with its fact table and main results.\nAWS – 2026Unlocking Europe's AI Potential 202614 EU countriesSD Worx – 2026HR and Payroll Pulse 202613 EU countriesEY – 2025European AI Barometer 20258 EU countriesDeloitte – 2024Trust in generative AI: a European perspective9 EU countriesKPMG – 2025Trust, attitudes and use of artificial intelligence 202522 EU countriesPwC – 2026Global Workforce Hopes and Fears Survey 20269 EU countries",
+    "crumbs": [
+      "Additional surveys"
+    ]
+  },
+  {
+    "objectID": "additional/pwc.html",
+    "href": "additional/pwc.html",
+    "title": "PwC – 2026",
+    "section": "",
+    "text": "WhoPwC; country results published by PwC’s national offices\nWhenMay and June 2026\nWhere48 countries and regions; the full list is not published. National\nresults for Austria, Belgium, Denmark, Germany, Greece, Ireland,\nNetherlands, Romania and Sweden; Latvia is not reported separately\nSampleWorkersN = 49,364Workers in 29 sectors, weighted to each country’s working population by\ngender and age; national samples from 437 (Denmark) to 1,685 (Germany)\nAI useAt work\nQuestionWhether employees used AI at work in the past 12 months; exact wording\nnot published\nAdoptionWorkers: 64% used AI at work in the past 12 months (2026, all countries\nand regions); 51% (Ireland) to 60% (Austria) in the EU countries with\nnational releases\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "Additional surveys",
+      "PwC – 2026"
+    ]
+  },
+  {
+    "objectID": "additional/pwc.html#about",
+    "href": "additional/pwc.html#about",
+    "title": "PwC – 2026",
+    "section": "About the survey",
+    "text": "About the survey\nAlso covers. Daily use of generative AI, AI skills and training, job security, and\nintention to change employer.",
+    "crumbs": [
+      "Additional surveys",
+      "PwC – 2026"
+    ]
+  },
+  {
+    "objectID": "additional/pwc.html#results",
+    "href": "additional/pwc.html#results",
+    "title": "PwC – 2026",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "Additional surveys",
+      "PwC – 2026"
+    ]
+  },
+  {
+    "objectID": "additional/ey.html",
+    "href": "additional/ey.html",
+    "title": "EY – 2025",
+    "section": "",
+    "text": "WhoEY\nWhenMarch 2025\nWhereAustria, Belgium, Germany, Spain, France, Italy, Netherlands, Portugal\n(plus 1 Western European country outside the EU)\nSampleWorkersN = 4,942Managers and employees in 9 Western European countries\nAI useAny purpose\nQuestion“Have you ever been involved with Artificial Intelligence (for example\nChatGPT, Perplexity, Midjourney) or have you actively used it?”\nAdoptionWorkers: 78% have ever used or been involved with AI (2025)\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "Additional surveys",
+      "EY – 2025"
+    ]
+  },
+  {
+    "objectID": "additional/ey.html#about",
+    "href": "additional/ey.html#about",
+    "title": "EY – 2025",
+    "section": "About the survey",
+    "text": "About the survey\nAlso covers. Attitudes towards AI.",
+    "crumbs": [
+      "Additional surveys",
+      "EY – 2025"
+    ]
+  },
+  {
+    "objectID": "additional/ey.html#results",
+    "href": "additional/ey.html#results",
+    "title": "EY – 2025",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "Additional surveys",
+      "EY – 2025"
+    ]
+  },
+  {
+    "objectID": "additional/aws.html",
+    "href": "additional/aws.html",
+    "title": "AWS – 2026",
+    "section": "",
+    "text": "WhoAmazon Web Services, fieldwork by Strand Partners\nWhenPublished March 2026; fieldwork dates not stated\nWhereBelgium, Czechia, Denmark, Germany, Ireland, Greece, Spain, France,\nItaly, Netherlands, Poland, Portugal, Finland, Sweden (plus 3 European\ncountries outside the EU)\nSampleFirmsN = 17,000Business leaders in 17 European countries\nAI useFirm\nQuestionWhether the business has adopted AI; exact wording not published\nAdoptionFirms: 54% say they have adopted AI (2026)\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "Additional surveys",
+      "AWS – 2026"
+    ]
+  },
+  {
+    "objectID": "additional/aws.html#about",
+    "href": "additional/aws.html#about",
+    "title": "AWS – 2026",
+    "section": "About the survey",
+    "text": "About the survey\nAlso covers. Stage of AI adoption (basic, intermediate, advanced).",
+    "crumbs": [
+      "Additional surveys",
+      "AWS – 2026"
+    ]
+  },
+  {
+    "objectID": "additional/aws.html#results",
+    "href": "additional/aws.html#results",
+    "title": "AWS – 2026",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "Additional surveys",
+      "AWS – 2026"
+    ]
+  },
+  {
+    "objectID": "additional/deloitte.html",
+    "href": "additional/deloitte.html",
+    "title": "Deloitte – 2024",
+    "section": "",
+    "text": "WhoDeloitte\nWhen28 June to 12 August 2024\nWhereBelgium, Germany, Spain, France, Ireland, Italy, Netherlands, Poland,\nSweden (plus 2 European countries outside the EU)\nSampleIndividualsN = 30,252People aged 16 to 75 in 11 European countries\nAI useAt workPrivate life\nQuestion“Have you ever used any generative AI tools, or not?”\nAdoptionIndividuals: 44% have ever used generative AI (2024)\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "Additional surveys",
+      "Deloitte – 2024"
+    ]
+  },
+  {
+    "objectID": "additional/deloitte.html#about",
+    "href": "additional/deloitte.html#about",
+    "title": "Deloitte – 2024",
+    "section": "About the survey",
+    "text": "About the survey\nAlso covers. Awareness of generative AI, and trust in it.",
+    "crumbs": [
+      "Additional surveys",
+      "Deloitte – 2024"
+    ]
+  },
+  {
+    "objectID": "additional/deloitte.html#results",
+    "href": "additional/deloitte.html#results",
+    "title": "Deloitte – 2024",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "Additional surveys",
+      "Deloitte – 2024"
+    ]
+  },
+  {
+    "objectID": "additional/kpmg.html",
+    "href": "additional/kpmg.html",
+    "title": "KPMG – 2025",
+    "section": "",
+    "text": "WhoUniversity of Melbourne with KPMG\nWhenNovember 2024 to mid-January 2025\nWhereAustria, Belgium, Czechia, Denmark, Germany, Estonia, Greece, Spain,\nFinland, France, Hungary, Ireland, Italy, Lithuania, Latvia,\nNetherlands, Poland, Portugal, Romania, Sweden, Slovenia, Slovakia (plus\n25 countries outside the EU)\nSampleIndividualsN = 48,340People in 47 countries, about 1,000 per country, online panels\nAI useAt workPrivate life\nQuestion“In your personal life (work/studies), how often do you intentionally\nuse AI tools, including generative AI tools?” Regular or semi-regular\nuse means at least every few months.\nAdoptionIndividuals: 43% (Netherlands) to 72% (Latvia) use AI at least every few\nmonths; in the Belgium snapshot, 59% of employees intentionally use AI\nat work\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "Additional surveys",
+      "KPMG – 2025"
+    ]
+  },
+  {
+    "objectID": "additional/kpmg.html#about",
+    "href": "additional/kpmg.html#about",
+    "title": "KPMG – 2025",
+    "section": "About the survey",
+    "text": "About the survey\nAlso covers. Trust in AI and attitudes towards it.",
+    "crumbs": [
+      "Additional surveys",
+      "KPMG – 2025"
+    ]
+  },
+  {
+    "objectID": "additional/kpmg.html#results",
+    "href": "additional/kpmg.html#results",
+    "title": "KPMG – 2025",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "Additional surveys",
+      "KPMG – 2025"
+    ]
+  },
+  {
+    "objectID": "additional/sd-worx.html",
+    "href": "additional/sd-worx.html",
+    "title": "SD Worx – 2026",
+    "section": "",
+    "text": "WhoSD Worx, fieldwork by iVOX\nWhen27 January to 20 February 2026\nWhereBelgium, Germany, Ireland, Spain, France, Croatia, Italy, Netherlands,\nPoland, Romania, Slovenia, Finland, Sweden (plus 3 European countries\noutside the EU)\nSampleWorkersN = 16,500FirmsN = 5,936Employees, and HR decision-makers, in 16 European countries\nAI useAt work\nQuestionWhether and how often employees use AI at work; exact wording not\npublished\nAdoptionWorkers: 29% use AI at work at least once a week (2026)\n\nSee the results ↓",
+    "crumbs": [
+      "Additional surveys",
+      "SD Worx – 2026"
+    ]
+  },
+  {
+    "objectID": "additional/sd-worx.html#results",
+    "href": "additional/sd-worx.html#results",
+    "title": "SD Worx – 2026",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "Additional surveys",
+      "SD Worx – 2026"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "GenAI Surveys in Europe",
+    "section": "",
+    "text": "GenAI Surveys in Europe\n  This repository (EU-AI) collects the surveys on generative artificial intelligence run in European countries.\n    To add a new survey, please make a request through  GitHub\nSurveys fielded in 2026 put the share using AI at:54 to 61% of people31 to 52% of workers42 to 67% of firmsThese ranges are wide, because each survey makes different choices when defining:artificial intelligence toolsadoption and intensitythe target population…\n\n  \n  See the trends ↓\n\n\n\n  Individuals\n  Workers\n  Firms\n\n\n\n  AI use by individuals\n  General population surveys ask whether people use AI for any purpose: at work, in their studies or in private life.\n\n2024\n2025\n2026\n\n0\n\n20\n\n40\n\n60\n\n80%\n\nEurostat Individuals, May 2025: 32.7% (EU-27)Eurostat 32.7%\nDigital Decade EB, February 2026: 61% (EU-27)Digital Decade 61%\nECFIN Consumer Survey, March 2026: 54% (18 EU Member States)ECFIN 54%\n\nEU-27\n\n10+ EU countries\n\n\n2024\n2025\n2026\n\n0\n\n20\n\n40\n\n60\n\n80%\n\nEurostat Individuals, May 2025: 32.7% (EU-27)Eurostat 32.7%\nDigital Decade EB, February 2026: 61% (EU-27)Digital Decade 61%\nECFIN Consumer Survey, March 2026: 54% (18 EU Member States)ECFIN 54%\n\nEU-27\n\n10+ EU countries\n\n\n2024\n2025\n2026\n\n0\n\n20\n\n40\n\n60\n\n80%\n\nEurostat Individuals, May 2025: 32.7% (EU-27)Eurostat 32.7%\nDigital Decade EB, February 2026: 61% (EU-27)Digital Decade 61%\nECFIN Consumer Survey, March 2026: 54% (18 EU Member States)ECFIN 54%\n\nEU-27\n\n10+ EU countries\n\n\n\n\n\n  AI use by workers\n  Worker surveys ask whether people use AI in their job. Results depend on who is covered and how AI is named.\n\n2024\n2025\n2026\n\n0\n\n10\n\n20\n\n30\n\n40\n\n50\n\n60%\n\n\n\nEurofound EWCS, April 2024: 12% (35 European countries)EWCS 12%\nECB CES, May 2024: 26% (11 euro area countries)26%\nJRC AIM-WORK, December 2024: 30% (EU-27)AIM-WORK 30%\nEU-OSHA OSH Pulse, April 2025: 18% (EU-27 (plus Iceland, Norway, Switzerland))OSH Pulse 18%\nBick et al., June 2025: 30% (Germany, France, Italy, Netherlands, Sweden (plus UK and US))30%\nECB CES, June 2025: 41% (11 euro area countries)41%\nBick et al., January 2026: 31.3% (Germany, France, Italy, Netherlands, Sweden (plus UK and US))Bick et al. 31.3%\nECFIN Consumer Survey, March 2026: 34.5% (18 EU Member States)ECFIN 34.5%\nECB CES, June 2026: 52% (11 euro area countries)CES 52%\n\nEU-27\n\n10+ EU countries\n\nUnder 10 countries\n\n\n2024\n2025\n2026\n\n0\n\n10\n\n20\n\n30\n\n40\n\n50\n\n60%\n\n\n\nEurofound EWCS, April 2024: 12% (35 European countries)EWCS 12%\nECB CES, May 2024: 26% (11 euro area countries)26%\nJRC AIM-WORK, December 2024: 30% (EU-27)AIM-WORK 30%\nEU-OSHA OSH Pulse, April 2025: 18% (EU-27 (plus Iceland, Norway, Switzerland))OSH Pulse 18%\nBick et al., June 2025: 30% (Germany, France, Italy, Netherlands, Sweden (plus UK and US))30%\nECB CES, June 2025: 41% (11 euro area countries)41%\nBick et al., January 2026: 31.3% (Germany, France, Italy, Netherlands, Sweden (plus UK and US))Bick et al. 31.3%\nECFIN Consumer Survey, March 2026: 34.5% (18 EU Member States)ECFIN 34.5%\nECB CES, June 2026: 52% (11 euro area countries)CES 52%\n\nEU-27\n\n10+ EU countries\n\nUnder 10 countries\n\n\n2024\n2025\n2026\n\n0\n\n10\n\n20\n\n30\n\n40\n\n50\n\n60%\n\n\n\nEurofound EWCS, April 2024: 12% (35 European countries)EWCS 12%\nECB CES, May 2024: 26% (11 euro area countries)26%\nJRC AIM-WORK, December 2024: 30% (EU-27)AIM-WORK 30%\nEU-OSHA OSH Pulse, April 2025: 18% (EU-27 (plus Iceland, Norway, Switzerland))OSH Pulse 18%\nBick et al., June 2025: 30% (Germany, France, Italy, Netherlands, Sweden (plus UK and US))30%\nECB CES, June 2025: 41% (11 euro area countries)41%\nBick et al., January 2026: 31.3% (Germany, France, Italy, Netherlands, Sweden (plus UK and US))Bick et al. 31.3%\nECFIN Consumer Survey, March 2026: 34.5% (18 EU Member States)ECFIN 34.5%\nECB CES, June 2026: 52% (11 euro area countries)CES 52%\n\nEU-27\n\n10+ EU countries\n\nUnder 10 countries\n\n\n\n\n\n  AI use by firms\n  Firm surveys ask whether the business uses AI. Results depend on firm size, weighting and what counts as use.\n\n2024\n2025\n2026\n\n0\n\n20\n\n40\n\n60\n\n80%\n\n\nEurostat Enterprises, February 2024: 13.5% (EU-27)13.5%\nEU-OSHA ESENER, July 2024: 7% (EU-27 (plus Iceland, Norway, Switzerland))ESENER 7%\nEurostat Enterprises, February 2025: 20% (EU-27)Eurostat 20%\nStart/Scaleup EB, March 2025: 14% (EU-27 (plus 11 non-EU countries))Eurobarometer 14%\nEIB Investment Survey, May 2025: 37% (EU-27 (plus a US sample))EIBIS 37%\nECB SAFE, December 2025: 38% (12 euro area countries)SAFE 38%\nAI in Companies EB, March 2026: 42% (EU-27)Eurobarometer 42%\nEIB Investment Survey, May 2026: 67% (EU-27 (plus a US sample))EIBIS 67%\n\nEU-27\n\n10+ EU countries\n\n\n2024\n2025\n2026\n\n0\n\n20\n\n40\n\n60\n\n80%\n\n\nEurostat Enterprises, February 2024: 13.5% (EU-27)13.5%\nEU-OSHA ESENER, July 2024: 7% (EU-27 (plus Iceland, Norway, Switzerland))ESENER 7%\nEurostat Enterprises, February 2025: 20% (EU-27)Eurostat 20%\nStart/Scaleup EB, March 2025: 14% (EU-27 (plus 11 non-EU countries))Eurobarometer 14%\nEIB Investment Survey, May 2025: 37% (EU-27 (plus a US sample))EIBIS 37%\nECB SAFE, December 2025: 38% (12 euro area countries)SAFE 38%\nAI in Companies EB, March 2026: 42% (EU-27)Eurobarometer 42%\nEIB Investment Survey, May 2026: 67% (EU-27 (plus a US sample))EIBIS 67%\n\nEU-27\n\n10+ EU countries\n\n\n2024\n2025\n2026\n\n0\n\n20\n\n40\n\n60\n\n80%\n\n\nEurostat Enterprises, February 2024: 13.5% (EU-27)13.5%\nEU-OSHA ESENER, July 2024: 7% (EU-27 (plus Iceland, Norway, Switzerland))ESENER 7%\nEurostat Enterprises, February 2025: 20% (EU-27)Eurostat 20%\nStart/Scaleup EB, March 2025: 14% (EU-27 (plus 11 non-EU countries))Eurobarometer 14%\nEIB Investment Survey, May 2025: 37% (EU-27 (plus a US sample))EIBIS 37%\nECB SAFE, December 2025: 38% (12 euro area countries)SAFE 38%\nAI in Companies EB, March 2026: 42% (EU-27)Eurobarometer 42%\nEIB Investment Survey, May 2026: 67% (EU-27 (plus a US sample))EIBIS 67%\n\nEU-27\n\n10+ EU countries",
+    "crumbs": [
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "surveys/2024/ecb-ces.html",
+    "href": "surveys/2024/ecb-ces.html",
+    "title": "ECB CES",
+    "section": "",
+    "text": "WhoEuropean Central Bank\nWhenMay 2024\nWhere11 euro area countries\nSampleWorkersWorkers responding to the Consumer Expectations Survey, an online panel\nAI useAt work\nQuestion“Do you personally use artificial intelligence (including a large\nlanguage model, such as ChatGPT or Gemini) in your work?”\nDemographicsWorkersage, sex, education, occupation, sector, training received, country\nAdoptionWorkers: 26% (employed, all ages)\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "2024",
+      "ECB CES"
+    ]
+  },
+  {
+    "objectID": "surveys/2024/ecb-ces.html#about",
+    "href": "surveys/2024/ecb-ces.html#about",
+    "title": "ECB CES",
+    "section": "About the survey",
+    "text": "About the survey\nMain aim. To monitor euro area households’ expectations and economic behaviour for\nmonetary policy. The May 2024 survey asked workers whether they use AI\nin their job and how they expect technology to affect their job.\nAlso covers. Expected effect of technological advances such as AI on their job and\nemployment prospects over the next five years; AI use and attitudes by\nsector and occupation.",
+    "crumbs": [
+      "2024",
+      "ECB CES"
+    ]
+  },
+  {
+    "objectID": "surveys/2024/ecb-ces.html#results",
+    "href": "surveys/2024/ecb-ces.html#results",
+    "title": "ECB CES",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "2024",
+      "ECB CES"
+    ]
+  },
+  {
+    "objectID": "surveys/2024/eurofound-ewcs.html",
+    "href": "surveys/2024/eurofound-ewcs.html",
+    "title": "Eurofound EWCS",
+    "section": "",
+    "text": "WhoEurofound\nWhen2024\nWhere35 European countries\nSampleWorkersN = 36,644\nAI useAt work\nQuestion“And do you use the following equipment in your work? […] Artificial\nIntelligence that simplifies complex mental tasks or makes\nrecommendations on how you should be working? (ChatGPT, LLAMA, DALL-E,\nMidjourney, Jasper)”\nDemographicsWorkersage, sex, education, occupation, contract type, working hours, earnings, migrant background, tenure, countryFirmsworkplace size (reported by worker), sector, employment change over 3 years, worker representation\nAdoptionWorkers: 12% (workers, all ages)\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "2024",
+      "Eurofound EWCS"
+    ]
+  },
+  {
+    "objectID": "surveys/2024/eurofound-ewcs.html#about",
+    "href": "surveys/2024/eurofound-ewcs.html#about",
+    "title": "Eurofound EWCS",
+    "section": "About the survey",
+    "text": "About the survey\nMain aim. To monitor working conditions and job quality across Europe. The AI\nquestion is one of many in a long questionnaire on tasks, autonomy, work\nintensity and health.\nAlso covers. The seven job-quality indices (physical and social environment, working\ntime, work intensity, skills and discretion, prospects, earnings),\nalgorithmic management, training, health and well-being, telework and\nwork-life balance.",
+    "crumbs": [
+      "2024",
+      "Eurofound EWCS"
+    ]
+  },
+  {
+    "objectID": "surveys/2024/eurofound-ewcs.html#results",
+    "href": "surveys/2024/eurofound-ewcs.html#results",
+    "title": "Eurofound EWCS",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "2024",
+      "Eurofound EWCS"
+    ]
+  },
+  {
+    "objectID": "surveys/2024/future-of-work-eb.html",
+    "href": "surveys/2024/future-of-work-eb.html",
+    "title": "Future of Work EB",
+    "section": "",
+    "text": "WhoEuropean Commission (DG EMPL)\nWhen2024\nWhereEU-27\nSampleIndividualsN = 26,415People aged 15+\nAI useFirmNo question on the respondent’s own AI use; asks about the employer’s\nuse of digital technologies, including AI\nQuestion“How positively or negatively do you perceive the use of robots and\nArtificial Intelligence in the workplace?”\nDemographicsIndividualsage, sex, age at end of education, occupation (socio-professional category), employment status, sector, difficulty paying bills, countryFirmsworkplace size (reported by respondent)\nAdoptionNo adoption question\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "2024",
+      "Future of Work EB"
+    ]
+  },
+  {
+    "objectID": "surveys/2024/future-of-work-eb.html#about",
+    "href": "surveys/2024/future-of-work-eb.html#about",
+    "title": "Future of Work EB",
+    "section": "About the survey",
+    "text": "About the survey\nMain aim. To gauge public attitudes towards AI and digital technology in the\nworkplace, including support for rules on how employers use them. It\nmeasures opinions rather than use.\nAlso covers. Algorithmic management (hiring, task allocation, monitoring, performance\nevaluation, dismissal), transparency and access to one’s data,\nemployer-provided tools and training for AI, digital skills, job\nsecurity and work pace.",
+    "crumbs": [
+      "2024",
+      "Future of Work EB"
+    ]
+  },
+  {
+    "objectID": "surveys/2024/future-of-work-eb.html#results",
+    "href": "surveys/2024/future-of-work-eb.html#results",
+    "title": "Future of Work EB",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "2024",
+      "Future of Work EB"
+    ]
+  },
+  {
+    "objectID": "surveys/2024/oecd-sme-genai.html",
+    "href": "surveys/2024/oecd-sme-genai.html",
+    "title": "OECD SME Survey",
+    "section": "",
+    "text": "WhoOECD, fieldwork by Ipsos\nWhen2024\nWhere7 OECD countries: Austria, Germany and Ireland in the EU; also Canada,\nJapan, Korea and the United Kingdom\nSampleFirmsN = 5,232SMEs with 1 to 249 employees\nAI useFirm: any staff use\nQuestion“Does anyone in your company, and please include yourself, ever use\ngenerative AI for work?”\nDemographicsFirmssize class (1, 2-9, 10-49, 50-249), sector, firm age, country, owner’s gender (one-person firms only)\nAdoption31% of SMEs across the 7 countries\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "2024",
+      "OECD SME Survey"
+    ]
+  },
+  {
+    "objectID": "surveys/2024/oecd-sme-genai.html#about",
+    "href": "surveys/2024/oecd-sme-genai.html#about",
+    "title": "OECD SME Survey",
+    "section": "About the survey",
+    "text": "About the survey\nMain aim. To find out how small and medium-sized enterprises use generative AI to\ndeal with skill and labour shortages, and how it changes the skills they\nneed.\nAlso covers. Labour and skill shortages, workload, employment effects and staff\nneeds, which skills AI replaces or complements, productivity, AI\ntraining for employees, internal guidelines on use, and barriers to\nadoption.",
+    "crumbs": [
+      "2024",
+      "OECD SME Survey"
+    ]
+  },
+  {
+    "objectID": "surveys/2024/oecd-sme-genai.html#results",
+    "href": "surveys/2024/oecd-sme-genai.html#results",
+    "title": "OECD SME Survey",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "2024",
+      "OECD SME Survey"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/ecb-ces.html",
+    "href": "surveys/2025/ecb-ces.html",
+    "title": "ECB CES",
+    "section": "",
+    "text": "WhoEuropean Central Bank\nWhen2025\nWhere11 euro area countries\nSampleWorkersN ≈ 20,000 per monthConsumer Expectations Survey\nAI useAt work\nQuestionWhether they personally use AI in their work\nDemographicsWorkersage, sex, education, occupation, sector, contracted hours, household income, tenure, countryFirmscompany size (reported by worker)\nAdoptionWorkers: 41% (employed, all ages)\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "2025",
+      "ECB CES"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/ecb-ces.html#about",
+    "href": "surveys/2025/ecb-ces.html#about",
+    "title": "ECB CES",
+    "section": "About the survey",
+    "text": "About the survey\nMain aim. To monitor euro area households’ expectations and economic behaviour for\nmonetary policy. The AI question asks workers whether they use AI in\ntheir job.\nAlso covers. Expected effect of technological advances such as AI on their job and\nemployment prospects. The survey also covers job training, job\nsatisfaction, job search and reservation wages, and expectations about\ninflation, income and consumption.",
+    "crumbs": [
+      "2025",
+      "ECB CES"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/ecb-ces.html#results",
+    "href": "surveys/2025/ecb-ces.html#results",
+    "title": "ECB CES",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "2025",
+      "ECB CES"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/eib-eibis.html",
+    "href": "surveys/2025/eib-eibis.html",
+    "title": "EIB Investment Survey",
+    "section": "",
+    "text": "WhoEuropean Investment Bank\nWhen2025\nWhereEU-27 (plus a US sample)\nSampleFirmsN = 11,990\nAI useFirm\nQuestionTwo questions combined: whether the firm has implemented “Big data\nanalytics and artificial intelligence”, and “I would like to ask about\nyour company’s systematic use of generative AI tools to improve\nprocesses. […] Does your company invest in these kinds of tools in any\nof the following areas?”\nDemographicsFirmssize, sector, country, turnover, employment, wage bill, exporter or importer, female ownership and management\nAdoptionFirms: 37% (EIB measure of firms using generative AI, built from a big data and AI\nquestion and a generative AI investment question; weighted by value\nadded. Not comparable with the 2026 wave)\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "2025",
+      "EIB Investment Survey"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/eib-eibis.html#about",
+    "href": "surveys/2025/eib-eibis.html#about",
+    "title": "EIB Investment Survey",
+    "section": "About the survey",
+    "text": "About the survey\nMain aim. To track firms’ investment activity, financing needs and obstacles to\ninvestment across the EU. Generative AI was added as part of the section\non digital technologies.\nAlso covers. Investment by asset type (including training of employees), obstacles to\ninvestment such as a shortage of staff with the right skills, access to\nfinance, innovation and digitalisation, climate investment and trade.",
+    "crumbs": [
+      "2025",
+      "EIB Investment Survey"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/eib-eibis.html#results",
+    "href": "surveys/2025/eib-eibis.html#results",
+    "title": "EIB Investment Survey",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "2025",
+      "EIB Investment Survey"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/eurostat-ict-enterprises.html",
+    "href": "surveys/2025/eurostat-ict-enterprises.html",
+    "title": "Eurostat Enterprises",
+    "section": "",
+    "text": "WhoEurostat\nWhen2025\nWhereEU-27\nSampleFirmsN = 157,000Enterprises with 10+ employees\nAI useFirm\nQuestionDoes the enterprise use any of eight AI technologies (text mining,\nspeech recognition, language generation, image generation, image\nrecognition, machine learning, process automation, autonomous machines)?\nDemographicsFirmssector, company size, country, turnover, region, type of AI technology\nAdoptionFirms: 20%\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "2025",
+      "Eurostat Enterprises"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/eurostat-ict-enterprises.html#about",
+    "href": "surveys/2025/eurostat-ict-enterprises.html#about",
+    "title": "Eurostat Enterprises",
+    "section": "About the survey",
+    "text": "About the survey\nMain aim. To produce official, comparable statistics on how businesses use digital\ntechnologies, for monitoring the EU’s Digital Decade targets. AI is one\nmodule among several.\nAlso covers. AI by business function and reasons for not using AI; cloud computing,\ndata analytics, business software, e-commerce and green ICT.",
+    "crumbs": [
+      "2025",
+      "Eurostat Enterprises"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/eurostat-ict-enterprises.html#results",
+    "href": "surveys/2025/eurostat-ict-enterprises.html#results",
+    "title": "Eurostat Enterprises",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "2025",
+      "Eurostat Enterprises"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/harmonized-cb.html",
+    "href": "surveys/2025/harmonized-cb.html",
+    "title": "Harmonized CB",
+    "section": "",
+    "text": "WhoDeutsche Bundesbank, Banca d’Italia and Banco de España, with a common\nquestionnaire\nWhenGermany: April-June 2024 and 2025; Italy: February-May 2024 and 2025;\nSpain: November 2024\nWhereGermany, Italy, Spain\nSampleFirmsBundesbank Online Panel - Firms (more than 7,000 firms in April-June\n2025), Banca d’Italia’s Survey of Industrial and Service Firms (INVIND)\nand Banco de España’s Business Activity Survey (EBAE, about 6,300 firms\nin November 2024). Harmonised results cover firms with 20+ employees in\nindustry (excluding construction) and non-financial private services,\nweighted by firm\nAI useFirm\nQuestionWhether the firm uses predictive and generative AI, and how intensively:\nintensive, limited or experimental use\nDemographicsFirmssize, sector, productivity (turnover per employee), use of cloud computing and robotics, country\nAdoptionFirms (20+ employees) using generative AI: Germany 58% and Italy 24% in\n2025, Spain 26% in November 2024; fewer than 4% use it intensively in\neach country\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "2025",
+      "Harmonized CB"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/harmonized-cb.html#about",
+    "href": "surveys/2025/harmonized-cb.html#about",
+    "title": "Harmonized CB",
+    "section": "About the survey",
+    "text": "About the survey\nMain aim. To measure AI adoption, with a focus on generative AI, in a way that is\ncomparable across Germany, Italy and Spain.\nAlso covers. Intensity of generative AI use, objectives for using AI, use of cloud\ncomputing and robotics, and (Italy and Spain only) expected effects of\nAI on employment.",
+    "crumbs": [
+      "2025",
+      "Harmonized CB"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/harmonized-cb.html#results",
+    "href": "surveys/2025/harmonized-cb.html#results",
+    "title": "Harmonized CB",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "2025",
+      "Harmonized CB"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/startups-scaleups-eb.html",
+    "href": "surveys/2025/startups-scaleups-eb.html",
+    "title": "Start/Scaleup EB",
+    "section": "",
+    "text": "WhoEuropean Commission (DG GROW)\nWhen2025\nWhereEU-27 (plus 11 non-EU countries)\nSampleFirmsN = 12,653SMEs with 1 to 249 employees in the EU\nAI useFirm\nQuestion“Which of the following advanced technologies, if any, has your\nenterprise adopted to date? […] Artificial intelligence, e.g. machine\nlearning, Large Language Models”\nDemographicsFirmssize class, sector, industrial ecosystem, startup or scaleup status, firm age, turnover, exporting, country\nAdoptionFirms: 14%\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "2025",
+      "Start/Scaleup EB"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/startups-scaleups-eb.html#about",
+    "href": "surveys/2025/startups-scaleups-eb.html#about",
+    "title": "Start/Scaleup EB",
+    "section": "About the survey",
+    "text": "About the survey\nMain aim. To understand the conditions for starting and scaling up a business in\nthe EU. AI adoption is one answer option in a question on advanced\ntechnologies firms may have taken up.\nAlso covers. Access to finance, access to skills and difficulty hiring or keeping\nskilled staff, past and planned growth in employment and turnover,\nbarriers to growth, innovation and single-market barriers.",
+    "crumbs": [
+      "2025",
+      "Start/Scaleup EB"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/startups-scaleups-eb.html#results",
+    "href": "surveys/2025/startups-scaleups-eb.html#results",
+    "title": "Start/Scaleup EB",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "2025",
+      "Start/Scaleup EB"
+    ]
+  },
+  {
+    "objectID": "surveys/2026/bick-et-al.html",
+    "href": "surveys/2026/bick-et-al.html",
+    "title": "Bick et al.",
+    "section": "",
+    "text": "WhoBick, Blandin, Deming, Fuchs-Schündeln and Jessen (academic survey)\nWhen2026\nWhereGermany, France, Italy, Netherlands, Sweden (plus UK and US)\nSampleWorkersN = 20,916Employed, aged 18 to 67; about 3,000 per country\nAI useAt workPrivate lifeSeparate questions on use for the job and outside it, but only of people\nin work\nQuestion“Do you use Generative AI for your job?”\nDemographicsWorkersage, sex, education, income, occupation, sector, hours worked, countryFirmsestablishment size (reported by worker)\nAdoptionWorkers: 31.3% (employed, aged 18-67, mean of the five EU countries)\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "2026",
+      "Bick et al."
+    ]
+  },
+  {
+    "objectID": "surveys/2026/bick-et-al.html#about",
+    "href": "surveys/2026/bick-et-al.html#about",
+    "title": "Bick et al.",
+    "section": "About the survey",
+    "text": "About the survey\nMain aim. To measure generative AI use at work in a way that is comparable between\nthe United States and Europe, using the same questionnaire in every\ncountry, and to see how adoption changed since the 2025 wave.\nAlso covers. Which tools are used, days and hours of use, time saved, tasks, reasons\nfor not using it, employer provision of AI tools and training, employer\nencouragement and management practices.",
+    "crumbs": [
+      "2026",
+      "Bick et al."
+    ]
+  },
+  {
+    "objectID": "surveys/2026/bick-et-al.html#results",
+    "href": "surveys/2026/bick-et-al.html#results",
+    "title": "Bick et al.",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "2026",
+      "Bick et al."
+    ]
+  },
+  {
+    "objectID": "surveys/2026/ecb-ces.html",
+    "href": "surveys/2026/ecb-ces.html",
+    "title": "ECB CES",
+    "section": "",
+    "text": "WhoEuropean Central Bank\nWhen2026\nWhere11 euro area countries\nSampleWorkersN ≈ 20,000 per monthConsumer Expectations Survey\nAI useAt work\nQuestion“Do you personally use artificial intelligence (AI) in your work\n(including tools such as ChatGPT, Claude, Gemini, etc.)?”\nDemographicsWorkersage, sex, education, occupation, sector, contracted hours, household income, tenure, countryFirmscompany size (reported by worker)\nAdoptionWorkers: 52% (employed, all ages)\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "2026",
+      "ECB CES"
+    ]
+  },
+  {
+    "objectID": "surveys/2026/ecb-ces.html#about",
+    "href": "surveys/2026/ecb-ces.html#about",
+    "title": "ECB CES",
+    "section": "About the survey",
+    "text": "About the survey\nMain aim. To monitor euro area households’ expectations and economic behaviour for\nmonetary policy. The AI questions ask workers whether they use AI in\ntheir job and how much time it saves them.\nAlso covers. Frequency of AI use, tasks, hours saved, effects on the amount and\nquality of work, barriers and incentives, expected AI use in the\nrespondent’s sector, expected effects of AI on jobs, household income\nand prices, and views on AI regulation. The survey also covers job\ntraining, job satisfaction, job search and reservation wages, and\nexpectations about inflation, income and consumption.",
+    "crumbs": [
+      "2026",
+      "ECB CES"
+    ]
+  },
+  {
+    "objectID": "surveys/2026/ecb-ces.html#results",
+    "href": "surveys/2026/ecb-ces.html#results",
+    "title": "ECB CES",
+    "section": "Results",
+    "text": "Results\n\n52% of euro area workers used AI in their work in 2026, up from 26% in 2024 and 41% in 2025.\nAmong euro area workers who use AI, June 2026: 56% say it increased the amount of work they complete and 47% the quality of their work.",
+    "crumbs": [
+      "2026",
+      "ECB CES"
+    ]
+  },
+  {
+    "objectID": "surveys/2026/eib-eibis.html",
+    "href": "surveys/2026/eib-eibis.html",
+    "title": "EIB Investment Survey",
+    "section": "",
+    "text": "WhoEuropean Investment Bank\nWhen2026\nWhereEU-27 (plus a US sample)\nSampleFirmsN = 12,083\nAI useFirm\nQuestion“I would like to ask about your company’s systematic use of generative\nAI tools to improve processes. […] Does your company use these kinds of\ntools in any of the following areas?”\nDemographicsFirmssize, sector, country, turnover, employment, wage bill, exporter or importer, female ownership and management\nAdoptionFirms: 67% (use of generative AI tools only. The 2025 figure combined a big data and\nAI question with a question on investing in generative AI tools, so the\ntwo waves are not comparable)\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "2026",
+      "EIB Investment Survey"
+    ]
+  },
+  {
+    "objectID": "surveys/2026/eib-eibis.html#about",
+    "href": "surveys/2026/eib-eibis.html#about",
+    "title": "EIB Investment Survey",
+    "section": "About the survey",
+    "text": "About the survey\nMain aim. To track firms’ investment activity, financing needs and obstacles to\ninvestment across the EU. The generative AI questions ask in which\nbusiness areas firms use these tools.\nAlso covers. Plans to adopt generative AI within 12 months, expected benefits and\nreasons for not using it (incl. lack of skilled staff); investment by\nasset type (including training of employees), obstacles to investment,\naccess to finance, innovation, climate investment and trade.",
+    "crumbs": [
+      "2026",
+      "EIB Investment Survey"
+    ]
+  },
+  {
+    "objectID": "surveys/2026/eib-eibis.html#results",
+    "href": "surveys/2026/eib-eibis.html#results",
+    "title": "EIB Investment Survey",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "2026",
+      "EIB Investment Survey"
+    ]
+  },
+  {
+    "objectID": "surveys/2026/oecd-global-ai.html",
+    "href": "surveys/2026/oecd-global-ai.html",
+    "title": "OECD Global AI",
+    "section": "",
+    "text": "WhoOECD Economics Department, with Google (co-funding) and Ipsos\n(fieldwork)\nWhenEnd of February to early July 2026\nWhere24 EU countries (all except Cyprus, Luxembourg and Malta), plus 38 other\ncountries, including nearly all OECD and G20 countries\nSampleIndividualsN = 71,652Adults aged 18 and over in 62 countries, about 1,000 per country (about\n2,000 in France, Germany, Italy and Poland); online in the EU countries,\nplus face-to-face interviews in Bulgaria\nAI useAt workPrivate life\nQuestion“Have you ever used generative AI tools like Gemini, ChatGPT, CoPilot,\nDeepSeek, etc.?” Then: “Do you use AI for any of the following\npurposes?” To help with your work / For personal use (not related to\nwork or employment), and how often for each\nDemographicsIndividualsage, gender, education, broad occupation, household income, household composition, urbanicity, migration background, access to digital tools, country\nAdoptionIndividuals: 60-75% use generative AI in most OECD countries, 19-41% use\nit for work and 6% use it daily for work (OECD average); country results\nonly as a chart in the paper\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "2026",
+      "OECD Global AI"
+    ]
+  },
+  {
+    "objectID": "surveys/2026/oecd-global-ai.html#about",
+    "href": "surveys/2026/oecd-global-ai.html#about",
+    "title": "OECD Global AI",
+    "section": "About the survey",
+    "text": "About the survey\nMain aim. To give harmonised measures across countries of generative AI use, how\nintensively it is used, the barriers to using it more, and sentiment\ntowards AI.\nAlso covers. Use for core or secondary tasks, new tasks done with AI, changes in job\nrequirements, views on the impact of AI now and in five years,\nexcitement or concern about AI, and barriers to more intensive use.",
+    "crumbs": [
+      "2026",
+      "OECD Global AI"
+    ]
+  },
+  {
+    "objectID": "surveys/2026/oecd-global-ai.html#results",
+    "href": "surveys/2026/oecd-global-ai.html#results",
+    "title": "OECD Global AI",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "2026",
+      "OECD Global AI"
     ]
   }
 ]

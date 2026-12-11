@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-11T18:05:47.580947</dc:date>
+    <dc:date>2026-12-11T18:30:12.183057</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -33,32 +33,32 @@ z
    <g id="line2d_1">
     <path d="M 6.829056 99.896727 
 L 281.170944 99.896727 
-" clip-path="url(#p1d7782804a)" style="fill: none; stroke: #eef2ff; stroke-width: 9; stroke-linecap: round"/>
+" clip-path="url(#p289175333d)" style="fill: none; stroke: #eef2ff; stroke-width: 9; stroke-linecap: round"/>
    </g>
    <g id="line2d_2">
     <path d="M 6.829056 137.642182 
 L 281.170944 137.642182 
-" clip-path="url(#p1d7782804a)" style="fill: none; stroke: #eef2ff; stroke-width: 9; stroke-linecap: round"/>
+" clip-path="url(#p289175333d)" style="fill: none; stroke: #eef2ff; stroke-width: 9; stroke-linecap: round"/>
    </g>
    <g id="line2d_3">
     <path d="M 6.829056 175.387636 
 L 281.170944 175.387636 
-" clip-path="url(#p1d7782804a)" style="fill: none; stroke: #eef2ff; stroke-width: 9; stroke-linecap: round"/>
+" clip-path="url(#p289175333d)" style="fill: none; stroke: #eef2ff; stroke-width: 9; stroke-linecap: round"/>
    </g>
    <g id="line2d_4">
     <path d="M 6.829056 99.896727 
 L 19.759104 99.896727 
-" clip-path="url(#p1d7782804a)" style="fill: none; stroke: #ffbe5c; stroke-width: 9; stroke-linecap: round"/>
+" clip-path="url(#p289175333d)" style="fill: none; stroke: #ffbe5c; stroke-width: 9; stroke-linecap: round"/>
    </g>
    <g id="line2d_5">
     <path d="M 6.829056 137.642182 
 L 25.380864 137.642182 
-" clip-path="url(#p1d7782804a)" style="fill: none; stroke: #0046ff; stroke-width: 9; stroke-linecap: round"/>
+" clip-path="url(#p289175333d)" style="fill: none; stroke: #0046ff; stroke-width: 9; stroke-linecap: round"/>
    </g>
    <g id="line2d_6">
     <path d="M 6.829056 175.387636 
 L 19.759104 175.387636 
-" clip-path="url(#p1d7782804a)" style="fill: none; stroke: #0046ff; stroke-width: 9; stroke-linecap: round"/>
+" clip-path="url(#p289175333d)" style="fill: none; stroke: #0046ff; stroke-width: 9; stroke-linecap: round"/>
    </g>
    <g id="text_1">
     <!-- Machines, systems or computers that use AI -->
@@ -1646,7 +1646,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p1d7782804a">
+  <clipPath id="p289175333d">
    <rect x="3.456" y="72.72" width="281.088" height="124.56"/>
   </clipPath>
  </defs>
