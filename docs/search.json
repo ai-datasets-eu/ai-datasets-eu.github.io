@@ -165,36 +165,69 @@
     ]
   },
   {
-    "objectID": "surveys/2025/eurostat-ict-individuals.html",
-    "href": "surveys/2025/eurostat-ict-individuals.html",
-    "title": "Eurostat Individuals",
+    "objectID": "surveys/2025/harmonized-cb.html",
+    "href": "surveys/2025/harmonized-cb.html",
+    "title": "Harmonized CB",
     "section": "",
-    "text": "WhoEurostat\nWhen2025\nWhereEU-27\nSampleIndividualsPeople aged 16 to 74\nAI useAt workPrivate life\nQuestion“Have you used any generative AI tools (e.g. ChatGPT, Copilot, Gemini,\nLLaMA, Midjourney, DALL-E) to create content like text, images,\nprogramming code, or videos in the last 3 months?” Then: “What was the\npurpose of using generative AI tools in the last 3 months?” For private\npurposes / For professional (work) purposes / For formal education\n(several answers possible)\nDemographicsIndividualsage, sex, education, employment status, occupation, degree of urbanisation, country of birth and citizenship, country\nAdoptionIndividuals: 32.7%\n\nMain aim and topics ↓See the results ↓",
+    "text": "WhoDeutsche Bundesbank, Banca d’Italia and Banco de España, with a common\nquestionnaire\nWhenGermany: April-June 2024 and 2025; Italy: February-May 2024 and 2025;\nSpain: November 2024\nWhereGermany, Italy, Spain\nSampleFirmsBundesbank Online Panel - Firms (more than 7,000 firms in April-June\n2025), Banca d’Italia’s Survey of Industrial and Service Firms (INVIND)\nand Banco de España’s Business Activity Survey (EBAE, about 6,300 firms\nin November 2024). Harmonised results cover firms with 20+ employees in\nindustry (excluding construction) and non-financial private services,\nweighted by firm\nAI useFirm\nQuestionWhether the firm uses predictive and generative AI, and how intensively:\nintensive, limited or experimental use\nDemographicsFirmssize, sector, productivity (turnover per employee), use of cloud computing and robotics, country\nAdoptionFirms (20+ employees) using generative AI: Germany 58% and Italy 24% in\n2025, Spain 26% in November 2024; fewer than 4% use it intensively in\neach country\n\nMain aim and topics ↓See the results ↓",
     "crumbs": [
       "2025",
-      "Eurostat Individuals"
+      "Harmonized CB"
     ]
   },
   {
-    "objectID": "surveys/2025/eurostat-ict-individuals.html#about",
-    "href": "surveys/2025/eurostat-ict-individuals.html#about",
-    "title": "Eurostat Individuals",
+    "objectID": "surveys/2025/harmonized-cb.html#about",
+    "href": "surveys/2025/harmonized-cb.html#about",
+    "title": "Harmonized CB",
     "section": "About the survey",
-    "text": "About the survey\nMain aim. To produce official, comparable statistics on how people use the\ninternet and digital technologies. Questions on generative AI were asked\nfor the first time in 2025.\nAlso covers. Digital skills, online learning, online job search, privacy and data\nprotection, misinformation, e-government and e-commerce.",
+    "text": "About the survey\nMain aim. To measure AI adoption, with a focus on generative AI, in a way that is\ncomparable across Germany, Italy and Spain.\nAlso covers. Intensity of generative AI use, objectives for using AI, use of cloud\ncomputing and robotics, and (Italy and Spain only) expected effects of\nAI on employment.",
     "crumbs": [
       "2025",
-      "Eurostat Individuals"
+      "Harmonized CB"
     ]
   },
   {
-    "objectID": "surveys/2025/eurostat-ict-individuals.html#results",
-    "href": "surveys/2025/eurostat-ict-individuals.html#results",
-    "title": "Eurostat Individuals",
+    "objectID": "surveys/2025/harmonized-cb.html#results",
+    "href": "surveys/2025/harmonized-cb.html#results",
+    "title": "Harmonized CB",
     "section": "Results",
     "text": "Results",
     "crumbs": [
       "2025",
-      "Eurostat Individuals"
+      "Harmonized CB"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/eurostat-ict-enterprises.html",
+    "href": "surveys/2025/eurostat-ict-enterprises.html",
+    "title": "Eurostat Enterprises",
+    "section": "",
+    "text": "WhoEurostat\nWhen2025\nWhereEU-27\nSampleFirmsN = 157,000Enterprises with 10+ employees\nAI useFirm\nQuestionDoes the enterprise use any of eight AI technologies (text mining,\nspeech recognition, language generation, image generation, image\nrecognition, machine learning, process automation, autonomous machines)?\nDemographicsFirmssector, company size, country, turnover, region, type of AI technology\nAdoptionFirms: 20%\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "2025",
+      "Eurostat Enterprises"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/eurostat-ict-enterprises.html#about",
+    "href": "surveys/2025/eurostat-ict-enterprises.html#about",
+    "title": "Eurostat Enterprises",
+    "section": "About the survey",
+    "text": "About the survey\nMain aim. To produce official, comparable statistics on how businesses use digital\ntechnologies, for monitoring the EU’s Digital Decade targets. AI is one\nmodule among several.\nAlso covers. AI by business function and reasons for not using AI; cloud computing,\ndata analytics, business software, e-commerce and green ICT.",
+    "crumbs": [
+      "2025",
+      "Eurostat Enterprises"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/eurostat-ict-enterprises.html#results",
+    "href": "surveys/2025/eurostat-ict-enterprises.html#results",
+    "title": "Eurostat Enterprises",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "2025",
+      "Eurostat Enterprises"
     ]
   },
   {
@@ -801,36 +834,69 @@
     ]
   },
   {
-    "objectID": "surveys/2025/eurostat-ict-enterprises.html",
-    "href": "surveys/2025/eurostat-ict-enterprises.html",
-    "title": "Eurostat Enterprises",
+    "objectID": "surveys/2025/ess-cronos.html",
+    "href": "surveys/2025/ess-cronos.html",
+    "title": "ESS CRONOS-3",
     "section": "",
-    "text": "WhoEurostat\nWhen2025\nWhereEU-27\nSampleFirmsN = 157,000Enterprises with 10+ employees\nAI useFirm\nQuestionDoes the enterprise use any of eight AI technologies (text mining,\nspeech recognition, language generation, image generation, image\nrecognition, machine learning, process automation, autonomous machines)?\nDemographicsFirmssector, company size, country, turnover, region, type of AI technology\nAdoptionFirms: 20%\n\nMain aim and topics ↓See the results ↓",
+    "text": "WhoEuropean Social Survey (CRONOS-3 panel), analysed by Bielefeld\nUniversity for the Infra4NextGen project\nWhenOctober 2024 to May 2025, five waves; AI use asked in wave 5\nWhereAustria, Belgium, Czechia, Finland, France, Hungary, Poland, Portugal,\nSlovenia (plus Iceland and the UK)\nSampleIndividualsN ≈ 12,000Panellists recruited from ESS rounds 10 and 11, answering online or on\npaper; results weighted (post-stratification)\nAI useAny purpose\nQuestionHow often respondents use AI applications to create or adapt text, from\nnever to several times a day; those who said they do not know how to\ninstruct AI to write or adapt texts were not asked and count as never\nDemographicsIndividualsage, education, employment, country\nAdoptionIndividuals: 17% (Hungary) to 31% (Austria, Slovenia) use AI for text\ncreation at least several times a month\n\nMain aim and topics ↓See the results ↓",
     "crumbs": [
       "2025",
-      "Eurostat Enterprises"
+      "ESS CRONOS-3"
     ]
   },
   {
-    "objectID": "surveys/2025/eurostat-ict-enterprises.html#about",
-    "href": "surveys/2025/eurostat-ict-enterprises.html#about",
-    "title": "Eurostat Enterprises",
+    "objectID": "surveys/2025/ess-cronos.html#about",
+    "href": "surveys/2025/ess-cronos.html#about",
+    "title": "ESS CRONOS-3",
     "section": "About the survey",
-    "text": "About the survey\nMain aim. To produce official, comparable statistics on how businesses use digital\ntechnologies, for monitoring the EU’s Digital Decade targets. AI is one\nmodule among several.\nAlso covers. AI by business function and reasons for not using AI; cloud computing,\ndata analytics, business software, e-commerce and green ICT.",
+    "text": "About the survey\nMain aim. To give a first cross-national picture of Europeans’ AI skills, their\nuse of AI and their views on AI and technological change.\nAlso covers. Self-assessed digital and AI skills, which uses of AI employers should\nbe allowed, comfort with AI at work, whether AI puts jobs at risk, and\nexpected changes in society from new technology.",
     "crumbs": [
       "2025",
-      "Eurostat Enterprises"
+      "ESS CRONOS-3"
     ]
   },
   {
-    "objectID": "surveys/2025/eurostat-ict-enterprises.html#results",
-    "href": "surveys/2025/eurostat-ict-enterprises.html#results",
-    "title": "Eurostat Enterprises",
+    "objectID": "surveys/2025/ess-cronos.html#results",
+    "href": "surveys/2025/ess-cronos.html#results",
+    "title": "ESS CRONOS-3",
     "section": "Results",
     "text": "Results",
     "crumbs": [
       "2025",
-      "Eurostat Enterprises"
+      "ESS CRONOS-3"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/eurostat-ict-individuals.html",
+    "href": "surveys/2025/eurostat-ict-individuals.html",
+    "title": "Eurostat Individuals",
+    "section": "",
+    "text": "WhoEurostat\nWhen2025\nWhereEU-27\nSampleIndividualsPeople aged 16 to 74\nAI useAt workPrivate life\nQuestion“Have you used any generative AI tools (e.g. ChatGPT, Copilot, Gemini,\nLLaMA, Midjourney, DALL-E) to create content like text, images,\nprogramming code, or videos in the last 3 months?” Then: “What was the\npurpose of using generative AI tools in the last 3 months?” For private\npurposes / For professional (work) purposes / For formal education\n(several answers possible)\nDemographicsIndividualsage, sex, education, employment status, occupation, degree of urbanisation, country of birth and citizenship, country\nAdoptionIndividuals: 32.7%\n\nMain aim and topics ↓See the results ↓",
+    "crumbs": [
+      "2025",
+      "Eurostat Individuals"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/eurostat-ict-individuals.html#about",
+    "href": "surveys/2025/eurostat-ict-individuals.html#about",
+    "title": "Eurostat Individuals",
+    "section": "About the survey",
+    "text": "About the survey\nMain aim. To produce official, comparable statistics on how people use the\ninternet and digital technologies. Questions on generative AI were asked\nfor the first time in 2025.\nAlso covers. Digital skills, online learning, online job search, privacy and data\nprotection, misinformation, e-government and e-commerce.",
+    "crumbs": [
+      "2025",
+      "Eurostat Individuals"
+    ]
+  },
+  {
+    "objectID": "surveys/2025/eurostat-ict-individuals.html#results",
+    "href": "surveys/2025/eurostat-ict-individuals.html#results",
+    "title": "Eurostat Individuals",
+    "section": "Results",
+    "text": "Results",
+    "crumbs": [
+      "2025",
+      "Eurostat Individuals"
     ]
   },
   {

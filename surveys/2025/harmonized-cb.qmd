@@ -1,0 +1,22 @@
+---
+title: "Harmonized CB"
+link: "https://cepr.org/voxeu/columns/embracing-ai-europe-new-evidence-harmonised-central-bank-business-surveys"
+link-text: "Bencivelli et al. (VoxEU, 9 January 2026): Embracing AI in Europe: New evidence from harmonised central bank business surveys"
+who: "Deutsche Bundesbank, Banca d'Italia and Banco de España, with a common questionnaire"
+when: "Germany: April-June 2024 and 2025; Italy: February-May 2024 and 2025; Spain: November 2024"
+where: "Germany, Italy, Spain"
+countries: [DE, IT, ES]
+asked: "Firms"
+sample: "Bundesbank Online Panel - Firms (more than 7,000 firms in April-June 2025), Banca d'Italia's Survey of Industrial and Service Firms (INVIND) and Banco de España's Business Activity Survey (EBAE, about 6,300 firms in November 2024). Harmonised results cover firms with 20+ employees in industry (excluding construction) and non-financial private services, weighted by firm"
+use: firm
+question: "Whether the firm uses predictive and generative AI, and how intensively: intensive, limited or experimental use"
+demographics:
+  firms: ["size", "sector", "productivity (turnover per employee)", "use of cloud computing and robotics", "country"]
+adoption-text: "Firms (20+ employees) using generative AI: Germany 58% and Italy 24% in 2025, Spain 26% in November 2024; fewer than 4% use it intensively in each country"
+aim: "To measure AI adoption, with a focus on generative AI, in a way that is comparable across Germany, Italy and Spain."
+other-topics: "Intensity of generative AI use, objectives for using AI, use of cloud computing and robotics, and (Italy and Spain only) expected effects of AI on employment."
+---
+
+![](../../figures/cb-genai.svg){fig-alt="Firms with 20 or more employees using generative AI: Germany 58% in 2025, up from 33% in 2024; Italy 24% in 2025, up from 5% in 2024; Spain 26% in November 2024."}
+
+![](../../figures/cb-anyai.svg){fig-alt="Firms with 20 or more employees using any AI, predictive or generative, in 2024: Germany 47%, Spain 31%, Italy 13%."}

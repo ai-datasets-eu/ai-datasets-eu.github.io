@@ -253,6 +253,23 @@ FIGURES = {
         [('*All employed', 50), ('Use it for core tasks', 20),
          ('Tertiary-educated, highly exposed jobs', 61), ('No college degree, low-exposure jobs', 36)],
     ),
+    "cb-genai": (
+        "Firms using generative AI",
+        "Firms with 20+ employees; harmonised central bank surveys",
+        [("Germany, 2025", 58, {"prev": 33, "prev-label": "2024"}), ("Italy, 2025", 24, {"prev": 5}),
+         ("Spain, November 2024", 26)],
+    ),
+    "cb-anyai": (
+        "Firms using any AI, predictive or generative (2024)",
+        "Firms with 20+ employees; harmonised central bank surveys",
+        [("Germany", 47), ("Spain", 31), ("Italy", 13)],
+    ),
+    "ess-use": (
+        "Using AI to create or adapt text at least several times a month",
+        "People in the CRONOS-3 panel, EU countries, 2024-25",
+        [("Austria", 31), ("Slovenia", 31), ("Belgium", 27), ("Portugal", 27), ("Czechia", 26),
+         ("Poland", 22), ("France", 22), ("Finland", 18), ("Hungary", 17)],
+    ),
     "kpmg-countries": (
         "People using AI regularly or semi-regularly, EU countries",
         "People, any purpose, Nov 2024-Jan 2025; selected EU countries",

@@ -1,0 +1,21 @@
+---
+title: "ESS CRONOS-3"
+link: "https://infra4nextgen.com/wp-content/uploads/2026/04/topline-digital.pdf"
+link-text: "Marz and Abendroth (Infra4NextGen, 2026): Topline results: Skills, use and attitudes towards artificial intelligence (AI) in Europe"
+who: "European Social Survey (CRONOS-3 panel), analysed by Bielefeld University for the Infra4NextGen project"
+when: "October 2024 to May 2025, five waves; AI use asked in wave 5"
+where: "Austria, Belgium, Czechia, Finland, France, Hungary, Poland, Portugal, Slovenia (plus Iceland and the UK)"
+countries: [AT, BE, CZ, FI, FR, HU, PL, PT, SI]
+asked: "Individuals"
+n: "≈ 12,000"
+sample: "Panellists recruited from ESS rounds 10 and 11, answering online or on paper; results weighted (post-stratification)"
+use: any
+question: "How often respondents use AI applications to create or adapt text, from never to several times a day; those who said they do not know how to instruct AI to write or adapt texts were not asked and count as never"
+demographics:
+  individuals: ["age", "education", "employment", "country"]
+adoption-text: "Individuals: 17% (Hungary) to 31% (Austria, Slovenia) use AI for text creation at least several times a month"
+aim: "To give a first cross-national picture of Europeans' AI skills, their use of AI and their views on AI and technological change."
+other-topics: "Self-assessed digital and AI skills, which uses of AI employers should be allowed, comfort with AI at work, whether AI puts jobs at risk, and expected changes in society from new technology."
+---
+
+![](../../figures/ess-use.svg){fig-alt="People using AI applications to create or adapt text at least several times a month, October 2024 to May 2025: Austria 31.0%, Slovenia 31.0%, Belgium 26.8%, Portugal 26.7%, Czechia 25.7%, Poland 22.4%, France 21.9%, Finland 18.1%, Hungary 16.7%."}
