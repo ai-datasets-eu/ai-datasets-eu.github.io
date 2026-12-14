@@ -266,7 +266,7 @@ FIGURES = {
     ),
     "ess-use": (
         "Using AI to create or adapt text at least several times a month",
-        "People in the CRONOS-3 panel, EU countries, 2024-25",
+        "ESS online panel, EU countries, 2024-25",
         [("Austria", 31), ("Slovenia", 31), ("Belgium", 27), ("Portugal", 27), ("Czechia", 26),
          ("Poland", 22), ("France", 22), ("Finland", 18), ("Hungary", 17)],
     ),
@@ -542,7 +542,7 @@ def timeline_svg(kind, points, W, H, variant, fs=1.0):
             out.append(f'<path class="series" d="{path}"/>')
 
     # Dots with labels: survey name in grey, value in bold. Name only on the latest wave of a series.
-    offsets = {"right": (12 * fs, 4 * fs, "start"), "above": (0, -14 * fs, "middle"), "below": (0, 22 * fs, "middle")}
+    offsets = {"right": (12 * fs, 4 * fs, "start"), "left": (-12 * fs, 4 * fs, "end"), "above": (0, -14 * fs, "middle"), "below": (0, 22 * fs, "middle")}
     for p in sorted(points, key=lambda p: p["when"]):
         x, y = X(p["when"]), Y(p["value"])
         marker, filled, cov = COVERAGE[p["coverage"]]

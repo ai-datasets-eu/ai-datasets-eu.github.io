@@ -2,20 +2,26 @@
 title: "OECD Global AI"
 link: "https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html"
 link-text: "Filippucci et al. (OECD, 2026): AI adoption is widespread but still shallow: Evidence from the new Global Economic Survey on AI"
-who: "OECD Economics Department, with Google (co-funding) and Ipsos (fieldwork)"
-when: "End of February to early July 2026"
-where: "24 EU countries (all except Cyprus, Luxembourg and Malta), plus 38 other countries, including nearly all OECD and G20 countries"
+who: "OECD, with Google and Ipsos"
+when: "February to July 2026"
+where: "24 EU countries (not CY, LU, MT) and 38 others"
 countries: [AT, BE, BG, HR, CZ, DK, EE, FI, FR, DE, EL, HU, IE, IT, LV, LT, NL, PL, PT, RO, SK, SI, ES, SE]
 asked: "Individuals"
 n: "71,652"
-sample: "Adults aged 18 and over in 62 countries, about 1,000 per country (about 2,000 in France, Germany, Italy and Poland); online in the EU countries, plus face-to-face interviews in Bulgaria"
+sample: "Adults aged 18+, about 1,000 per country, online"
 use: both
-question: "\"Have you ever used generative AI tools like Gemini, ChatGPT, CoPilot, DeepSeek, etc.?\" Then: \"Do you use AI for any of the following purposes?\" To help with your work / For personal use (not related to work or employment), and how often for each"
+question: "\"Have you ever used generative AI tools like Gemini, ChatGPT, CoPilot, DeepSeek, etc.?\" Then: use for work / for personal use, and how often"
 demographics:
-  individuals: ["age", "gender", "education", "broad occupation", "household income", "household composition", "urbanicity", "migration background", "access to digital tools", "country"]
-adoption-text: "Individuals: 60-75% use generative AI in most OECD countries, 19-41% use it for work and 6% use it daily for work (OECD average); country results only as a chart in the paper"
-aim: "To give harmonised measures across countries of generative AI use, how intensively it is used, the barriers to using it more, and sentiment towards AI."
-other-topics: "Use for core or secondary tasks, new tasks done with AI, changes in job requirements, views on the impact of AI now and in five years, excitement or concern about AI, and barriers to more intensive use."
+  individuals: ["age", "gender", "education", "occupation", "income", "country"]
+month: "2026-04"
+adoption-individuals: 64
+adoption-workers: 47
+coverage: eu-subset
+chart-label: "OECD GEAI"
+label-pos: right
+adoption-text: "Individuals: 64% · Workers: 47%, estimated (use for work divided by the Eurostat employment rate, 2025); means of the 24 EU countries"
+aim: "To measure generative AI use, its intensity, barriers and sentiment in a comparable way across countries."
+other-topics: "Core vs. secondary tasks, barriers to more intensive use, and excitement or concern about AI."
 ---
 
 ![](../../figures/oecd-geai-work.svg){fig-alt="Employed people using generative AI for work, average over surveyed OECD countries, 2026: 50% overall, 20% use it for core tasks; 61% of tertiary-educated workers in highly exposed jobs and 36% of workers without a college degree in low-exposure jobs."}
